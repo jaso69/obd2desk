@@ -77,7 +77,7 @@
       </div>
       <div class="tarjeta">
         <h2 class="tarjeta-titulo">Any OBD2 car with an ELM327</h2>
-        <p>With a USB, Bluetooth or WiFi ELM327 it reads fault codes from <strong>any make with their meaning</strong> (9,533 generic codes, including pending and permanent), <strong>freeze frame data</strong>, readiness monitors for the emissions test, the VIN and dozens of live values from any OBD2/EOBD car. If automatic detection fails, it tries the K-line protocols (KWP2000 and ISO 9141) of pre-CAN cars one by one.</p>
+        <p>With a USB, Bluetooth or WiFi ELM327 it reads fault codes from <strong>any make with their meaning</strong> (9,533 generic codes, including pending and permanent), <strong>freeze frame data</strong>, readiness monitors for the emissions test, the VIN and dozens of live values from any OBD2/EOBD car, and <strong>scans all its control units</strong> over CAN on VAG, Renault, Dacia, Peugeot and Citroën. If automatic detection fails, it tries the K-line protocols (KWP2000 and ISO 9141) of pre-CAN cars one by one.</p>
       </div>
       <div class="tarjeta">
         <h2 class="tarjeta-titulo">An assistant that checks</h2>
@@ -247,7 +247,7 @@
       <thead><tr><th>Feature</th><th>KKL cable · VAG KW1281</th><th>ELM327 · OBD2</th></tr></thead>
       <tbody>
         <tr><td>Read and clear fault codes</td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>5-digit VAG codes, with fault type and intermittent flag</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>stored, pending and permanent; 9,533 generic codes for any make and VAG P1 codes described</span></td></tr>
-        <tr><td>Scan every control unit</td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>21 addresses: engine, ABS, airbag, instrument cluster, comfort…</span></td><td class="no"><span aria-hidden="true">—</span><span class="sr">No</span></td></tr>
+        <tr><td>Scan every control unit</td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>21 addresses: engine, ABS, airbag, instrument cluster, comfort…</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>over CAN (UDS): VAG, Renault, Dacia, Peugeot and Citroën; on other makes, engine and gearbox</span></td></tr>
         <tr><td>Freeze frame data</td><td class="no"><span aria-hidden="true">—</span><span class="sr">No</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span></td></tr>
         <tr><td>Readiness monitors (emissions test)</td><td class="no"><span aria-hidden="true">—</span><span class="sr">No</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span></td></tr>
         <tr><td>Identification</td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>control unit part number, software and coding</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>decoded VIN, calibration (CALID/CVN) and voltage</span></td></tr>
@@ -407,6 +407,7 @@
         <p>In Europe, petrol cars from 2001 and diesels from 2003-2004; in the USA, from 1996. It finds the protocol by itself (CAN, KWP2000, ISO 9141 or J1850, depending on the adapter) and, if that fails, tries the K-line ones one by one.</p>
         <ul class="lista-ok">
           <li>All <strong><a href="obd2-codes/">9,533 generic fault codes</a></strong> (P0, P2, B, C and U) for any make with their description, plus the <strong><a href="vag-fault-codes/">538 VAG P1 codes</a></strong> if the VIN belongs to a SEAT, VW, Audi or Skoda.</li>
+          <li><strong>Scan of every control unit</strong> over CAN (most cars from 2008 on): engine, gearbox, ABS, airbag, instrument cluster, body… with their fault codes, including manufacturer-specific ones, and the failure type. On VAG, Renault, Dacia, Peugeot and Citroën; on other makes, engine and gearbox.</li>
           <li>Decoded VIN for 64 manufacturers, with the model for VAG cars.</li>
         </ul>
         <details class="grupos"><summary>The 50 OBD2 values it can read</summary><ul class="modulos"><li>Engine load</li><li>Coolant temp.</li><li>Short-term fuel trim B1</li><li>Long-term fuel trim B1</li><li>Short-term fuel trim B2</li><li>Long-term fuel trim B2</li><li>Fuel pressure</li><li>Manifold pressure (MAP)</li><li>Engine speed</li><li>Speed</li><li>Ignition advance</li><li>Intake air temp.</li><li>Air flow (MAF)</li><li>Throttle position</li><li>O2 sensor B1S1</li><li>O2 sensor B1S2</li><li>O2 sensor B1S3</li><li>O2 sensor B1S4</li><li>O2 sensor B2S1</li><li>O2 sensor B2S2</li><li>Time since start</li><li>Distance with MIL on</li><li>Rail pressure (rel. vacuum)</li><li>Fuel rail pressure</li><li>Lambda sensor B1S1 (wideband)</li><li>Commanded EGR</li><li>EGR error</li><li>Commanded EVAP purge</li><li>Fuel level</li><li>Warm-ups since codes cleared</li><li>Distance since codes cleared</li><li>Barometric pressure</li><li>Lambda sensor B1S1 (current)</li><li>Catalyst temp. B1S1</li><li>Catalyst temp. B2S1</li><li>Control module voltage</li><li>Absolute load</li><li>Commanded lambda</li><li>Relative throttle</li><li>Ambient temp.</li><li>Absolute throttle B</li><li>Accelerator pedal D</li><li>Accelerator pedal E</li><li>Commanded throttle actuator</li><li>Time with MIL on</li><li>Time since codes cleared</li><li>Ethanol in fuel</li><li>Relative accelerator pedal</li><li>Oil temp.</li><li>Fuel consumption</li></ul></details>
@@ -464,7 +465,7 @@ sudo usermod -aG dialout $USER</code></pre>
       <ol class="pasos pasos-guia">
         <li><span>1</span><div><h3>Try it without a car</h3><p>Choose the port “Simulator (no car)”, press <em>Connect</em> and, in the <em>Dashboard</em> tab, <em>Start reading</em>.</p></div></li>
         <li><span>2</span><div><h3>Connect to the car</h3><p>Ignition on (to read fault codes the engine can be off). Plug the cable into the OBD connector and the laptop, choose <em>Connection</em> and <em>Port</em> and press <em>Connect</em> (for Bluetooth, first <a href="#bluetooth">pair it and find its COM port</a>). With KKL it takes 2 to 6 s; with an ELM327, up to 25 s (up to a minute if it has to try the K-line protocols).</p></div></li>
-        <li><span>3</span><div><h3>Read the fault codes</h3><p><em>Fault codes</em> tab → <em>Read fault codes</em>; on an older VAG car, <em>Scan all modules</em> to check the whole car. Save them with <em>Generate report</em> before clearing anything.</p></div></li>
+        <li><span>3</span><div><h3>Read the fault codes</h3><p><em>Fault codes</em> tab → <em>Read fault codes</em>; <em>Scan all modules</em> checks every control unit. Save them with <em>Generate report</em> before clearing anything.</p></div></li>
         <li><span>4</span><div><h3>Watch the values</h3><p><em>Dashboard</em> for a quick look; <em>Measured values</em> to pick blocks or PIDs, graph them and record a CSV; <em>Fuel &amp; 0-100</em> for the trip.</p></div></li>
         <li><span>5</span><div><h3>Ask the AI for help</h3><p>In <em>✦ AI assistant</em>, save your key, describe the problem and let it run the checks.</p></div></li>
       </ol>
@@ -511,6 +512,14 @@ sudo usermod -aG dialout $USER</code></pre>
   <div class="contenedor contenedor-estrecho">
     <h2>What's new in each version</h2>
     <p class="intro">What has been added to OBD2Desk over time. Full details of every version are on <a href="https://github.com/jaso69/obd2/releases">GitHub Releases</a>.</p>
+    <div class="version">
+      <h3>v1.0.0 <time datetime="2026-11-28">28 November 2026</time></h3>
+      <ul>
+        <li><strong>Scan all modules now also with ELM327</strong>: it goes through the car's control units over CAN (engine, gearbox, ABS, airbag, instrument cluster, body…) and shows their part number and fault codes, including manufacturer-specific codes and the failure type. Read-only: it clears nothing.</li>
+        <li>On VAG, Renault, Dacia, Peugeot and Citroën (from the VIN); on other makes, engine and gearbox. It is saved in the history and included in the report.</li>
+        <li>Tested with the simulator; still to be tested on a car.</li>
+      </ul>
+    </div>
     <div class="version">
       <h3>v0.9.0 <time datetime="2026-11-28">28 November 2026</time></h3>
       <ul>
