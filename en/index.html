@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OBD2Desk · Free OBD2 and VAG KKL car diagnostics</title>
-<meta name="description" content="Free program for Windows and Linux: read fault codes and live data from older VAG cars with a KKL cable (KW1281) and any OBD2 car with an ELM327, with an AI assistant.">
+<meta name="description" content="Free program for Windows and Linux: read fault codes from every control unit and live data from older VAG cars with a KKL cable (KW1281) and any OBD2 car with an ELM327, with an AI assistant.">
 <meta name="theme-color" content="#111418">
 <link rel="icon" type="image/png" href="../img/icono.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="OBD2Desk · Car diagnostics from your laptop">
-<meta property="og:description" content="Fault codes, live values and an AI assistant that runs the checks for you. For older VAG cars with a KKL cable and any car with OBD2.">
+<meta property="og:description" content="Fault codes from every control unit, live values and an AI assistant that runs the checks for you. For older VAG cars with a KKL cable and any car with OBD2.">
 <meta property="og:image" content="https://www.obd2desk.com/img/en/og.jpg">
 <meta property="og:url" content="https://www.obd2desk.com/en/">
 <meta property="og:locale" content="en_US">
@@ -44,7 +44,7 @@
       <a href="#descargar">Download</a>
       <a href="#compatibles">Compatibility</a>
       <a href="#guia">Guide</a>
-      <a href="#novedades">What's new</a>
+      <a href="#nuevo">What's new</a>
       <a href="#faq">Troubleshooting</a>
       <a class="idioma" href="../" hreflang="es" lang="es" data-idioma="es" title="Español">ES</a>
       <a class="boton boton-secundario boton-peque" href="https://github.com/jaso69/obd2">GitHub</a>
@@ -58,8 +58,9 @@
 <section id="inicio" class="portada">
   <div class="contenedor">
     <p class="etiqueta">Free · Open source (MIT) · Windows and Linux</p>
+    <a class="anuncio" href="#nuevo"><span class="nuevo">New · v1.0</span> Scan every control unit in the car with an ELM327 <span aria-hidden="true">→</span></a>
     <h1>Diagnose your car<br><span class="acento">from your laptop</span></h1>
-    <p class="entradilla">Fault codes, live values and an AI assistant that runs the checks for you.
+    <p class="entradilla">Fault codes from every control unit, live values and an AI assistant that runs the checks for you.
       For older VAG cars with a KKL cable and for any car with OBD2.</p>
     <div class="botones">
       <a class="boton boton-principal" data-descarga="windows" href="https://github.com/jaso69/obd2/releases"><span aria-hidden="true">⬇</span> Download for Windows</a>
@@ -84,7 +85,52 @@
         <p>Describe the symptom: the AI <strong>reads the fault codes and values itself</strong>, asks you to start the engine or rev it, and gives you a reasoned diagnosis.</p>
       </div>
     </div>
-    <ul class="cifras"><li><strong>21</strong><span>VAG control units via KKL cable</span></li><li><strong>10,000+</strong><span>described fault codes</span></li><li><strong>50</strong><span>live OBD2 values</span></li><li><strong>36</strong><span>named VAG measuring blocks for 3 engine types</span></li><li><strong>3</strong><span>AI providers</span></li><li><strong>2</strong><span>languages: English and Spanish</span></li></ul>
+    <ul class="cifras"><li><strong>21</strong><span>VAG control units via KKL cable</span></li><li><strong>10,000+</strong><span>described fault codes</span></li><li><strong>50</strong><span>live OBD2 values</span></li><li><strong>36</strong><span>named VAG measuring blocks for 3 engine types</span></li><li><strong>3</strong><span>AI providers</span></li><li><strong>8</strong><span>makes with a scan of every control unit over CAN</span></li></ul>
+  </div>
+</section>
+
+<!-- ============ NEW ============ -->
+<section id="nuevo" class="seccion seccion-alterna seccion-nuevo">
+  <div class="contenedor">
+    <p class="etiqueta">New · version 1.0</p>
+    <h2>Every control unit in the car, not just the engine</h2>
+    <p class="intro">A regular OBD2 reader only sees the engine fault codes. OBD2Desk 1.0 goes through the other control units over CAN with an ordinary ELM327: gearbox, ABS, airbag, instrument cluster, body, climate control…</p>
+    <div class="fila-funcion">
+      <div class="texto-funcion">
+        <h3>CAN control unit scanner</h3>
+        <ul class="lista-ok">
+          <li><strong>Name and part number</strong> of every control unit that answers, and whether it speaks UDS or KWP2000.</li>
+          <li><strong>Manufacturer-specific codes</strong>, not just the generic ones, with the <strong>failure type</strong>: short to ground, open circuit, missing message…</li>
+          <li><strong>VAG</strong> (SEAT, VW, Audi, Škoda), <strong>Renault and Dacia</strong> and <strong>Peugeot and Citroën</strong>: it picks the addresses from the VIN. On other makes, engine and gearbox.</li>
+          <li>In <strong>less than a minute</strong>, read-only (it clears nothing) and it can be stopped. It is saved in the car's history and included in the report.</li>
+        </ul>
+        <p>Needs a car with CAN (most from 2008 on); on older cars the usual OBD2 fault codes are still read. <strong>Tested on Renault, Dacia and Peugeot cars.</strong></p>
+        <a class="boton boton-principal boton-peque" href="#descargar">Download version 1.0</a>
+      </div>
+      <figure class="captura"><a href="../img/en/escaneo-can.webp" class="ampliar"><img src="../img/en/escaneo-can.webp" srcset="../img/en/escaneo-can-1000.webp 1000w, ../img/en/escaneo-can.webp 2015w" sizes="(max-width: 960px) calc(100vw - 48px), 640px" width="2015" height="1200" loading="lazy" alt="CAN control unit scan with an ELM327: engine, gearbox, ABS, airbag and instrument cluster with their part numbers and fault codes, with the failure type"></a></figure>
+    </div>
+    <h3 class="titulo-bloque">Also new in recent versions</h3>
+    <div class="tres">
+      <a class="tarjeta tarjeta-enlace" href="#averias">
+        <p class="etiqueta">v0.9</p>
+        <h4 class="tarjeta-titulo">Fault codes of any make</h4>
+        <p>9,533 generic OBD2 codes with their meaning, for Renault, Peugeot, Ford, Toyota… and over 500 VAG-specific P1 codes.</p>
+        <span class="mas">Read more <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="tarjeta tarjeta-enlace" href="#adaptacion">
+        <p class="etiqueta">v0.8 · KKL cable</p>
+        <h4 class="tarjeta-titulo">Adaptation and coding</h4>
+        <p>Read and change the control unit's adaptation channels and coding: test first, then save, and go back to the previous value if needed.</p>
+        <span class="mas">Read more <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="tarjeta tarjeta-enlace" href="#actuadores">
+        <p class="etiqueta">v0.7 · KKL cable</p>
+        <h4 class="tarjeta-titulo">Output tests and basic settings</h4>
+        <p>The control unit activates its relays, solenoid valves and injectors one by one, or enters basic settings: pump timing, EGR, throttle body…</p>
+        <span class="mas">Read more <span aria-hidden="true">→</span></span>
+      </a>
+    </div>
+    <p class="aclaracion">Everything that has arrived, version by version, in <a href="#novedades">What's new in each version</a>.</p>
   </div>
 </section>
 
@@ -129,16 +175,17 @@
       <figure class="captura"><a href="../img/en/valores-kkl.webp" class="ampliar" data-grupo="valores"><img src="../img/en/valores-kkl.webp" srcset="../img/en/valores-kkl-1000.webp 1000w, ../img/en/valores-kkl.webp 2015w" sizes="(max-width: 960px) calc(100vw - 48px), 640px" width="2015" height="1200" loading="lazy" alt="Measuring blocks 001, 003 and 011 with a graph of specified and actual boost pressure"></a></figure>
     </div>
 
-    <div class="fila-funcion invertida">
+    <div class="fila-funcion invertida" id="averias">
       <div class="texto-funcion">
         <h3>Fault codes</h3>
-        <p>5-digit VAG codes with the component, the fault type and whether it is intermittent; also the 16xxx-18xxx codes of OBD-era VAG cars, translated to their P code, with <strong>over 500 VAG-specific P1 codes</strong> described (also when read over OBD2). <strong>Scan all modules</strong> goes through engine, gearbox, ABS, airbag, instrument cluster, comfort… and lists the faults in each one.</p>
+        <p>5-digit VAG codes with the component, the fault type and whether it is intermittent; also the 16xxx-18xxx codes of OBD-era VAG cars, translated to their P code, with <strong>over 500 VAG-specific P1 codes</strong> described (also when read over OBD2). <strong>Scan all modules</strong> goes through engine, gearbox, ABS, airbag, instrument cluster, comfort… and lists the faults in each one, with the KKL cable and also <a href="#nuevo">with an ELM327 over CAN</a>.</p>
         <p>On OBD2: stored, pending and <strong>permanent</strong> codes, the MIL status and <strong>freeze frame data</strong>: RPM, temperature, load and other engine values at the exact moment the fault was set.</p>
         <p>You can clear them (it always asks for confirmation) and <strong>generate a report</strong> to print or save as PDF, handy for the workshop or when selling the car. Remember: clearing a code does not fix the fault.</p>
         <p>What does a code mean? Look it up in the <a href="obd2-codes/">list of OBD2 codes</a>, valid for any make, or in the <a href="vag-fault-codes/">list of VAG fault codes</a>.</p>
         <div class="selector" role="group" aria-label="Choose screenshot" data-grupo="averias">
           <button type="button" aria-pressed="true" data-img="../img/en/averias-kkl.webp" data-alt="Scan of all VAG modules: engine, ABS, airbag and instrument cluster with their faults">KKL · VAG</button>
           <button type="button" aria-pressed="false" data-img="../img/en/averias-obd.webp" data-alt="OBD2 stored, pending and permanent codes, with the freeze frame data of P0171">ELM327 · OBD2</button>
+          <button type="button" aria-pressed="false" data-img="../img/en/escaneo-can.webp" data-alt="CAN control unit scan with an ELM327: engine, gearbox, ABS, airbag and instrument cluster with their fault codes">ELM327 · CAN</button>
         </div>
       </div>
       <figure class="captura"><a href="../img/en/averias-kkl.webp" class="ampliar" data-grupo="averias"><img src="../img/en/averias-kkl.webp" srcset="../img/en/averias-kkl-1000.webp 1000w, ../img/en/averias-kkl.webp 2015w" sizes="(max-width: 960px) calc(100vw - 48px), 640px" width="2015" height="1200" loading="lazy" alt="Scan of all VAG modules: engine, ABS, airbag and instrument cluster with their faults"></a></figure>
@@ -193,7 +240,7 @@
       <figure class="captura"><a href="../img/en/ayuda.webp" class="ampliar"><img src="../img/en/ayuda.webp" srcset="../img/en/ayuda-1000.webp 1000w, ../img/en/ayuda.webp 2015w" sizes="(max-width: 960px) calc(100vw - 48px), 640px" width="2015" height="1200" loading="lazy" alt="Help tab with the section index and the manual"></a></figure>
     </div>
 
-    <div class="fila-funcion">
+    <div class="fila-funcion" id="actuadores">
       <div class="texto-funcion">
         <h3>Output tests and basic settings</h3>
         <p>With the KKL cable, OBD2Desk no longer only reads: it can also ask the control unit to <strong>activate its components</strong> or to enter <strong>basic settings</strong>.</p>
@@ -210,7 +257,7 @@
       <figure class="captura"><a href="../img/en/actuadores.webp" class="ampliar" data-grupo="salidas"><img src="../img/en/actuadores.webp" srcset="../img/en/actuadores-1000.webp 1000w, ../img/en/actuadores.webp 2015w" sizes="(max-width: 960px) calc(100vw - 48px), 640px" width="2015" height="1200" loading="lazy" alt="Output test on a TDI: the control unit activates the EGR valve N18"></a></figure>
     </div>
 
-    <div class="fila-funcion">
+    <div class="fila-funcion invertida" id="adaptacion">
       <div class="texto-funcion">
         <h3>Adaptation and coding</h3>
         <p>With the KKL cable you can read and change the <strong>adaptation channels</strong> and the <strong>coding</strong> of the control unit, with the values from your car's workshop manual.</p>

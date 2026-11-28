@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OBD2Desk · Diagnosis OBD2 y VAG con cable KKL, gratis</title>
-<meta name="description" content="Programa gratis para Windows y Linux: lee averías y valores en directo de VAG antiguos con cable KKL (KW1281) y de cualquier coche OBD2 con ELM327, con asistente de IA.">
+<meta name="description" content="Programa gratis para Windows y Linux: lee averías de todas las centralitas y valores en directo de VAG antiguos con cable KKL (KW1281) y de cualquier coche OBD2 con ELM327, con asistente de IA.">
 <meta name="theme-color" content="#111418">
 <link rel="icon" type="image/png" href="img/icono.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="OBD2Desk · Diagnóstico de tu coche desde el portátil">
-<meta property="og:description" content="Averías, valores en directo y un asistente de IA que hace las comprobaciones por ti. Para VAG antiguos con cable KKL y cualquier coche con OBD2.">
+<meta property="og:description" content="Averías de todas las centralitas, valores en directo y un asistente de IA que hace las comprobaciones por ti. Para VAG antiguos con cable KKL y cualquier coche con OBD2.">
 <meta property="og:image" content="https://www.obd2desk.com/img/og.jpg">
 <meta property="og:url" content="https://www.obd2desk.com/">
 <meta property="og:locale" content="es_ES">
@@ -45,7 +45,7 @@
       <a href="#descargar">Descargar</a>
       <a href="#compatibles">Compatibles</a>
       <a href="#guia">Guía</a>
-      <a href="#novedades">Novedades</a>
+      <a href="#nuevo">Novedades</a>
       <a href="#faq">Problemas</a>
       <a class="idioma" href="en/" hreflang="en" lang="en" data-idioma="en" title="English">EN</a>
       <a class="boton boton-secundario boton-peque" href="https://github.com/jaso69/obd2">GitHub</a>
@@ -59,8 +59,9 @@
 <section id="inicio" class="portada">
   <div class="contenedor">
     <p class="etiqueta">Gratis · Código abierto (MIT) · Windows y Linux</p>
+    <a class="anuncio" href="#nuevo"><span class="nuevo">Nuevo · v1.0</span> Escanea todas las centralitas del coche con un ELM327 <span aria-hidden="true">→</span></a>
     <h1>Diagnóstico de tu coche<br><span class="acento">desde el portátil</span></h1>
-    <p class="entradilla">Averías, valores en directo y un asistente de IA que hace las comprobaciones por ti.
+    <p class="entradilla">Averías de todas las centralitas, valores en directo y un asistente de IA que hace las comprobaciones por ti.
       Para VAG antiguos con cable KKL y para cualquier coche con OBD2.</p>
     <div class="botones">
       <a class="boton boton-principal" data-descarga="windows" href="https://github.com/jaso69/obd2/releases"><span aria-hidden="true">⬇</span> Descargar para Windows</a>
@@ -85,7 +86,52 @@
         <p>Cuéntale el síntoma: la IA <strong>lee ella misma</strong> las averías y los valores, te pide que arranques o aceleres y te da un diagnóstico razonado.</p>
       </div>
     </div>
-    <ul class="cifras"><li><strong>21</strong><span>centralitas VAG por cable KKL</span></li><li><strong>10&nbsp;000+</strong><span>códigos de avería descritos</span></li><li><strong>50</strong><span>valores OBD2 en directo</span></li><li><strong>36</strong><span>grupos VAG con nombre, en 3 tipos de motor</span></li><li><strong>3</strong><span>proveedores de IA</span></li><li><strong>2</strong><span>idiomas: español e inglés</span></li></ul>
+    <ul class="cifras"><li><strong>21</strong><span>centralitas VAG por cable KKL</span></li><li><strong>10&nbsp;000+</strong><span>códigos de avería descritos</span></li><li><strong>50</strong><span>valores OBD2 en directo</span></li><li><strong>36</strong><span>grupos VAG con nombre, en 3 tipos de motor</span></li><li><strong>3</strong><span>proveedores de IA</span></li><li><strong>8</strong><span>marcas con escaneo de todas sus centralitas por CAN</span></li></ul>
+  </div>
+</section>
+
+<!-- ============ LO NUEVO ============ -->
+<section id="nuevo" class="seccion seccion-alterna seccion-nuevo">
+  <div class="contenedor">
+    <p class="etiqueta">Lo nuevo · versión 1.0</p>
+    <h2>Todas las centralitas del coche, no solo el motor</h2>
+    <p class="intro">Un lector OBD2 normal solo ve las averías del motor. OBD2Desk 1.0 recorre por CAN el resto de centralitas con un ELM327 de los de siempre: cambio, ABS, airbag, cuadro, carrocería, climatización…</p>
+    <div class="fila-funcion">
+      <div class="texto-funcion">
+        <h3>Escáner de centralitas por CAN</h3>
+        <ul class="lista-ok">
+          <li><strong>Nombre y referencia</strong> de cada centralita que responde, y si habla UDS o KWP2000.</li>
+          <li><strong>Códigos propios del fabricante</strong>, no solo los genéricos, con el <strong>tipo de fallo</strong>: cortocircuito a masa, circuito abierto, falta un mensaje…</li>
+          <li><strong>VAG</strong> (SEAT, VW, Audi, Škoda), <strong>Renault y Dacia</strong> y <strong>Peugeot y Citroën</strong>: elige las direcciones por el VIN. En otras marcas, motor y cambio.</li>
+          <li>En <strong>menos de un minuto</strong>, solo lee (no borra nada) y se puede detener. Queda en el historial del coche y sale en el informe.</li>
+        </ul>
+        <p>Necesita un coche con CAN (la mayoría desde 2008); en los anteriores se siguen leyendo las averías OBD2 de siempre. <strong>Probado en coches Renault, Dacia y Peugeot.</strong></p>
+        <a class="boton boton-principal boton-peque" href="#descargar">Descargar la versión 1.0</a>
+      </div>
+      <figure class="captura"><a href="img/escaneo-can.webp" class="ampliar"><img src="img/escaneo-can.webp" srcset="img/escaneo-can-1000.webp 1000w, img/escaneo-can.webp 2074w" sizes="(max-width: 960px) calc(100vw - 48px), 640px" width="2074" height="1200" loading="lazy" alt="Escaneo de centralitas por CAN con ELM327: motor, cambio, ABS, airbag y cuadro con su referencia y sus averías, con el tipo de fallo"></a></figure>
+    </div>
+    <h3 class="titulo-bloque">También nuevo en las últimas versiones</h3>
+    <div class="tres">
+      <a class="tarjeta tarjeta-enlace" href="#averias">
+        <p class="etiqueta">v0.9</p>
+        <h4 class="tarjeta-titulo">Averías de cualquier marca</h4>
+        <p>9533 códigos genéricos OBD2 con su significado en español, para Renault, Peugeot, Ford, Toyota… y más de 500 códigos P1 propios de VAG.</p>
+        <span class="mas">Ver más <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="tarjeta tarjeta-enlace" href="#adaptacion">
+        <p class="etiqueta">v0.8 · cable KKL</p>
+        <h4 class="tarjeta-titulo">Adaptación y codificación</h4>
+        <p>Lee y cambia los canales de adaptación y la codificación de la centralita: primero se prueba, después se guarda, y se puede volver al valor anterior.</p>
+        <span class="mas">Ver más <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="tarjeta tarjeta-enlace" href="#actuadores">
+        <p class="etiqueta">v0.7 · cable KKL</p>
+        <h4 class="tarjeta-titulo">Test de actuadores y ajustes básicos</h4>
+        <p>La centralita activa uno a uno sus relés, electroválvulas e inyectores, o entra en ajuste básico: calado de la bomba, EGR, mariposa…</p>
+        <span class="mas">Ver más <span aria-hidden="true">→</span></span>
+      </a>
+    </div>
+    <p class="aclaracion">Todo lo que ha ido llegando, versión a versión, en <a href="#novedades">Novedades por versión</a>.</p>
   </div>
 </section>
 
@@ -130,16 +176,17 @@
       <figure class="captura"><a href="img/valores-kkl.webp" class="ampliar" data-grupo="valores"><img src="img/valores-kkl.webp" srcset="img/valores-kkl-1000.webp 1000w, img/valores-kkl.webp 2074w" sizes="(max-width: 960px) calc(100vw - 48px), 640px" width="2074" height="1200" loading="lazy" alt="Valores medidos de los grupos 001, 003 y 011 con la gráfica de la presión de turbo teórica y real"></a></figure>
     </div>
 
-    <div class="fila-funcion invertida">
+    <div class="fila-funcion invertida" id="averias">
       <div class="texto-funcion">
         <h3>Averías</h3>
-        <p>Códigos VAG de 5 cifras con el componente, el tipo de fallo y si es intermitente; también los 16xxx-18xxx de los VAG con OBD, traducidos a su código P, con <strong>más de 500 códigos P1</strong> propios de VAG descritos (también al leerlos por OBD2). Con <strong>Escanear todos los módulos</strong> recorre motor, cambio, ABS, airbag, cuadro, confort… y te lista las averías de cada uno.</p>
+        <p>Códigos VAG de 5 cifras con el componente, el tipo de fallo y si es intermitente; también los 16xxx-18xxx de los VAG con OBD, traducidos a su código P, con <strong>más de 500 códigos P1</strong> propios de VAG descritos (también al leerlos por OBD2). Con <strong>Escanear todos los módulos</strong> recorre motor, cambio, ABS, airbag, cuadro, confort… y te lista las averías de cada uno, por cable KKL y también <a href="#nuevo">con ELM327 por CAN</a>.</p>
         <p>En OBD2, averías memorizadas, pendientes y <strong>permanentes</strong>, el testigo MIL y los <strong>datos congelados</strong>: régimen, temperatura, carga y demás valores del motor en el momento exacto en que saltó la avería.</p>
         <p>Puedes borrarlas (siempre pide confirmación) y <strong>generar un informe</strong> para imprimir o guardar en PDF, útil para el taller o al vender el coche. Recuerda: borrar un código no repara la avería.</p>
         <p>¿Qué significa un código? Búscalo en la <a href="codigos-obd2/">lista de códigos OBD2</a>, válida para cualquier marca, o en la de <a href="averias-vag/">códigos de avería VAG</a>.</p>
         <div class="selector" role="group" aria-label="Elegir captura" data-grupo="averias">
           <button type="button" aria-pressed="true" data-img="img/averias-kkl.webp" data-alt="Escaneo de todos los módulos VAG: motor, ABS, airbag y cuadro con sus averías">KKL · VAG</button>
           <button type="button" aria-pressed="false" data-img="img/averias-obd.webp" data-alt="Averías OBD2 memorizadas, pendiente y permanente, con los datos congelados de la P0171">ELM327 · OBD2</button>
+          <button type="button" aria-pressed="false" data-img="img/escaneo-can.webp" data-alt="Escaneo de centralitas por CAN con ELM327: motor, cambio, ABS, airbag y cuadro con sus averías">ELM327 · CAN</button>
         </div>
       </div>
       <figure class="captura"><a href="img/averias-kkl.webp" class="ampliar" data-grupo="averias"><img src="img/averias-kkl.webp" srcset="img/averias-kkl-1000.webp 1000w, img/averias-kkl.webp 2074w" sizes="(max-width: 960px) calc(100vw - 48px), 640px" width="2074" height="1200" loading="lazy" alt="Escaneo de todos los módulos VAG: motor, ABS, airbag y cuadro con sus averías"></a></figure>
@@ -194,7 +241,7 @@
       <figure class="captura"><a href="img/ayuda.webp" class="ampliar"><img src="img/ayuda.webp" srcset="img/ayuda-1000.webp 1000w, img/ayuda.webp 2074w" sizes="(max-width: 960px) calc(100vw - 48px), 640px" width="2074" height="1200" loading="lazy" alt="Pestaña Ayuda con el índice de secciones y el manual"></a></figure>
     </div>
 
-    <div class="fila-funcion">
+    <div class="fila-funcion" id="actuadores">
       <div class="texto-funcion">
         <h3>Test de actuadores y ajustes básicos</h3>
         <p>Con el cable KKL, OBD2Desk ya no solo lee: también puede pedir a la centralita que <strong>active sus componentes</strong> o que entre en <strong>ajuste básico</strong>.</p>
@@ -211,7 +258,7 @@
       <figure class="captura"><a href="img/actuadores.webp" class="ampliar" data-grupo="salidas"><img src="img/actuadores.webp" srcset="img/actuadores-1000.webp 1000w, img/actuadores.webp 2074w" sizes="(max-width: 960px) calc(100vw - 48px), 640px" width="2074" height="1200" loading="lazy" alt="Test de actuadores de un TDI: la centralita activa la válvula EGR N18"></a></figure>
     </div>
 
-    <div class="fila-funcion">
+    <div class="fila-funcion invertida" id="adaptacion">
       <div class="texto-funcion">
         <h3>Adaptación y codificación</h3>
         <p>Con el cable KKL puedes leer y cambiar los <strong>canales de adaptación</strong> y la <strong>codificación</strong> de la centralita, con los valores del manual de taller de tu coche.</p>
