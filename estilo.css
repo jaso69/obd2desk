@@ -62,7 +62,7 @@ main:focus { outline: none; }
 .marca:hover { text-decoration: none; }
 .marca img { border-radius: 7px; }
 .menu { display: flex; align-items: center; gap: 22px; }
-.menu a { color: var(--suave); font-size: .95rem; }
+.menu a { color: var(--suave); font-size: .95rem; white-space: nowrap; }
 .menu a:hover { color: var(--texto); text-decoration: none; }
 .menu-boton { display: none; background: none; border: 0; color: var(--texto); font-size: 1.5rem; cursor: pointer; }
 
@@ -191,13 +191,8 @@ details p { padding: 0 20px 6px; color: #c5cbd5; }
 }
 
 /* ---- móvil ---- */
-@media (max-width: 960px) {
-  .tres, .pasos { grid-template-columns: 1fr 1fr; }
-  .fila-funcion, .fila-funcion.invertida { grid-template-columns: 1fr; gap: 24px; }
-  .fila-funcion.invertida .texto-funcion { order: 0; }
-}
-@media (max-width: 760px) {
-  body { font-size: 16px; }
+/* menú plegado: la cabecera tiene 7 enlaces y no caben por debajo de ~1120 px */
+@media (max-width: 1120px) {
   .menu-boton { display: block; }
   .menu {
     display: none; position: absolute; top: 60px; left: 0; right: 0;
@@ -207,6 +202,14 @@ details p { padding: 0 20px 6px; color: #c5cbd5; }
   .menu.abierto { display: flex; }
   .menu a { padding: 10px 0; }
   .menu a.boton-secundario { text-align: center; margin-top: 8px; padding: 10px; }
+}
+@media (max-width: 960px) {
+  .tres, .pasos { grid-template-columns: 1fr 1fr; }
+  .fila-funcion, .fila-funcion.invertida { grid-template-columns: 1fr; gap: 24px; }
+  .fila-funcion.invertida .texto-funcion { order: 0; }
+}
+@media (max-width: 760px) {
+  body { font-size: 16px; }
   .tres, .pasos, .dos, .dos-capturas, .extras { grid-template-columns: 1fr; }
   .seccion { padding: 64px 0; }
   .portada { padding-top: 48px; }
@@ -315,3 +318,13 @@ article h3 { margin-top: 24px; }
 .fila-funcion[id] { scroll-margin-top: 80px; }
 .tarjeta-enlace .tarjeta-titulo { margin: 4px 0 10px; }
 .seccion-nuevo .texto-funcion > .boton { margin-top: 4px; }
+
+/* ---- pie con mapa de la web ---- */
+.pie-columnas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px 32px; margin-bottom: 32px; }
+.pie-titulo { color: var(--texto); font-weight: 700; margin: 0 0 10px; }
+.pie-columnas ul { list-style: none; padding: 0; margin: 0; }
+.pie-columnas li { margin-bottom: 6px; }
+.pie .pie-columnas a { color: var(--suave); text-decoration: none; }
+.pie .pie-columnas a:hover { color: var(--texto); text-decoration: underline; }
+.pie-columnas + .pie-columnas { border-top: 1px solid var(--tarjeta); padding-top: 32px; }
+@media (max-width: 760px) { .pie-columnas { grid-template-columns: 1fr 1fr; } }
