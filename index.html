@@ -25,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="apple-touch-icon" href="img/icono.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"OBD2Desk","url":"https://www.obd2desk.com/","description":"Programa de escritorio gratuito y de código abierto para diagnosticar coches: VAG antiguos con cable KKL (KW1281) y cualquier coche OBD2 con ELM327, con asistente de IA.","inLanguage":["es","en"],"applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 10, Windows 11, Linux","isAccessibleForFree":true,"license":"https://www.gnu.org/licenses/gpl-3.0.html","downloadUrl":"https://github.com/jaso69/obd2/releases","image":"https://www.obd2desk.com/img/og.jpg","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"OBD2Desk","url":"https://www.obd2desk.com/","description":"Programa de escritorio gratuito para diagnosticar coches: VAG antiguos con cable KKL (KW1281) y cualquier coche OBD2 con ELM327, con asistente de IA.","inLanguage":["es","en"],"applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 10, Windows 11, Linux","isAccessibleForFree":true,"downloadUrl":"https://github.com/jaso69/obd2/releases","image":"https://www.obd2desk.com/img/og.jpg","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}
 </script>
 <link rel="stylesheet" href="estilo.css">
 <script src="idioma.js"></script>
@@ -59,7 +59,7 @@
 <!-- ============ INICIO ============ -->
 <section id="inicio" class="portada">
   <div class="contenedor">
-    <p class="etiqueta">Gratis · Código abierto (GPL) · Windows y Linux</p>
+    <p class="etiqueta">Gratis · Windows y Linux · Español e inglés</p>
     <a class="anuncio" href="#nuevo"><span class="nuevo">Nuevo · v1.0</span> Escanea todas las centralitas del coche con un ELM327 <span aria-hidden="true">→</span></a>
     <h1>Diagnóstico de tu coche<br><span class="acento">desde el portátil</span></h1>
     <p class="entradilla">Averías de todas las centralitas, valores en directo y un asistente de IA que hace las comprobaciones por ti.
@@ -67,7 +67,7 @@
     <div class="botones">
       <a class="boton boton-principal" data-descarga="windows" href="https://github.com/jaso69/obd2/releases"><span aria-hidden="true">⬇</span> Descargar para Windows</a>
       <a class="boton boton-principal" data-descarga="linux" href="https://github.com/jaso69/obd2/releases"><span aria-hidden="true">⬇</span> Descargar para Linux</a>
-      <a class="boton boton-secundario" href="https://github.com/jaso69/obd2">Ver en GitHub</a>
+      <a class="boton boton-secundario" href="https://github.com/jaso69/obd2/releases">Todas las versiones</a>
     </div>
     <figure class="captura captura-portada">
       <a href="img/panel-kkl.webp" class="ampliar"><img src="img/panel-kkl.webp" srcset="img/panel-kkl-1000.webp 1000w, img/panel-kkl.webp 2074w" sizes="(max-width: 1148px) calc(100vw - 48px), 1100px" width="2074" height="1200" fetchpriority="high"
@@ -132,7 +132,7 @@
         <span class="mas">Ver más <span aria-hidden="true">→</span></span>
       </a>
     </div>
-    <p class="aclaracion">Todo lo que ha ido llegando, versión a versión, en <a href="#novedades">Novedades por versión</a>.</p>
+    <p class="aclaracion">Todo lo que ha ido llegando, versión a versión, en <a href="#novedades">Novedades por versión</a>. La pestaña <em>Ayuda</em> del programa explica cada novedad paso a paso.</p>
   </div>
 </section>
 
@@ -236,7 +236,7 @@
     <div class="fila-funcion invertida">
       <div class="texto-funcion">
         <h3>Manual dentro del programa</h3>
-        <p>La pestaña <em>Ayuda</em> explica cada parte del programa: qué cable usar y cómo conectarlo, qué muestra cada pestaña, cómo se calcula el consumo, qué hace el asistente IA con tus datos y dónde se guardan las grabaciones, los informes y el historial.</p>
+        <p>La pestaña <em>Ayuda</em> explica cada parte del programa, empezando por las <strong>novedades</strong> de cada versión: qué cable usar y cómo conectarlo, qué muestra cada pestaña, cómo se calcula el consumo, qué hace el asistente IA con tus datos y dónde se guardan las grabaciones, los informes y el historial.</p>
         <p>Está en español y en inglés, como el resto del programa, y no necesita internet.</p>
       </div>
       <figure class="captura"><a href="img/ayuda.webp" class="ampliar"><img src="img/ayuda.webp" srcset="img/ayuda-1000.webp 1000w, img/ayuda.webp 2074w" sizes="(max-width: 960px) calc(100vw - 48px), 640px" width="2074" height="1200" loading="lazy" alt="Pestaña Ayuda con el índice de secciones y el manual"></a></figure>
@@ -475,7 +475,7 @@
 <section id="descargar" class="seccion seccion-alterna">
   <div class="contenedor">
     <h2>Descargar e instalar</h2>
-    <p class="intro" id="version-actual">Gratis y de código abierto. Cada versión está en <a href="https://github.com/jaso69/obd2/releases">GitHub Releases</a>.</p>
+    <p class="intro" id="version-actual">Gratis, sin registro ni publicidad. Cada versión está en <a href="https://github.com/jaso69/obd2/releases">GitHub Releases</a>.</p>
 
     <div class="dos">
       <div class="tarjeta tarjeta-grande">
@@ -502,7 +502,6 @@ sudo usermod -aG dialout $USER</code></pre>
         </ol>
       </div>
     </div>
-    <p class="aclaracion">¿Prefieres el código? Con Python 3.10+ y tkinter: <code>pip install -r requirements.txt</code> y <code>python gui.py</code>. Instrucciones en el <a href="https://github.com/jaso69/obd2#readme">README</a>.</p>
   </div>
 </section>
 
@@ -552,7 +551,7 @@ sudo usermod -aG dialout $USER</code></pre>
     <details><summary>El asistente dice «API key no válida», «sin saldo» o «modelo no encontrado»</summary>
       <p>Revisa la clave y la facturación en la web del proveedor. Si el modelo no existe, cambia su nombre en la configuración de la IA.</p></details>
     <details><summary>Windows avisa de que el programa no es seguro</summary>
-      <p>Es SmartScreen: el ejecutable no está firmado digitalmente. Pulsa <em>Más información → Ejecutar de todas formas</em>. El código es público en GitHub.</p></details>
+      <p>Es SmartScreen: el ejecutable no está firmado digitalmente. Pulsa <em>Más información → Ejecutar de todas formas</em>. Descárgalo solo de esta web o de GitHub (jaso69/obd2).</p></details>
   </div>
 </section>
 
@@ -561,6 +560,13 @@ sudo usermod -aG dialout $USER</code></pre>
   <div class="contenedor contenedor-estrecho">
     <h2>Novedades por versión</h2>
     <p class="intro">Lo que ha ido llegando a OBD2Desk. El detalle de cada versión está en <a href="https://github.com/jaso69/obd2/releases">GitHub Releases</a>.</p>
+    <div class="version">
+      <h3>v1.0.1 <time datetime="2026-11-28">28 de noviembre de 2026</time></h3>
+      <ul>
+        <li><strong>Ayuda</strong> con un apartado para cada novedad: escanear centralitas, códigos de avería, actuadores y ajustes, adaptación y codificación.</li>
+        <li>Licencia nueva: sigue siendo gratis, también para uso profesional, pero ya no es de código abierto.</li>
+      </ul>
+    </div>
     <div class="version">
       <h3>v1.0.0 <time datetime="2026-11-28">28 de noviembre de 2026</time></h3>
       <ul>
@@ -660,9 +666,9 @@ sudo usermod -aG dialout $USER</code></pre>
 <footer class="pie">
   <div class="contenedor">
     <!-- pie -->
-      <nav class="pie-columnas" aria-label="Mapa de la web"><div><p class="pie-titulo">OBD2Desk</p><ul><li><a href="/#funciones">Funciones</a></li><li><a href="/#ia">Asistente IA</a></li><li><a href="/#hardware">Qué cable necesitas</a></li><li><a href="/#compatibles">Coches compatibles</a></li><li><a href="/#guia">Primeros pasos</a></li><li><a href="/#nuevo">Novedades</a></li><li><a href="/#faq">Problemas frecuentes</a></li><li><a href="/#descargar">Descargar</a></li></ul></div><div><p class="pie-titulo">Códigos de avería</p><ul><li><a href="/codigos-obd2/">Códigos OBD2 (todas las marcas)</a></li><li><a href="/averias-vag/">Códigos de avería VAG</a></li></ul></div><div><p class="pie-titulo">Guías</p><ul><li><a href="/guias/">Todas las guías</a></li><li><a href="/guias/cable-kkl/">Cable KKL 409.1</a></li><li><a href="/guias/elm327-bluetooth-wifi/">ELM327 Bluetooth y WiFi</a></li><li><a href="/guias/grupos-1-9-tdi/">Valores medidos del 1.9 TDI</a></li></ul></div><div><p class="pie-titulo">Proyecto</p><ul><li><a href="https://github.com/jaso69/obd2">Código en GitHub</a></li><li><a href="https://github.com/jaso69/obd2/releases">Todas las versiones</a></li><li><a href="https://github.com/jaso69/obd2/issues">Informar de un problema</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/LICENSE">Licencia GPL</a></li></ul></div></nav>
+      <nav class="pie-columnas" aria-label="Mapa de la web"><div><p class="pie-titulo">OBD2Desk</p><ul><li><a href="/#funciones">Funciones</a></li><li><a href="/#ia">Asistente IA</a></li><li><a href="/#hardware">Qué cable necesitas</a></li><li><a href="/#compatibles">Coches compatibles</a></li><li><a href="/#guia">Primeros pasos</a></li><li><a href="/#nuevo">Novedades</a></li><li><a href="/#faq">Problemas frecuentes</a></li><li><a href="/#descargar">Descargar</a></li></ul></div><div><p class="pie-titulo">Códigos de avería</p><ul><li><a href="/codigos-obd2/">Códigos OBD2 (todas las marcas)</a></li><li><a href="/averias-vag/">Códigos de avería VAG</a></li></ul></div><div><p class="pie-titulo">Guías</p><ul><li><a href="/guias/">Todas las guías</a></li><li><a href="/guias/cable-kkl/">Cable KKL 409.1</a></li><li><a href="/guias/elm327-bluetooth-wifi/">ELM327 Bluetooth y WiFi</a></li><li><a href="/guias/grupos-1-9-tdi/">Valores medidos del 1.9 TDI</a></li></ul></div><div><p class="pie-titulo">Proyecto</p><ul><li><a href="https://github.com/jaso69/obd2/releases">Todas las versiones</a></li><li><a href="https://github.com/jaso69/obd2/issues">Informar de un problema</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/LICENSE">Licencia</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/TERCEROS.txt">Componentes de terceros</a></li></ul></div></nav>
       <!-- /pie -->
-    <p><strong>OBD2Desk</strong> es software libre bajo <a href="https://github.com/jaso69/obd2/blob/main/LICENSE">licencia GPL (versión 3 o posterior)</a>. Código en <a href="https://github.com/jaso69/obd2">github.com/jaso69/obd2</a>.</p>
+    <p><strong>OBD2Desk</strong> © 2026 jaso69. Programa gratuito, también para uso profesional; no se permite venderlo ni redistribuirlo (<a href="https://github.com/jaso69/obd2/blob/main/LICENSE">licencia</a>).</p>
     <p class="legal">Proyecto independiente, sin relación con SEAT, Volkswagen Group, Bosch, FTDI, Elm Electronics, Anthropic, OpenAI ni DeepSeek. Las marcas pertenecen a sus propietarios. El programa se ofrece tal cual, sin garantía; úsalo bajo tu responsabilidad. No realices pruebas que distraigan de la conducción. Las sugerencias del asistente de IA son orientativas y no sustituyen a un taller.</p>
   </div>
 </footer>

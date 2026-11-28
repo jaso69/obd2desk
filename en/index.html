@@ -25,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="apple-touch-icon" href="../img/icono.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"OBD2Desk","url":"https://www.obd2desk.com/en/","description":"Free, open-source desktop program to diagnose cars: older VAG cars with a KKL cable (KW1281) and any OBD2 car with an ELM327, with an AI assistant.","inLanguage":["es","en"],"applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 10, Windows 11, Linux","isAccessibleForFree":true,"license":"https://www.gnu.org/licenses/gpl-3.0.html","downloadUrl":"https://github.com/jaso69/obd2/releases","image":"https://www.obd2desk.com/img/en/og.jpg","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"OBD2Desk","url":"https://www.obd2desk.com/en/","description":"Free desktop program to diagnose cars: older VAG cars with a KKL cable (KW1281) and any OBD2 car with an ELM327, with an AI assistant.","inLanguage":["es","en"],"applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 10, Windows 11, Linux","isAccessibleForFree":true,"downloadUrl":"https://github.com/jaso69/obd2/releases","image":"https://www.obd2desk.com/img/en/og.jpg","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}
 </script>
 <link rel="stylesheet" href="../estilo.css">
 </head>
@@ -58,7 +58,7 @@
 <!-- ============ HOME ============ -->
 <section id="inicio" class="portada">
   <div class="contenedor">
-    <p class="etiqueta">Free · Open source (GPL) · Windows and Linux</p>
+    <p class="etiqueta">Free · Windows and Linux · English and Spanish</p>
     <a class="anuncio" href="#nuevo"><span class="nuevo">New · v1.0</span> Scan every control unit in the car with an ELM327 <span aria-hidden="true">→</span></a>
     <h1>Diagnose your car<br><span class="acento">from your laptop</span></h1>
     <p class="entradilla">Fault codes from every control unit, live values and an AI assistant that runs the checks for you.
@@ -66,7 +66,7 @@
     <div class="botones">
       <a class="boton boton-principal" data-descarga="windows" href="https://github.com/jaso69/obd2/releases"><span aria-hidden="true">⬇</span> Download for Windows</a>
       <a class="boton boton-principal" data-descarga="linux" href="https://github.com/jaso69/obd2/releases"><span aria-hidden="true">⬇</span> Download for Linux</a>
-      <a class="boton boton-secundario" href="https://github.com/jaso69/obd2">View on GitHub</a>
+      <a class="boton boton-secundario" href="https://github.com/jaso69/obd2/releases">All versions</a>
     </div>
     <figure class="captura captura-portada">
       <a href="../img/en/panel-kkl.webp" class="ampliar"><img src="../img/en/panel-kkl.webp" srcset="../img/en/panel-kkl-1000.webp 1000w, ../img/en/panel-kkl.webp 2015w" sizes="(max-width: 1148px) calc(100vw - 48px), 1100px" width="2015" height="1200" fetchpriority="high"
@@ -131,7 +131,7 @@
         <span class="mas">Read more <span aria-hidden="true">→</span></span>
       </a>
     </div>
-    <p class="aclaracion">Everything that has arrived, version by version, in <a href="#novedades">What's new in each version</a>.</p>
+    <p class="aclaracion">Everything that has arrived, version by version, in <a href="#novedades">What's new in each version</a>. The program's <em>Help</em> tab explains each new feature step by step.</p>
   </div>
 </section>
 
@@ -235,7 +235,7 @@
     <div class="fila-funcion invertida">
       <div class="texto-funcion">
         <h3>Built-in manual</h3>
-        <p>The <em>Help</em> tab explains every part of the program: which cable to use and how to connect it, what each tab shows, how fuel consumption is calculated, what the AI assistant does with your data and where recordings, reports and history are saved.</p>
+        <p>The <em>Help</em> tab explains every part of the program, starting with the <strong>new features</strong> of each version: which cable to use and how to connect it, what each tab shows, how fuel consumption is calculated, what the AI assistant does with your data and where recordings, reports and history are saved.</p>
         <p>It is in English and Spanish, like the rest of the program, and works offline.</p>
       </div>
       <figure class="captura"><a href="../img/en/ayuda.webp" class="ampliar"><img src="../img/en/ayuda.webp" srcset="../img/en/ayuda-1000.webp 1000w, ../img/en/ayuda.webp 2015w" sizes="(max-width: 960px) calc(100vw - 48px), 640px" width="2015" height="1200" loading="lazy" alt="Help tab with the section index and the manual"></a></figure>
@@ -474,7 +474,7 @@
 <section id="descargar" class="seccion seccion-alterna">
   <div class="contenedor">
     <h2>Download and install</h2>
-    <p class="intro" id="version-actual">Free and open source. Every version is on <a href="https://github.com/jaso69/obd2/releases">GitHub Releases</a>.</p>
+    <p class="intro" id="version-actual">Free, with no sign-up and no ads. Every version is on <a href="https://github.com/jaso69/obd2/releases">GitHub Releases</a>.</p>
 
     <div class="dos">
       <div class="tarjeta tarjeta-grande">
@@ -501,7 +501,6 @@ sudo usermod -aG dialout $USER</code></pre>
         </ol>
       </div>
     </div>
-    <p class="aclaracion">Prefer the source code? With Python 3.10+ and tkinter: <code>pip install -r requirements.txt</code> and <code>python gui.py</code>. Instructions in the <a href="https://github.com/jaso69/obd2#readme">README</a>.</p>
   </div>
 </section>
 
@@ -551,7 +550,7 @@ sudo usermod -aG dialout $USER</code></pre>
     <details><summary>The assistant says “Invalid API key”, “no credit” or “model not found”</summary>
       <p>Check the key and billing on the provider's website. If the model doesn't exist, change its name in the AI settings.</p></details>
     <details><summary>Windows warns that the program isn't safe</summary>
-      <p>That's SmartScreen: the executable isn't digitally signed. Click <em>More info → Run anyway</em>. The source code is public on GitHub.</p></details>
+      <p>That's SmartScreen: the executable isn't digitally signed. Click <em>More info → Run anyway</em>. Only download it from this website or from GitHub (jaso69/obd2).</p></details>
   </div>
 </section>
 
@@ -560,6 +559,13 @@ sudo usermod -aG dialout $USER</code></pre>
   <div class="contenedor contenedor-estrecho">
     <h2>What's new in each version</h2>
     <p class="intro">What has been added to OBD2Desk over time. Full details of every version are on <a href="https://github.com/jaso69/obd2/releases">GitHub Releases</a>.</p>
+    <div class="version">
+      <h3>v1.0.1 <time datetime="2026-11-28">28 November 2026</time></h3>
+      <ul>
+        <li><strong>Help</strong> with a section for each new feature: control unit scan, code descriptions, outputs and settings, adaptation and coding.</li>
+        <li>New licence: still free, also for professional use, but no longer open source.</li>
+      </ul>
+    </div>
     <div class="version">
       <h3>v1.0.0 <time datetime="2026-11-28">28 November 2026</time></h3>
       <ul>
@@ -659,9 +665,9 @@ sudo usermod -aG dialout $USER</code></pre>
 <footer class="pie">
   <div class="contenedor">
     <!-- pie -->
-      <nav class="pie-columnas" aria-label="Site map"><div><p class="pie-titulo">OBD2Desk</p><ul><li><a href="/en/#funciones">Features</a></li><li><a href="/en/#ia">AI assistant</a></li><li><a href="/en/#hardware">Which cable you need</a></li><li><a href="/en/#compatibles">Compatible cars</a></li><li><a href="/en/#guia">Getting started</a></li><li><a href="/en/#nuevo">What&#x27;s new</a></li><li><a href="/en/#faq">Troubleshooting</a></li><li><a href="/en/#descargar">Download</a></li></ul></div><div><p class="pie-titulo">Fault codes</p><ul><li><a href="/en/obd2-codes/">OBD2 codes (every make)</a></li><li><a href="/en/vag-fault-codes/">VAG fault codes</a></li></ul></div><div><p class="pie-titulo">Guides</p><ul><li><a href="/en/guides/">All guides</a></li><li><a href="/en/guides/kkl-cable/">KKL 409.1 cable</a></li><li><a href="/en/guides/elm327-bluetooth-wifi/">ELM327 Bluetooth and WiFi</a></li><li><a href="/en/guides/1-9-tdi-measuring-blocks/">1.9 TDI measuring blocks</a></li></ul></div><div><p class="pie-titulo">Project</p><ul><li><a href="https://github.com/jaso69/obd2">Source code on GitHub</a></li><li><a href="https://github.com/jaso69/obd2/releases">All versions</a></li><li><a href="https://github.com/jaso69/obd2/issues">Report a problem</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/LICENSE">GPL license</a></li></ul></div></nav>
+      <nav class="pie-columnas" aria-label="Site map"><div><p class="pie-titulo">OBD2Desk</p><ul><li><a href="/en/#funciones">Features</a></li><li><a href="/en/#ia">AI assistant</a></li><li><a href="/en/#hardware">Which cable you need</a></li><li><a href="/en/#compatibles">Compatible cars</a></li><li><a href="/en/#guia">Getting started</a></li><li><a href="/en/#nuevo">What&#x27;s new</a></li><li><a href="/en/#faq">Troubleshooting</a></li><li><a href="/en/#descargar">Download</a></li></ul></div><div><p class="pie-titulo">Fault codes</p><ul><li><a href="/en/obd2-codes/">OBD2 codes (every make)</a></li><li><a href="/en/vag-fault-codes/">VAG fault codes</a></li></ul></div><div><p class="pie-titulo">Guides</p><ul><li><a href="/en/guides/">All guides</a></li><li><a href="/en/guides/kkl-cable/">KKL 409.1 cable</a></li><li><a href="/en/guides/elm327-bluetooth-wifi/">ELM327 Bluetooth and WiFi</a></li><li><a href="/en/guides/1-9-tdi-measuring-blocks/">1.9 TDI measuring blocks</a></li></ul></div><div><p class="pie-titulo">Project</p><ul><li><a href="https://github.com/jaso69/obd2/releases">All versions</a></li><li><a href="https://github.com/jaso69/obd2/issues">Report a problem</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/LICENSE">Licence</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/TERCEROS.txt">Third-party components</a></li></ul></div></nav>
       <!-- /pie -->
-    <p><strong>OBD2Desk</strong> is free software under the <a href="https://github.com/jaso69/obd2/blob/main/LICENSE">GNU GPL (version 3 or later)</a>. Source code at <a href="https://github.com/jaso69/obd2">github.com/jaso69/obd2</a>.</p>
+    <p><strong>OBD2Desk</strong> © 2026 jaso69. Free program, also for professional use; selling or redistributing it is not allowed (<a href="https://github.com/jaso69/obd2/blob/main/LICENSE">licence</a>).</p>
     <p class="legal">Independent project, not affiliated with SEAT, Volkswagen Group, Bosch, FTDI, Elm Electronics, Anthropic, OpenAI or DeepSeek. Trademarks belong to their respective owners. The program is provided as is, without warranty; use it at your own risk. Do not perform tests that distract you from driving. The AI assistant's suggestions are for guidance only and are no substitute for a professional workshop.</p>
   </div>
 </footer>
