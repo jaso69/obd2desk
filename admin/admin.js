@@ -11,7 +11,7 @@
       headers: { Authorization: "Bearer " + clave, "Content-Type": "application/json" },
       body: datos ? JSON.stringify(datos) : undefined
     }).then(function (r) {
-      if (r.status === 401) { salir("Contraseña incorrecta."); throw new Error("401"); }
+      if (r.status === 401) { salir("Contraseña incorrecta. Es la variable ADMIN_CLAVE de Vercel (mínimo 12 caracteres; tras cambiarla, Redeploy)."); throw new Error("401"); }
       if (!r.ok) throw new Error(r.status);
       return r.json();
     });
