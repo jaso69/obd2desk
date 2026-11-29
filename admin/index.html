@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Moderación de opiniones · OBD2Desk</title>
+<link rel="icon" href="/img/icono.png">
+<link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+<main class="seccion">
+  <div class="contenedor contenedor-estrecho">
+    <h1>Moderación de opiniones</h1>
+    <form id="ad-entrar" class="op-form">
+      <label>Contraseña de moderación<input id="ad-clave" type="password" autocomplete="current-password" required></label>
+      <button class="boton boton-principal" type="submit">Entrar</button>
+      <p id="ad-error" class="op-estado op-error" role="status"></p>
+    </form>
+    <div id="ad-panel" hidden>
+      <p class="ad-barra"><span id="ad-cuenta"></span>
+        <button id="ad-recargar" class="boton boton-secundario boton-peque" type="button">Recargar</button>
+        <button id="ad-salir" class="boton boton-secundario boton-peque" type="button">Salir</button></p>
+      <div id="ad-lista" class="op-lista"></div>
+    </div>
+  </div>
+</main>
+<script src="/admin/admin.js"></script>
+</body>
+</html>

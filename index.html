@@ -556,8 +556,44 @@ sudo usermod -aG dialout $USER</code></pre>
   </div>
 </section>
 
+<!-- ============ OPINIONES ============ -->
+<section id="opiniones" class="seccion">
+  <div class="contenedor contenedor-estrecho">
+    <h2>Opiniones de los usuarios</h2>
+    <p class="intro">¿Qué te parece OBD2Desk? Cuéntanos tu experiencia o propón ideas para las próximas versiones. Revisamos cada mensaje antes de publicarlo.</p>
+    <div id="op-resumen" class="op-resumen" hidden></div>
+    <div id="op-lista" class="op-lista"><noscript><p class="op-vacio">Activa JavaScript para ver las opiniones y dejar la tuya.</p></noscript></div>
+    <button id="op-mas" class="boton boton-secundario" type="button" hidden>Ver más opiniones</button>
+
+    <form id="op-form" class="op-form" novalidate>
+      <h3>Deja tu opinión</h3>
+      <fieldset class="op-puntuacion">
+        <legend>Puntuación</legend>
+        <div class="op-estrellas-elegir">
+          <input type="radio" id="op-e5" name="estrellas" value="5"><label for="op-e5" title="5 estrellas"><span class="solo-lector">5 estrellas</span></label>
+          <input type="radio" id="op-e4" name="estrellas" value="4"><label for="op-e4" title="4 estrellas"><span class="solo-lector">4 estrellas</span></label>
+          <input type="radio" id="op-e3" name="estrellas" value="3"><label for="op-e3" title="3 estrellas"><span class="solo-lector">3 estrellas</span></label>
+          <input type="radio" id="op-e2" name="estrellas" value="2"><label for="op-e2" title="2 estrellas"><span class="solo-lector">2 estrellas</span></label>
+          <input type="radio" id="op-e1" name="estrellas" value="1"><label for="op-e1" title="1 estrella"><span class="solo-lector">1 estrella</span></label>
+        </div>
+      </fieldset>
+      <div class="op-fila">
+        <label>Nombre<input name="nombre" type="text" maxlength="40" autocomplete="nickname" required></label>
+        <label>Tipo de mensaje<select name="tipo"><option value="opinion">Opinión</option><option value="idea">Idea o sugerencia</option><option value="problema">Problema</option></select></label>
+      </div>
+      <label>Mensaje<textarea name="mensaje" rows="5" maxlength="1500" required placeholder="Qué coche y qué cable usas, qué te ha gustado, qué echas en falta…"></textarea></label>
+      <label>Correo (opcional, no se publica)<input name="correo" type="email" maxlength="254" autocomplete="email" placeholder="Solo si quieres que te respondamos"></label>
+      <div class="op-trampa" aria-hidden="true"><label>Web<input name="web" type="text" tabindex="-1" autocomplete="off"></label></div>
+      <label class="op-acepto"><input name="acepto" type="checkbox"> He leído la nota de privacidad y acepto que se publiquen mi nombre, la puntuación y el mensaje.</label>
+      <p class="op-privacidad">Privacidad: publicamos solo el nombre, la puntuación y el mensaje, después de revisarlos. El correo es opcional, nunca se publica y solo lo usamos para responderte. No guardamos tu IP (solo una huella cifrada para frenar el spam). Los datos se guardan en servidores de la Unión Europea. Para borrar tu opinión o tus datos, escribe a <a href="mailto:contact@obd2desk.com">contact@obd2desk.com</a>.</p>
+      <button class="boton boton-principal" type="submit">Enviar opinión</button>
+      <p id="op-estado" class="op-estado" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
 <!-- ============ NOVEDADES ============ -->
-<section id="novedades" class="seccion">
+<section id="novedades" class="seccion seccion-alterna">
   <div class="contenedor contenedor-estrecho">
     <h2>Novedades por versión</h2>
     <p class="intro">Lo que ha ido llegando a OBD2Desk. El detalle de cada versión está en <a href="https://github.com/jaso69/obd2/releases">GitHub Releases</a>.</p>
@@ -667,7 +703,7 @@ sudo usermod -aG dialout $USER</code></pre>
 <footer class="pie">
   <div class="contenedor">
     <!-- pie -->
-      <nav class="pie-columnas" aria-label="Mapa de la web"><div><p class="pie-titulo">OBD2Desk</p><ul><li><a href="/#funciones">Funciones</a></li><li><a href="/#ia">Asistente IA</a></li><li><a href="/#hardware">Qué cable necesitas</a></li><li><a href="/#compatibles">Coches compatibles</a></li><li><a href="/#guia">Primeros pasos</a></li><li><a href="/#nuevo">Novedades</a></li><li><a href="/#faq">Problemas frecuentes</a></li><li><a href="/#descargar">Descargar</a></li></ul></div><div><p class="pie-titulo">Códigos de avería</p><ul><li><a href="/codigos-obd2/">Códigos OBD2 (todas las marcas)</a></li><li><a href="/averias-vag/">Códigos de avería VAG</a></li></ul></div><div><p class="pie-titulo">Guías</p><ul><li><a href="/guias/">Todas las guías</a></li><li><a href="/guias/cable-kkl/">Cable KKL 409.1</a></li><li><a href="/guias/elm327-bluetooth-wifi/">ELM327 Bluetooth y WiFi</a></li><li><a href="/guias/grupos-1-9-tdi/">Valores medidos del 1.9 TDI</a></li></ul></div><div><p class="pie-titulo">Proyecto</p><ul><li>Contacto: <a class="pie-correo" href="mailto:contact@obd2desk.com">contact@obd2desk.com</a></li><li><a href="https://github.com/jaso69/obd2/releases">Todas las versiones</a></li><li><a href="https://github.com/jaso69/obd2/issues">Informar de un problema</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/LICENSE">Licencia</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/TERCEROS.txt">Componentes de terceros</a></li></ul></div></nav>
+      <nav class="pie-columnas" aria-label="Mapa de la web"><div><p class="pie-titulo">OBD2Desk</p><ul><li><a href="/#funciones">Funciones</a></li><li><a href="/#ia">Asistente IA</a></li><li><a href="/#hardware">Qué cable necesitas</a></li><li><a href="/#compatibles">Coches compatibles</a></li><li><a href="/#guia">Primeros pasos</a></li><li><a href="/#nuevo">Novedades</a></li><li><a href="/#faq">Problemas frecuentes</a></li><li><a href="/#opiniones">Opiniones</a></li><li><a href="/#descargar">Descargar</a></li></ul></div><div><p class="pie-titulo">Códigos de avería</p><ul><li><a href="/codigos-obd2/">Códigos OBD2 (todas las marcas)</a></li><li><a href="/averias-vag/">Códigos de avería VAG</a></li></ul></div><div><p class="pie-titulo">Guías</p><ul><li><a href="/guias/">Todas las guías</a></li><li><a href="/guias/cable-kkl/">Cable KKL 409.1</a></li><li><a href="/guias/elm327-bluetooth-wifi/">ELM327 Bluetooth y WiFi</a></li><li><a href="/guias/grupos-1-9-tdi/">Valores medidos del 1.9 TDI</a></li></ul></div><div><p class="pie-titulo">Proyecto</p><ul><li>Contacto: <a class="pie-correo" href="mailto:contact@obd2desk.com">contact@obd2desk.com</a></li><li><a href="https://github.com/jaso69/obd2/releases">Todas las versiones</a></li><li><a href="https://github.com/jaso69/obd2/issues">Informar de un problema</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/LICENSE">Licencia</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/TERCEROS.txt">Componentes de terceros</a></li></ul></div></nav>
       <!-- /pie -->
     <p><strong>OBD2Desk</strong> © 2026 jaso69. Programa gratuito, también para uso profesional; no se permite venderlo ni redistribuirlo (<a href="https://github.com/jaso69/obd2/blob/main/LICENSE">licencia</a>).</p>
     <p class="legal">Proyecto independiente, sin relación con SEAT, Volkswagen Group, Bosch, FTDI, Elm Electronics, Anthropic, OpenAI ni DeepSeek. Las marcas pertenecen a sus propietarios. El programa se ofrece tal cual, sin garantía; úsalo bajo tu responsabilidad. No realices pruebas que distraigan de la conducción. Las sugerencias del asistente de IA son orientativas y no sustituyen a un taller.</p>
@@ -680,5 +716,6 @@ sudo usermod -aG dialout $USER</code></pre>
 </dialog>
 
 <script src="web.js"></script>
+<script src="opiniones.js"></script>
 </body>
 </html>
