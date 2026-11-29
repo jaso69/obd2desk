@@ -6,7 +6,7 @@
   var TIPOS = { opinion: "Opinión", idea: "Idea", problema: "Problema" };
 
   function api(metodo, datos) {
-    return fetch("/api/admin", {
+    return fetch("/api/admin/", {
       method: metodo,
       headers: { Authorization: "Bearer " + clave, "Content-Type": "application/json" },
       body: datos ? JSON.stringify(datos) : undefined

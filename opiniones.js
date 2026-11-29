@@ -83,7 +83,7 @@
   function cargar() {
     lista.textContent = "";
     lista.appendChild(el("p", "op-vacio", T.cargando));
-    fetch("/api/opiniones", { headers: { Accept: "application/json" } })
+    fetch("/api/opiniones/", { headers: { Accept: "application/json" } })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (d) {
         todas = d.opiniones || []; mostradas = 0;
@@ -121,7 +121,7 @@
       !datos.acepto ? "acepto" : null;
     if (fallo) { aviso(T.errores[fallo], "op-error"); return; }
     boton.disabled = true; aviso(T.enviando);
-    fetch("/api/opiniones", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(datos) })
+    fetch("/api/opiniones/", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(datos) })
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, d: d }; }); })
       .then(function (x) {
         if (x.ok) { form.reset(); aviso(T.ok, "op-ok"); }
