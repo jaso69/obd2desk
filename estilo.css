@@ -326,6 +326,7 @@ article h3 { margin-top: 24px; }
 .pie-columnas li { margin-bottom: 6px; }
 .pie .pie-columnas a { color: var(--suave); text-decoration: none; }
 .pie .pie-columnas a:hover { color: var(--texto); text-decoration: underline; }
+.pie .pie-columnas a.pie-correo { color: var(--azul); font-weight: 600; overflow-wrap: anywhere; }
 .pie-columnas + .pie-columnas { border-top: 1px solid var(--tarjeta); padding-top: 32px; }
 @media (max-width: 760px) { .pie-columnas { grid-template-columns: 1fr 1fr; } }
 .contacto { margin-top: 1.6em; padding: 14px 18px; background: var(--tarjeta); border-left: 3px solid var(--acento); border-radius: 8px; }
