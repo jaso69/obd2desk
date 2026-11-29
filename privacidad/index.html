@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · OBD2Desk</title>
+<meta name="description" content="Qué datos usan el programa de escritorio, la app Android y la web de OBD2Desk, y adónde van.">
+<meta name="theme-color" content="#111418">
+<link rel="icon" type="image/png" href="/img/icono.png">
+<link rel="apple-touch-icon" href="/img/icono.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OBD2Desk">
+<meta property="og:title" content="Política de privacidad · OBD2Desk">
+<meta property="og:description" content="Qué datos usan el programa de escritorio, la app Android y la web de OBD2Desk, y adónde van.">
+<meta property="og:image" content="https://www.obd2desk.com/img/og.jpg">
+<meta property="og:url" content="https://www.obd2desk.com/privacidad/">
+<meta property="og:locale" content="es_ES">
+<link rel="canonical" href="https://www.obd2desk.com/privacidad/">
+<link rel="alternate" hreflang="es" href="https://www.obd2desk.com/privacidad/">
+<link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://www.obd2desk.com/privacidad/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.obd2desk.com/"}, {"@type": "ListItem", "position": 2, "name": "Privacidad", "item": "https://www.obd2desk.com/privacidad/"}]}
+</script>
+<link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="contenedor cabecera-fila">
+    <a class="marca" href="/"><img src="/img/icono.png" alt="" width="32" height="32"> OBD2Desk</a>
+    <button class="menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <a href="/#funciones">Funciones</a>
+      <a href="/#ia">Asistente IA</a>
+      <a href="/#descargar">Descargar</a>
+      <a href="/codigos-obd2/">Códigos OBD2</a>
+      <a href="/averias-vag/">Averías VAG</a>
+      <a href="/guias/">Guías</a>
+      <a href="/#nuevo">Novedades</a>
+      <a class="idioma" href="/en/privacy/" hreflang="en" lang="en" data-idioma="en" title="English">EN</a>
+      <a class="boton boton-secundario boton-peque" href="https://github.com/jaso69/obd2">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<div class="contenedor contenedor-codigos">
+<nav class="migas" aria-label="Ruta"><a href="/">Inicio</a> <span aria-hidden="true">›</span> <span aria-current="page">Privacidad</span></nav>
+<h1>Política de privacidad</h1>
+<p class="intro">OBD2Desk (programa de escritorio, app Android y esta web) no tiene cuentas de usuario, publicidad, analítica ni rastreadores. Esta página explica qué datos se usan y adónde van. Última actualización: 29 de noviembre de 2026.</p>
+<h2>Datos que se quedan en tu equipo o tu móvil</h2>
+<ul>
+<li>Lo que se lee del coche (VIN, averías, datos congelados, valores medidos, consumo) se muestra en pantalla y se guarda solo en tu equipo: el historial de cada coche, los registros y las grabaciones CSV que hagas.</li>
+<li>En la app Android, el historial está en la carpeta privada de la app y los CSV en Descargas/OBD2Desk. Al desinstalar la app se borra todo salvo los CSV de Descargas.</li>
+<li>Las claves de API del asistente se guardan solo en tu equipo; en Android, cifradas con el almacén de claves del sistema (AndroidKeyStore).</li>
+<li>Nada de esto se envía a OBD2Desk: no tenemos servidores que lo reciban.</li>
+</ul>
+<h2>Bluetooth y WiFi</h2>
+<p>La app pide el permiso de Bluetooth («Dispositivos cercanos») solo para conectar con el adaptador ELM327 que hayas emparejado. No busca otros dispositivos ni usa la ubicación. Con un ELM327 WiFi, la conexión es directa con el adaptador en tu red local.</p>
+<h2>Asistente IA (opcional)</h2>
+<p>Solo si lo usas, con tu propia clave, se envían al proveedor que elijas (Anthropic, OpenAI o DeepSeek) tus mensajes y los datos que el asistente lee para el diagnóstico: datos del vehículo (incluido el VIN), averías, valores medidos, historial del coche y, si lo pides, el registro de comunicación. Se envían directamente desde tu equipo o tu móvil al proveedor, sin pasar por OBD2Desk, y los trata según su propia política:
+<a href="https://www.anthropic.com/legal/privacy">Anthropic</a> · <a href="https://openai.com/policies/privacy-policy/">OpenAI</a> · <a href="https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html">DeepSeek</a>.</p>
+<h2>Aviso de versión nueva</h2>
+<p>El programa de escritorio consulta GitHub al arrancar para saber si hay una versión nueva. Esa consulta no lleva ningún dato tuyo ni del coche.</p>
+<h2>Opiniones en la web</h2>
+<p>Si dejas una opinión publicamos solo el nombre, la puntuación y el mensaje, después de revisarlos. El correo es opcional, nunca se publica y solo lo usamos para responderte. No guardamos tu IP (solo una huella cifrada para frenar el spam). Los datos se guardan en servidores de la Unión Europea (Neon) y la web se sirve con Vercel.</p>
+<h2>Menores</h2>
+<p>OBD2Desk no está dirigido a menores de 16 años y no recoge datos de ellos a sabiendas.</p>
+<h2>Contacto y borrado</h2>
+<p>Para cualquier pregunta, o para borrar tu opinión o tus datos, escribe a <a href="mailto:contact@obd2desk.com">contact@obd2desk.com</a>. Los datos de tu equipo o tu móvil los borras tú: borrando el historial desde el programa o la app, o desinstalándolos.</p>
+</div>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <nav class="pie-columnas" aria-label="Mapa de la web"><div><p class="pie-titulo">OBD2Desk</p><ul><li><a href="/#funciones">Funciones</a></li><li><a href="/#ia">Asistente IA</a></li><li><a href="/#hardware">Qué cable necesitas</a></li><li><a href="/#compatibles">Coches compatibles</a></li><li><a href="/#guia">Primeros pasos</a></li><li><a href="/#nuevo">Novedades</a></li><li><a href="/#faq">Problemas frecuentes</a></li><li><a href="/#opiniones">Opiniones</a></li><li><a href="/#descargar">Descargar</a></li></ul></div><div><p class="pie-titulo">Códigos de avería</p><ul><li><a href="/codigos-obd2/">Códigos OBD2 (todas las marcas)</a></li><li><a href="/averias-vag/">Códigos de avería VAG</a></li></ul></div><div><p class="pie-titulo">Guías</p><ul><li><a href="/guias/">Todas las guías</a></li><li><a href="/guias/cable-kkl/">Cable KKL 409.1</a></li><li><a href="/guias/elm327-bluetooth-wifi/">ELM327 Bluetooth y WiFi</a></li><li><a href="/guias/grupos-1-9-tdi/">Valores medidos del 1.9 TDI</a></li></ul></div><div><p class="pie-titulo">Proyecto</p><ul><li>Contacto: <a class="pie-correo" href="mailto:contact@obd2desk.com">contact@obd2desk.com</a></li><li><a href="/privacidad/">Privacidad</a></li><li><a href="https://github.com/jaso69/obd2/releases">Todas las versiones</a></li><li><a href="https://github.com/jaso69/obd2/issues">Informar de un problema</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/LICENSE">Licencia</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/TERCEROS.txt">Componentes de terceros</a></li></ul></div></nav>
+    <p><strong>OBD2Desk</strong> © 2026 jaso69. Programa gratuito, también para uso profesional; no se permite venderlo ni redistribuirlo (<a href="https://github.com/jaso69/obd2/blob/main/LICENSE">licencia</a>).</p>
+    <p class="legal">Proyecto independiente, sin relación con SEAT, Volkswagen Group ni Bosch. Las marcas pertenecen a sus propietarios. La información se ofrece tal cual, sin garantía; para reparar, sigue el manual de taller.</p>
+  </div>
+</footer>
+
+<script src="/averias.js"></script>
+</body>
+</html>
