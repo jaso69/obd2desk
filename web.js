@@ -64,6 +64,7 @@ fetch("https://api.github.com/repos/jaso69/obd2/releases?per_page=10")
   .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
   .then((releases) => {
     const publicadas = releases.filter((r) => !r.draft);
+    const escritorio = publicadas.filter((r) => !r.tag_name.startsWith("android-"));   // la app Android va aparte
     const buscar = (patron) => {
       for (const r of publicadas) {
         const a = r.assets.find((x) => patron.test(x.name));
@@ -71,7 +72,7 @@ fetch("https://api.github.com/repos/jaso69/obd2/releases?per_page=10")
       }
       return null;
     };
-    const archivos = { windows: buscar(/\.exe$/i), linux: buscar(/linux.*\.tar\.gz$/i) };
+    const archivos = { windows: buscar(/\.exe$/i), linux: buscar(/linux.*\.tar\.gz$/i), android: buscar(/\.apk$/i) };
     document.querySelectorAll("[data-descarga]").forEach((b) => {
       const f = archivos[b.dataset.descarga];
       if (f) {
@@ -81,8 +82,8 @@ fetch("https://api.github.com/repos/jaso69/obd2/releases?per_page=10")
         b.title = T.sinPaquete;
       }
     });
-    if (publicadas.length) {
-      const v = publicadas[0];
+    if (escritorio.length) {
+      const v = escritorio[0];
       const fecha = new Date(v.published_at).toLocaleDateString(T.locale, { day: "numeric", month: "long", year: "numeric" });
       document.getElementById("version-actual").innerHTML =
         T.version(v.tag_name, fecha) +
