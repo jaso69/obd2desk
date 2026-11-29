@@ -96,7 +96,7 @@
   <div class="contenedor">
     <p class="etiqueta">New · Android app</p>
     <h2>OBD2Desk on your phone too</h2>
-    <p class="intro">The same OBD2 diagnostics as the program, on your Android phone with a Bluetooth or WiFi ELM327: no laptop and no cables across the car. Free, no ads, no sign-up.</p>
+    <p class="intro">The same OBD2 diagnostics as the program, on your Android phone with a Bluetooth (classic or LE) or WiFi ELM327: no laptop and no cables across the car. Free, no ads, no sign-up.</p>
     <div class="moviles">
       <a href="../img/en/android-panel.webp" class="ampliar"><img src="../img/en/android-panel.webp" width="540" height="1072" loading="lazy" alt="Android app: dashboard with engine speed, vehicle speed, coolant and engine load gauges"></a>
       <a href="../img/en/android-averias.webp" class="ampliar"><img src="../img/en/android-averias.webp" width="540" height="1072" loading="lazy" alt="Android app: stored and pending fault codes with their description and the check engine light on"></a>
@@ -111,14 +111,15 @@
           <li><strong>Scans every control unit</strong> over CAN (VAG, Renault, Dacia, Peugeot and Citroën, based on the VIN).</li>
           <li><strong>Gauge dashboard</strong>, live values for any PID with <strong>CSV recording</strong> (opens in the desktop program's viewer), <strong>fuel consumption</strong> and a <strong>0-100 timer</strong>.</li>
           <li><strong>History of each car</strong> by its VIN, compared with the previous diagnosis.</li>
+          <li><strong>Diagnostic report</strong> to save as PDF or share: vehicle, fault codes, freeze frame, monitors and scan.</li>
           <li><strong>AI assistant</strong> with Claude, OpenAI or DeepSeek and your own key, just like on the desktop.</li>
         </ul>
-        <p class="pequeno">Tested in a car with a Bluetooth ELM327. The KKL cable for older VAG cars is still desktop-only.</p>
+        <p class="pequeno">Tested in a car with classic Bluetooth and Bluetooth LE ELM327s. The KKL cable for older VAG cars is still desktop-only.</p>
       </div>
       <div class="tarjeta tarjeta-grande">
         <h3>Download</h3>
         <a class="boton boton-principal" data-descarga="android" href="https://github.com/jaso69/obd2/releases"><span aria-hidden="true">⬇</span> Download APK</a>
-        <p class="pequeno">Android 8.0 or later · <strong>Classic Bluetooth</strong> ELM327 (paired first in the phone's settings) or <strong>WiFi</strong>. Bluetooth LE-only adapters are not supported yet.</p>
+        <p class="pequeno">Android 8.0 or later · <strong>Classic Bluetooth</strong> ELM327 (paired first in the phone's settings), <strong>Bluetooth LE</strong> (the “for iPhone” ones, Vgate iCar Pro BLE, OBDLink CX…; no pairing) or <strong>WiFi</strong>.</p>
         <p><strong>Coming soon to Google Play.</strong> Until then, install it from here; once it is on Play, the Play app will install over this one without losing your history.</p>
         <ol class="lista-pasos">
           <li>Open this link on your phone and download the <code>.apk</code> file.</li>
@@ -442,7 +443,7 @@
           <li>Many clones claim “v2.1” but are incomplete v1.0; the program is built to work with them.</li>
         </ul>
         <ul class="lista-no">
-          <li><strong>BLE-only</strong> ELM327 adapters (some made for iPhone) don't work: they don't create a serial port.</li>
+          <li><strong>BLE-only</strong> ELM327 adapters (some made for iPhone) don't work on a computer: they don't create a serial port. They do work with the <a href="#android">Android app</a>.</li>
           <li>The ELM327 can't do KW1281: for an older VAG car you need the KKL cable.</li>
         </ul>
       </div>
@@ -637,6 +638,13 @@ sudo usermod -aG dialout $USER</code></pre>
   <div class="contenedor contenedor-estrecho">
     <h2>What's new in each version</h2>
     <p class="intro">What has been added to OBD2Desk over time. Full details of every version are on <a href="https://github.com/jaso69/obd2/releases">GitHub Releases</a>.</p>
+    <div class="version">
+      <h3>Android app 0.2.0 <time datetime="2026-11-29">29 November 2026</time></h3>
+      <ul>
+        <li><strong>Bluetooth LE adapters</strong> (the “for iPhone” ones, Vgate iCar Pro BLE, OBDLink CX…): the app scans for them and connects without pairing.</li>
+        <li><strong>Diagnostic report</strong> from Faults or requested from the AI assistant: saved on the phone, then opened, saved as PDF or shared.</li>
+      </ul>
+    </div>
     <div class="version">
       <h3>Android app 0.1.0 <time datetime="2026-11-29">29 November 2026</time></h3>
       <ul>

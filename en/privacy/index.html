@@ -61,7 +61,7 @@
 <li>None of this is sent to OBD2Desk: we have no servers that receive it.</li>
 </ul>
 <h2>Bluetooth and WiFi</h2>
-<p>The app asks for the Bluetooth permission ("Nearby devices") only to connect to the ELM327 adapter you have paired. It does not scan for other devices or use your location. With a WiFi ELM327, the connection goes straight to the adapter on your local network.</p>
+<p>The app asks for the Bluetooth permission ("Nearby devices") only to connect to the ELM327 adapter. With a Bluetooth LE adapter, it scans for nearby devices only while you tap "Scan" and so that you can choose yours; the list is not stored or sent anywhere. On Android 11 or earlier, the system also requires the location permission for that scan: the app does not read or store your location. With a WiFi ELM327, the connection goes straight to the adapter on your local network.</p>
 <h2>AI assistant (optional)</h2>
 <p>Only if you use it, with your own key, your messages and the data the assistant reads for the diagnosis are sent to the provider you choose (Anthropic, OpenAI or DeepSeek): vehicle data (including the VIN), fault codes, live data, the car's history and, if you ask for it, the communication log. They go straight from your computer or phone to the provider, never through OBD2Desk, and are handled under the provider's own policy:
 <a href="https://www.anthropic.com/legal/privacy">Anthropic</a> · <a href="https://openai.com/policies/privacy-policy/">OpenAI</a> · <a href="https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html">DeepSeek</a>.</p>
