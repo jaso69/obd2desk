@@ -222,7 +222,7 @@
     <div class="fila-funcion invertida" id="averias">
       <div class="texto-funcion">
         <h3>Averías</h3>
-        <p>Códigos VAG de 5 cifras con el componente, el tipo de fallo y si es intermitente; también los 16xxx-18xxx de los VAG con OBD, traducidos a su código P, con <strong>más de 500 códigos P1</strong> propios de VAG descritos (también al leerlos por OBD2). Con <strong>Escanear todos los módulos</strong> recorre motor, cambio, ABS, airbag, cuadro, confort… y te lista las averías de cada uno, por cable KKL y también <a href="#nuevo">con ELM327 por CAN</a>.</p>
+        <p>Códigos VAG de 5 cifras con el componente, el tipo de fallo y si es intermitente (<strong>unos 1600 códigos clásicos</strong> descritos y los 83 tipos de fallo); también los 16xxx-18xxx de los VAG con OBD, traducidos a su código P, con <strong>más de 500 códigos P1</strong> propios de VAG descritos (también al leerlos por OBD2). Con <strong>Escanear todos los módulos</strong> recorre motor, cambio, ABS, airbag, cuadro, confort… y te lista las averías de cada uno, por cable KKL y también <a href="#nuevo">con ELM327 por CAN</a>.</p>
         <p>En OBD2, averías memorizadas, pendientes y <strong>permanentes</strong>, el testigo MIL y los <strong>datos congelados</strong>: régimen, temperatura, carga y demás valores del motor en el momento exacto en que saltó la avería.</p>
         <p>Puedes borrarlas (siempre pide confirmación) y <strong>generar un informe</strong> para imprimir o guardar en PDF, útil para el taller o al vender el coche. Recuerda: borrar un código no repara la avería.</p>
         <p>¿Qué significa un código? Búscalo en la <a href="codigos-obd2/">lista de códigos OBD2</a>, válida para cualquier marca, o en la de <a href="averias-vag/">códigos de avería VAG</a>.</p>
@@ -337,7 +337,7 @@
     <table class="tabla tabla-cables">
       <thead><tr><th>Función</th><th>Cable KKL · VAG KW1281</th><th>ELM327 · OBD2</th></tr></thead>
       <tbody>
-        <tr><td>Leer y borrar averías</td><td class="si"><span class="sr">Sí. </span><span class="marca-si" aria-hidden="true">✓</span> <span>códigos VAG de 5 cifras, con tipo de fallo e intermitente</span></td><td class="si"><span class="sr">Sí. </span><span class="marca-si" aria-hidden="true">✓</span> <span>memorizadas, pendientes y permanentes; 9533 códigos genéricos de cualquier marca y P1 de VAG descritos</span></td></tr>
+        <tr><td>Leer y borrar averías</td><td class="si"><span class="sr">Sí. </span><span class="marca-si" aria-hidden="true">✓</span> <span>códigos VAG de 5 cifras (unos 1600 descritos), con tipo de fallo e intermitente</span></td><td class="si"><span class="sr">Sí. </span><span class="marca-si" aria-hidden="true">✓</span> <span>memorizadas, pendientes y permanentes; 9533 códigos genéricos de cualquier marca y P1 de VAG descritos</span></td></tr>
         <tr><td>Escanear todas las centralitas</td><td class="si"><span class="sr">Sí. </span><span class="marca-si" aria-hidden="true">✓</span> <span>21 direcciones: motor, ABS, airbag, cuadro, confort…</span></td><td class="si"><span class="sr">Sí. </span><span class="marca-si" aria-hidden="true">✓</span> <span>por CAN (UDS): VAG, Renault, Dacia, Peugeot y Citroën; en otras marcas, motor y cambio</span></td></tr>
         <tr><td>Datos congelados de la avería</td><td class="no"><span aria-hidden="true">—</span><span class="sr">No</span></td><td class="si"><span class="sr">Sí. </span><span class="marca-si" aria-hidden="true">✓</span></td></tr>
         <tr><td>Monitores de preparación (ITV)</td><td class="no"><span aria-hidden="true">—</span><span class="sr">No</span></td><td class="si"><span class="sr">Sí. </span><span class="marca-si" aria-hidden="true">✓</span></td></tr>
@@ -639,6 +639,13 @@ sudo usermod -aG dialout $USER</code></pre>
   <div class="contenedor contenedor-estrecho">
     <h2>Novedades por versión</h2>
     <p class="intro">Lo que ha ido llegando a OBD2Desk. El detalle de cada versión está en <a href="https://github.com/jaso69/obd2/releases">GitHub Releases</a>.</p>
+    <div class="version">
+      <h3>v1.0.3 <time datetime="2026-12-08">8 de diciembre de 2026</time></h3>
+      <ul>
+        <li><strong>Muchas más averías VAG por cable KKL</strong>: unos 1600 códigos de 5 cifras con su descripción (antes unos 90): motor, cambio, ABS, airbag, confort, cierre centralizado, elevalunas, climatización, cuadro, radio, aparcamiento… Puedes consultarlos en la <a href="/averias-vag/">lista de códigos de avería VAG</a>.</li>
+        <li><strong>Los 83 tipos de fallo</strong> (antes 27): «Sin comunicación», «Sin ajustar o ajuste incorrecto»… Ya no salen como «Desconocido» en el escaneo de módulos, la pestaña Averías, el informe ni el asistente IA.</li>
+      </ul>
+    </div>
     <div class="version">
       <h3>App Android 0.2.0 <time datetime="2026-11-29">29 de noviembre de 2026</time></h3>
       <ul>

@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VAG fault codes (VW, Audi, SEAT, Skoda): list and meaning · OBD2Desk</title>
-<meta name="description" content="Meaning of 1630 VAG fault codes for Volkswagen, Audi, SEAT and Skoda: classic 5-digit codes, 16xxx (P0) and 17xxx-18xxx (P1), with search and fault types.">
+<meta name="description" content="Meaning of 3124 VAG fault codes for Volkswagen, Audi, SEAT and Skoda: classic 5-digit codes (00xxx-01xxx and 19xxx), 16xxx (P0) and 17xxx-18xxx (P1), with search and fault types.">
 <meta name="theme-color" content="#111418">
 <link rel="icon" type="image/png" href="/img/icono.png">
 <link rel="apple-touch-icon" href="/img/icono.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="OBD2Desk">
 <meta property="og:title" content="VAG fault codes (VW, Audi, SEAT, Skoda): list and meaning · OBD2Desk">
-<meta property="og:description" content="Meaning of 1630 VAG fault codes for Volkswagen, Audi, SEAT and Skoda: classic 5-digit codes, 16xxx (P0) and 17xxx-18xxx (P1), with search and fault types.">
+<meta property="og:description" content="Meaning of 3124 VAG fault codes for Volkswagen, Audi, SEAT and Skoda: classic 5-digit codes (00xxx-01xxx and 19xxx), 16xxx (P0) and 17xxx-18xxx (P1), with search and fault types.">
 <meta property="og:image" content="https://www.obd2desk.com/img/en/og.jpg">
 <meta property="og:url" content="https://www.obd2desk.com/en/vag-fault-codes/">
 <meta property="og:locale" content="en_US">
@@ -52,10 +52,10 @@
 <div class="contenedor contenedor-codigos">
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <span aria-current="page">VAG fault codes</span></nav>
 <h1>VAG fault codes: list and meaning</h1>
-<p class="intro">Volkswagen Group cars (Volkswagen, Audi, SEAT and Skoda) store fault codes as a 5-digit number. Here is the meaning of <strong>1630 codes</strong>, taken from the same tables OBD2Desk uses to describe them.</p>
+<p class="intro">Volkswagen Group cars (Volkswagen, Audi, SEAT and Skoda) store fault codes as a 5-digit number. Here is the meaning of <strong>3124 codes</strong>, taken from the same tables OBD2Desk uses to describe them.</p>
 <h2>How VAG codes work</h2>
 <ul class="lista-ok">
-<li><strong>00xxx-01xxx · classic.</strong> Used by VAG cars from before OBD2 (KW1281 protocol). The same number means the same in every control unit: 00532 is the supply voltage in the engine as well as in the ABS.</li>
+<li><strong>00xxx-01xxx and 19xxx · classic.</strong> Used by VAG cars from before OBD2 (KW1281 protocol). The same number means the same in every control unit: 00532 is the supply voltage in the engine as well as in the ABS. There is a list of the most common ones, sorted by system, and the full lists by number.</li>
 <li><strong>16xxx · generic OBD2.</strong> These are P0xxx codes written the VAG way: <code>VAG code = 16384 + P0 number</code>. For example, 16684 = P0300 (misfire detected).</li>
 <li><strong>17xxx-18xxx · VAG-specific.</strong> These are the P1xxx codes: <code>VAG code = 16408 + P1 number</code>. For example, 17978 = P1570 (engine control unit locked by the immobilizer).</li>
 </ul>
@@ -70,7 +70,11 @@
 </div>
 <h2>Code lists</h2>
 <ul class="familias">
-<li class="tarjeta"><a href="/en/vag-fault-codes/classic/"><strong>Classic 00xxx-01xxx</strong></a><span>engine, transmission, ABS, airbag, cluster, convenience and radio</span><span class="pequeno">93 codes · 00258-01334</span></li>
+<li class="tarjeta"><a href="/en/vag-fault-codes/classic/"><strong>Most common classic codes</strong></a><span>engine, transmission, ABS, airbag, cluster, convenience and radio</span><span class="pequeno">93 codes · 00258-01334</span></li>
+<li class="tarjeta"><a href="/en/vag-fault-codes/00000-00499/"><strong>00000-00499</strong></a><span>control units, climate control, convenience, lights, ABS, alarm and transmission</span><span class="pequeno">486 codes · 00000-00499</span></li>
+<li class="tarjeta"><a href="/en/vag-fault-codes/00500-00999/"><strong>00500-00999</strong></a><span>engine, ignition, injection, air conditioning, airbag, radio and wipers</span><span class="pequeno">469 codes · 00500-00999</span></li>
+<li class="tarjeta"><a href="/en/vag-fault-codes/01000-01999/"><strong>01000-01999</strong></a><span>seats, rear climate control, transmission, airbag, data bus, alarm and level control</span><span class="pequeno">547 codes · 01000-01842</span></li>
+<li class="tarjeta"><a href="/en/vag-fault-codes/19xxx/"><strong>19xxx</strong></a><span>engine: turbocharger, oxygen sensors per bank and their heaters</span><span class="pequeno">84 codes · 19456-19761</span></li>
 <li class="tarjeta"><a href="/en/vag-fault-codes/p0/"><strong>16xxx = P0xxx</strong></a><span>generic OBD2 codes in VAG format</span><span class="pequeno">999 codes · 16384-17383</span></li>
 <li class="tarjeta"><a href="/en/vag-fault-codes/p11xx/"><strong>P11xx</strong></a><span>O2 sensors, fuel trim and load</span><span class="pequeno">87 codes · 17508-17607</span></li>
 <li class="tarjeta"><a href="/en/vag-fault-codes/p12xx/"><strong>P12xx</strong></a><span>Injectors, injection timing, turbo and cooling</span><span class="pequeno">63 codes · 17608-17707</span></li>
@@ -109,7 +113,63 @@
 <tr><th scope="row">22</th><td>Front pressure reduction time too long</td></tr>
 <tr><th scope="row">23</th><td>Rear pressure build-up time too long</td></tr>
 <tr><th scope="row">24</th><td>Rear pressure reduction time too long</td></tr>
+<tr><th scope="row">25</th><td>Undefined switch condition</td></tr>
+<tr><th scope="row">26</th><td>Output open</td></tr>
 <tr><th scope="row">27</th><td>Implausible signal</td></tr>
+<tr><th scope="row">28</th><td>Short to positive</td></tr>
+<tr><th scope="row">29</th><td>Short to ground</td></tr>
+<tr><th scope="row">30</th><td>Open or short to positive</td></tr>
+<tr><th scope="row">31</th><td>Open or short to ground</td></tr>
+<tr><th scope="row">32</th><td>Resistance too high</td></tr>
+<tr><th scope="row">33</th><td>Resistance too low</td></tr>
+<tr><th scope="row">34</th><td>No elaboration available</td></tr>
+<tr><th scope="row">36</th><td>Circuit interrupted</td></tr>
+<tr><th scope="row">37</th><td>Faulty</td></tr>
+<tr><th scope="row">38</th><td>Output won&#x27;t switch or short to positive</td></tr>
+<tr><th scope="row">39</th><td>Output won&#x27;t switch or short to ground</td></tr>
+<tr><th scope="row">40</th><td>Short to another output</td></tr>
+<tr><th scope="row">41</th><td>Blocked or no voltage</td></tr>
+<tr><th scope="row">42</th><td>Speed deviation too high</td></tr>
+<tr><th scope="row">43</th><td>Closed</td></tr>
+<tr><th scope="row">44</th><td>Short circuit</td></tr>
+<tr><th scope="row">45</th><td>Connector</td></tr>
+<tr><th scope="row">46</th><td>Leaking</td></tr>
+<tr><th scope="row">47</th><td>No communication or incorrectly connected</td></tr>
+<tr><th scope="row">48</th><td>Supply voltage</td></tr>
+<tr><th scope="row">49</th><td>No communication</td></tr>
+<tr><th scope="row">50</th><td>Early setting not reached</td></tr>
+<tr><th scope="row">51</th><td>Late setting not reached</td></tr>
+<tr><th scope="row">52</th><td>Supply voltage too high</td></tr>
+<tr><th scope="row">53</th><td>Supply voltage too low</td></tr>
+<tr><th scope="row">54</th><td>Incorrectly equipped</td></tr>
+<tr><th scope="row">55</th><td>Adaptation not successful</td></tr>
+<tr><th scope="row">56</th><td>In limp-home mode</td></tr>
+<tr><th scope="row">57</th><td>Electrical circuit failure</td></tr>
+<tr><th scope="row">58</th><td>Can&#x27;t lock</td></tr>
+<tr><th scope="row">59</th><td>Can&#x27;t unlock</td></tr>
+<tr><th scope="row">60</th><td>Won&#x27;t safe</td></tr>
+<tr><th scope="row">61</th><td>Won&#x27;t de-safe</td></tr>
+<tr><th scope="row">62</th><td>No or incorrect adjustment</td></tr>
+<tr><th scope="row">63</th><td>Temperature shut-down</td></tr>
+<tr><th scope="row">64</th><td>Not currently testable</td></tr>
+<tr><th scope="row">65</th><td>Unauthorized</td></tr>
+<tr><th scope="row">66</th><td>Not matched</td></tr>
+<tr><th scope="row">67</th><td>Set-point not reached</td></tr>
+<tr><th scope="row">68</th><td>Cylinder 1</td></tr>
+<tr><th scope="row">69</th><td>Cylinder 2</td></tr>
+<tr><th scope="row">70</th><td>Cylinder 3</td></tr>
+<tr><th scope="row">71</th><td>Cylinder 4</td></tr>
+<tr><th scope="row">72</th><td>Cylinder 5</td></tr>
+<tr><th scope="row">73</th><td>Cylinder 6</td></tr>
+<tr><th scope="row">74</th><td>Cylinder 7</td></tr>
+<tr><th scope="row">75</th><td>Cylinder 8</td></tr>
+<tr><th scope="row">76</th><td>Terminal 30 missing</td></tr>
+<tr><th scope="row">77</th><td>Internal supply voltage</td></tr>
+<tr><th scope="row">78</th><td>Missing messages</td></tr>
+<tr><th scope="row">79</th><td>Please check fault codes</td></tr>
+<tr><th scope="row">80</th><td>Single-wire operation</td></tr>
+<tr><th scope="row">81</th><td>Open</td></tr>
+<tr><th scope="row">82</th><td>Activated</td></tr>
 </tbody></table></div>
 <p>If it also says <strong>intermittent</strong>, the fault came and went: usually a loose contact or a chafed wire. A short or an open circuit points first to the wiring and connector rather than the part itself.</p>
 <section aria-labelledby="consejos-h">

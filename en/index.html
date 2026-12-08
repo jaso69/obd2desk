@@ -221,7 +221,7 @@
     <div class="fila-funcion invertida" id="averias">
       <div class="texto-funcion">
         <h3>Fault codes</h3>
-        <p>5-digit VAG codes with the component, the fault type and whether it is intermittent; also the 16xxx-18xxx codes of OBD-era VAG cars, translated to their P code, with <strong>over 500 VAG-specific P1 codes</strong> described (also when read over OBD2). <strong>Scan all modules</strong> goes through engine, gearbox, ABS, airbag, instrument cluster, comfort… and lists the faults in each one, with the KKL cable and also <a href="#nuevo">with an ELM327 over CAN</a>.</p>
+        <p>5-digit VAG codes with the component, the fault type and whether it is intermittent (<strong>about 1,600 classic codes</strong> described and all 83 fault types); also the 16xxx-18xxx codes of OBD-era VAG cars, translated to their P code, with <strong>over 500 VAG-specific P1 codes</strong> described (also when read over OBD2). <strong>Scan all modules</strong> goes through engine, gearbox, ABS, airbag, instrument cluster, comfort… and lists the faults in each one, with the KKL cable and also <a href="#nuevo">with an ELM327 over CAN</a>.</p>
         <p>On OBD2: stored, pending and <strong>permanent</strong> codes, the MIL status and <strong>freeze frame data</strong>: RPM, temperature, load and other engine values at the exact moment the fault was set.</p>
         <p>You can clear them (it always asks for confirmation) and <strong>generate a report</strong> to print or save as PDF, handy for the workshop or when selling the car. Remember: clearing a code does not fix the fault.</p>
         <p>What does a code mean? Look it up in the <a href="obd2-codes/">list of OBD2 codes</a>, valid for any make, or in the <a href="vag-fault-codes/">list of VAG fault codes</a>.</p>
@@ -336,7 +336,7 @@
     <table class="tabla tabla-cables">
       <thead><tr><th>Feature</th><th>KKL cable · VAG KW1281</th><th>ELM327 · OBD2</th></tr></thead>
       <tbody>
-        <tr><td>Read and clear fault codes</td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>5-digit VAG codes, with fault type and intermittent flag</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>stored, pending and permanent; 9,533 generic codes for any make and VAG P1 codes described</span></td></tr>
+        <tr><td>Read and clear fault codes</td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>5-digit VAG codes (about 1,600 described), with fault type and intermittent flag</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>stored, pending and permanent; 9,533 generic codes for any make and VAG P1 codes described</span></td></tr>
         <tr><td>Scan every control unit</td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>21 addresses: engine, ABS, airbag, instrument cluster, comfort…</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>over CAN (UDS): VAG, Renault, Dacia, Peugeot and Citroën; on other makes, engine and gearbox</span></td></tr>
         <tr><td>Freeze frame data</td><td class="no"><span aria-hidden="true">—</span><span class="sr">No</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span></td></tr>
         <tr><td>Readiness monitors (emissions test)</td><td class="no"><span aria-hidden="true">—</span><span class="sr">No</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span></td></tr>
@@ -638,6 +638,13 @@ sudo usermod -aG dialout $USER</code></pre>
   <div class="contenedor contenedor-estrecho">
     <h2>What's new in each version</h2>
     <p class="intro">What has been added to OBD2Desk over time. Full details of every version are on <a href="https://github.com/jaso69/obd2/releases">GitHub Releases</a>.</p>
+    <div class="version">
+      <h3>v1.0.3 <time datetime="2026-12-08">8 December 2026</time></h3>
+      <ul>
+        <li><strong>Many more VAG fault codes over the KKL cable</strong>: about 1,600 5-digit codes described (about 90 before): engine, transmission, ABS, airbag, convenience, central locking, power windows, climate control, instrument cluster, radio, parking aid… You can look them up in the <a href="/en/vag-fault-codes/">list of VAG fault codes</a>.</li>
+        <li><strong>All 83 fault types</strong> (27 before): "No communication", "No or incorrect adjustment"… They no longer show as "Unknown" in the module scan, the Faults tab, the report or the AI assistant.</li>
+      </ul>
+    </div>
     <div class="version">
       <h3>Android app 0.2.0 <time datetime="2026-11-29">29 November 2026</time></h3>
       <ul>
