@@ -76,6 +76,7 @@ main:focus { outline: none; }
 .boton:hover { text-decoration: none; }
 .boton-principal { background: var(--acento); color: #111418; }
 .boton-principal:hover { background: #ff8f4d; }
+.logo-play { width: 1.5em; height: 1.5em; padding: 3px; margin: -4px 4px -4px 0; vertical-align: middle; background: #fff; border-radius: 50%; }
 .boton-secundario { background: var(--tarjeta2); color: var(--texto); border-color: var(--pista); }
 .boton-secundario:hover { border-color: var(--suave); }
 .menu a.boton-secundario { color: var(--texto); }
