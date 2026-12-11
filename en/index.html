@@ -60,7 +60,7 @@
 <section id="inicio" class="portada">
   <div class="contenedor">
     <p class="etiqueta">Free · Windows, Linux and Android · English and Spanish</p>
-    <a class="anuncio" href="#android"><span class="nuevo">New</span> OBD2Desk for Android: car diagnostics on your phone with an ELM327 <span aria-hidden="true">→</span></a>
+    <a class="anuncio" href="#android"><span class="nuevo">New</span> OBD2Desk for Android, now on Google Play: car diagnostics on your phone with an ELM327 <span aria-hidden="true">→</span></a>
     <h1>Diagnose your car<br><span class="acento">from your laptop</span></h1>
     <p class="entradilla">Fault codes from every control unit, live values and an AI assistant that runs the checks for you.
       For older VAG cars with a KKL cable and for any car with OBD2.</p>
@@ -94,7 +94,7 @@
 <!-- ============ ANDROID ============ -->
 <section id="android" class="seccion">
   <div class="contenedor">
-    <p class="etiqueta">New · Android app</p>
+    <p class="etiqueta">New · Android app on Google Play</p>
     <h2>OBD2Desk on your phone too</h2>
     <p class="intro">The same OBD2 diagnostics as the program, on your Android phone with a Bluetooth (classic or LE) or WiFi ELM327: no laptop and no cables across the car. Free, no ads, no sign-up.</p>
     <div class="moviles">
@@ -118,15 +118,19 @@
       </div>
       <div class="tarjeta tarjeta-grande">
         <h3>Download</h3>
-        <a class="boton boton-principal" data-descarga="android" href="https://github.com/jaso69/obd2/releases"><span aria-hidden="true">⬇</span> Download APK</a>
+        <a class="boton boton-principal" href="https://play.google.com/store/apps/details?id=com.obd2desk.app"><span aria-hidden="true">▶</span> Get it on Google Play</a>
         <p class="pequeno">Android 8.0 or later · <strong>Classic Bluetooth</strong> ELM327 (paired first in the phone's settings), <strong>Bluetooth LE</strong> (the “for iPhone” ones, Vgate iCar Pro BLE, OBDLink CX…; no pairing) or <strong>WiFi</strong>.</p>
-        <p><strong>Coming soon to Google Play.</strong> Until then, install it from here; once it is on Play, the Play app will install over this one without losing your history.</p>
+        <p>Free, no ads. Updates arrive automatically from Google Play. If you already had the APK from GitHub, the Play version installs over it without losing your history.</p>
+        <details class="grupos">
+        <summary>Without Google Play: install the APK</summary>
+        <a class="boton boton-secundario" data-descarga="android" href="https://github.com/jaso69/obd2/releases"><span aria-hidden="true">⬇</span> Download APK</a>
         <ol class="lista-pasos">
           <li>Open this link on your phone and download the <code>.apk</code> file.</li>
           <li>Open it from the notification or from <em>Downloads</em>. Android will ask for permission to <em>install unknown apps</em> from the browser or file manager: allow it just for this install.</li>
-          <li>If <em>Play Protect</em> shows up, tap <em>More details → Install anyway</em> (it warns because the app does not come from Google Play yet).</li>
+          <li>If <em>Play Protect</em> shows up, tap <em>More details → Install anyway</em> (it warns because the app does not come from Google Play).</li>
           <li>Open OBD2Desk, choose <em>Bluetooth</em> or <em>WiFi</em> and tap <em>Connect</em> with the ignition on.</li>
         </ol>
+        </details>
       </div>
     </div>
   </div>
@@ -643,6 +647,12 @@ sudo usermod -aG dialout $USER</code></pre>
       <ul>
         <li><strong>Many more VAG fault codes over the KKL cable</strong>: about 1,600 5-digit codes described (about 90 before): engine, transmission, ABS, airbag, convenience, central locking, power windows, climate control, instrument cluster, radio, parking aid… You can look them up in the <a href="/en/vag-fault-codes/">list of VAG fault codes</a>.</li>
         <li><strong>All 83 fault types</strong> (27 before): "No communication", "No or incorrect adjustment"… They no longer show as "Unknown" in the module scan, the Faults tab, the report or the AI assistant.</li>
+      </ul>
+    </div>
+    <div class="version">
+      <h3>Android app on Google Play <time datetime="2026-12-11">11 December 2026</time></h3>
+      <ul>
+        <li><strong>OBD2Desk for Android is now on <a href="https://play.google.com/store/apps/details?id=com.obd2desk.app">Google Play</a></strong>: no “unknown apps” permission needed, and it updates itself. The APK is still available on GitHub.</li>
       </ul>
     </div>
     <div class="version">
