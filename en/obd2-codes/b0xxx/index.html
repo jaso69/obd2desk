@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">B0xxx</span></nav>
 <h1>OBD2 codes B0xxx: Body: airbags, seats, lighting and comfort</h1>
 <p class="intro">Meaning of the 323 OBD2 fault codes B0xxx (Body: airbags, seats, lighting and comfort), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What B0xxx codes are</h2>
+<p>B0xxx codes are <strong>body</strong> codes. More than half are about <strong>airbags and seat belt pretensioners</strong> (B0001–B00FF): the deployment circuit of each airbag and pretensioner, their stages, crash and seat occupancy sensors and the belts. The rest cover wipers and headlamp washers, level sensors, trunk release, mirrors, lighting, USB ports and the body control module internal fault (B0990).</p>
+<p>Most ELM327 readers only read the engine ECU; to see B codes you need to read the airbag or body control unit, for example with OBD2Desk's module scan.</p>
+<h3>The B0xxx codes you see most</h3><ul class="lista-familias"><li><a href="#B0001">B0001</a> · Driver Frontal Stage 1 Deployment Control</li><li><a href="#B0010">B0010</a> · Passenger Frontal Stage 1 Deployment Control</li><li><a href="#B0020">B0020</a> · Left Side Airbag Deployment Control</li><li><a href="#B0028">B0028</a> · Right Side Airbag Deployment Control</li><li><a href="#B0051">B0051</a> · First Row Center Seat Belt Sensor</li><li><a href="#B0081">B0081</a> · First Row Center Seat Belt Load Limiter Deployment Control</li><li><a href="#B0090">B0090</a> · Left Frontal Restraints Sensor</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -388,6 +392,7 @@
 <tr id="B0990"><th scope="row">B0990</th><td>Body Control Module Internal Fault</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>Airbag safety:</strong> disconnect the battery and wait a few minutes before touching airbag connectors; never measure an airbag's resistance with a multimeter.</li><li><strong>Deployment circuit (B0001…):</strong> the usual cause is the under-seat connector or a worn steering wheel clock spring.</li><li><strong>Belt and occupancy sensors:</strong> under-seat connectors, which come loose when moving the seat or cleaning.</li><li>After repairing, clear the airbag faults: many stay stored even when the fault has gone.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

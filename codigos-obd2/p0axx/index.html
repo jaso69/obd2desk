@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Ruta"><a href="/">Inicio</a> <span aria-hidden="true">›</span> <a href="/codigos-obd2/">Códigos OBD2</a> <span aria-hidden="true">›</span> <span aria-current="page">P0Axx</span></nav>
 <h1>Códigos OBD2 P0Axx: Propulsión híbrida y eléctrica</h1>
 <p class="intro">Significado de los 256 códigos de avería OBD2 P0Axx (Propulsión híbrida y eléctrica), válidos para cualquier marca con OBD2. Con buscador.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">Qué son los códigos P0Axx</h2>
+<p>Los P0Axx son el primer bloque de la <strong>propulsión híbrida y eléctrica</strong>: refrigeración de la electrónica, el bucle de seguridad de alta tensión (P0A0A–P0A0E), los motores eléctricos y el generador con sus sensores de posición y corriente, el <strong>convertidor DC/DC</strong> que carga la batería de 12 V (P0A08–P0A09, P0A94) y la <strong>batería de alta tensión</strong>: temperatura, deterioro (P0A7F), sustitución (P0A80) y fallo de aislamiento (P0AA6).</p>
+<p>P0A80 «sustituir la batería híbrida» es muy frecuente en híbridos con muchos años: normalmente uno o varios módulos de la batería se han descompensado, no la batería entera.</p>
+<h3>Los códigos P0Axx que más se ven</h3><ul class="lista-familias"><li><a href="#P0A0D">P0A0D</a> · Bloqueo del sistema de alta tensión: circuito A, valor alto</li><li><a href="#P0A0F">P0A0F</a> · Engine Failed to Start</li><li><a href="#P0A1F">P0A1F</a> · Módulo de control de energía de la batería A: funcionamiento incorrecto</li><li><a href="#P0A7F">P0A7F</a> · Paquete de la batería de alta tensión: deterioro</li><li><a href="#P0A80">P0A80</a> · Sustituir el paquete de la batería de alta tensión</li><li><a href="#P0A94">P0A94</a> · Convertidor CC/CC A: funcionamiento incorrecto</li><li><a href="#P0AA6">P0AA6</a> · Sistema de tensión de la batería de alta tensión: fallo de aislamiento</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Buscar un código</label>
   <input id="buscar" type="search" placeholder="Ej.: P0420, U0100, P2463 o «catalizador»" autocomplete="off" spellcheck="false"
@@ -321,6 +325,7 @@
 <tr id="P0AFF"><th scope="row">P0AFF</th><td lang="en">System Voltage Too Low for Voltage Step Down Conversion</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Títulos de <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, una base de datos abierta (dominio público, CC0). La traducción al español es automática; en los códigos más comunes, revisada a mano. Si ves alguna rara, cuéntalo en <a href="https://github.com/jaso69/obd2/issues">GitHub</a>. Los pocos títulos que no se han podido traducir aparecen en inglés.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">Qué mirar primero</h2><ul class="lista-ok"><li><strong>Seguridad:</strong> los cables naranjas llevan cientos de voltios; no abras nada de alta tensión sin formación y equipo adecuados.</li><li><strong>P0A80/P0A7F:</strong> con el diagnóstico del fabricante se ven las tensiones de cada bloque de la batería; una diferencia grande entre bloques confirma el fallo.</li><li><strong>Temperatura de la batería:</strong> en muchos híbridos el ventilador y el filtro de aire de la batería se ensucian y provocan sobretemperatura.</li><li><strong>P0AA6:</strong> fallo de aislamiento: puede ser humedad en un conector o el compresor eléctrico del aire acondicionado.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Antes de cambiar piezas</h2>
 <ul class="lista-ok">

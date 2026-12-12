@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Ruta"><a href="/">Inicio</a> <span aria-hidden="true">›</span> <a href="/codigos-obd2/">Códigos OBD2</a> <span aria-hidden="true">›</span> <span aria-current="page">P23xx</span></nav>
 <h1>Códigos OBD2 P23xx: Encendido y fallos de combustión</h1>
 <p class="intro">Significado de los 256 códigos de avería OBD2 P23xx (Encendido y fallos de combustión), válidos para cualquier marca con OBD2. Con buscador.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">Qué son los códigos P23xx</h2>
+<p>Los P23xx amplían el <strong>encendido</strong>: el circuito primario y secundario de cada <strong>bobina</strong> (P2300–P2335, de la A a la L, tres códigos por bobina), el picado por cilindro (P2336 en adelante), los sensores de presión de cilindro, válvulas del intercambiador de calor del escape y entradas de aire en diésel.</p>
+<p>La letra de la bobina corresponde normalmente al cilindro (A = cilindro 1, B = cilindro 2…), aunque conviene confirmarlo en el esquema de cada motor.</p>
+<h3>Los códigos P23xx que más se ven</h3><ul class="lista-familias"><li><a href="#P2300">P2300</a> · Bobina de encendido A: circuito de control primario, valor bajo</li><li><a href="#P2301">P2301</a> · Bobina de encendido A: circuito de control primario, valor alto</li><li><a href="#P2302">P2302</a> · Bobina de encendido A: circuito secundario</li><li><a href="#P2303">P2303</a> · Bobina de encendido B: circuito de control primario, valor bajo</li><li><a href="#P2304">P2304</a> · Bobina de encendido B: circuito de control primario, valor alto</li><li><a href="#P2305">P2305</a> · Bobina de encendido B: circuito secundario</li><li><a href="#P2336">P2336</a> · Cylinder 1 Above Knock/Combustion Vibration Sensor Threshold</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Buscar un código</label>
   <input id="buscar" type="search" placeholder="Ej.: P0420, U0100, P2463 o «catalizador»" autocomplete="off" spellcheck="false"
@@ -321,6 +325,7 @@
 <tr id="P23FF"><th scope="row">P23FF</th><td>Desequilibrio de relación aire-combustible del sistema B (banco 2)</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Títulos de <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, una base de datos abierta (dominio público, CC0). La traducción al español es automática; en los códigos más comunes, revisada a mano. Si ves alguna rara, cuéntalo en <a href="https://github.com/jaso69/obd2/issues">GitHub</a>. Los pocos títulos que no se han podido traducir aparecen en inglés.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">Qué mirar primero</h2><ul class="lista-ok"><li><strong>Primario (P2300, P2301…):</strong> problema eléctrico entre la centralita y la bobina: conector, cableado o la propia bobina.</li><li><strong>Secundario (P2302, P2305…):</strong> la chispa no salta bien: bujía, pipa o bobina; cámbiala de cilindro para ver si el código la sigue.</li><li><strong>Picado (P2336…):</strong> combustible de menos octanos de lo debido, carbonilla o un sensor de picado flojo (par de apriete).</li><li>Con fallos de encendido, el código P030x del mismo cilindro suele aparecer también.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Antes de cambiar piezas</h2>
 <ul class="lista-ok">

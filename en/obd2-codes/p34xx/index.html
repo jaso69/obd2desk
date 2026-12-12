@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">P34xx</span></nav>
 <h1>OBD2 codes P34xx: Cylinder deactivation and valve control</h1>
 <p class="intro">Meaning of the 155 OBD2 fault codes P34xx (Cylinder deactivation and valve control), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What P34xx codes are</h2>
+<p>P34xx codes are about <strong>cylinder deactivation</strong>, the system that shuts off some cylinders at light load to save fuel: the whole system per bank (P3400, P3497) and each cylinder's intake and exhaust valve control (P3401–P3496, about eight codes per cylinder). At the end of the block there are camshaft position actuator codes.</p>
+<p>Engines with cylinder deactivation are fussy about oil: oil of the wrong viscosity, old oil or a low level is the most common cause of these codes.</p>
+<h3>The P34xx codes you see most</h3><ul class="lista-familias"><li><a href="#P3400">P3400</a> · Cylinder Deactivation System Bank 1</li><li><a href="#P3401">P3401</a> · Cylinder 1 Deactivation/Intake Valve Control Circuit/Open</li><li><a href="#P3441">P3441</a> · Cylinder 6 Deactivation/Intake Valve Control Circuit/Open</li><li><a href="#P3497">P3497</a> · Cylinder Deactivation System Bank 2</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -220,6 +224,7 @@
 <tr id="P34C8"><th scope="row">P34C8</th><td>Camshaft Position Control Module Performance</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>Oil:</strong> level and the exact viscosity the manufacturer specifies; the actuators run on oil pressure.</li><li><strong>One cylinder's solenoid (P3401…):</strong> connector and resistance of that cylinder's solenoid.</li><li><strong>Whole system (P3400, P3497):</strong> oil pressure and filter; then the solenoids one by one.</li><li>If the same cylinder also misfires, a lifter or rocker arm may be damaged.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

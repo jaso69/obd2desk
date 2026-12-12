@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Ruta"><a href="/">Inicio</a> <span aria-hidden="true">›</span> <a href="/codigos-obd2/">Códigos OBD2</a> <span aria-hidden="true">›</span> <span aria-current="page">U04xx</span></nav>
 <h1>Códigos OBD2 U04xx: Datos no válidos recibidos</h1>
 <p class="intro">Significado de los 181 códigos de avería OBD2 U04xx (Datos no válidos recibidos), válidos para cualquier marca con OBD2. Con buscador.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">Qué son los códigos U04xx</h2>
+<p>Los U04xx son <strong>«datos no válidos recibidos de…»</strong>: la comunicación funciona, pero lo que llega no tiene sentido o la otra centralita avisa de que su propio dato es erróneo. Por ejemplo, del motor (U0401), del cambio (U0402), del <strong>ABS</strong> (U0415), del control de estabilidad (U0416), del módulo de carrocería (U0422), del cuadro (U0423) o del sensor de ángulo de dirección (U0428).</p>
+<p>A menudo la centralita que envía el dato tiene su propia avería: un U0415 en el motor suele venir de un sensor de rueda averiado que el ABS ya tiene registrado.</p>
+<h3>Los códigos U04xx que más se ven</h3><ul class="lista-familias"><li><a href="#U0401">U0401</a> · Datos no válidos recibidos del ECM/PCM A</li><li><a href="#U0402">U0402</a> · Datos no válidos recibidos del TCM</li><li><a href="#U0415">U0415</a> · Datos no válidos recibidos del módulo de control del sistema antibloqueo de frenos (ABS)</li><li><a href="#U0416">U0416</a> · Datos no válidos recibidos del módulo de control de dinámica del vehículo</li><li><a href="#U0422">U0422</a> · Datos no válidos recibidos del módulo de control de la carrocería</li><li><a href="#U0423">U0423</a> · Datos no válidos recibidos del módulo de control del cuadro de instrumentos</li><li><a href="#U0428">U0428</a> · Datos no válidos recibidos del módulo del sensor del ángulo de giro</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Buscar un código</label>
   <input id="buscar" type="search" placeholder="Ej.: P0420, U0100, P2463 o «catalizador»" autocomplete="off" spellcheck="false"
@@ -246,6 +250,7 @@
 <tr id="U04C0"><th scope="row">U04C0</th><td>Datos no válidos recibidos del módulo de control de gestión de la batería</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Títulos de <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, una base de datos abierta (dominio público, CC0). La traducción al español es automática; en los códigos más comunes, revisada a mano. Si ves alguna rara, cuéntalo en <a href="https://github.com/jaso69/obd2/issues">GitHub</a>. Los pocos títulos que no se han podido traducir aparecen en inglés.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">Qué mirar primero</h2><ul class="lista-ok"><li><strong>Lee la centralita que envía el dato:</strong> su avería propia (sensor, interruptor) suele explicar el U04xx.</li><li><strong>Ángulo de dirección (U0428):</strong> sensor sin calibrar tras una alineación o cambio de batería.</li><li><strong>Codificación:</strong> una centralita mal codificada envía datos que las demás no entienden.</li><li>Borra todas las averías y mira cuáles vuelven primero: esa es la causa, el resto son consecuencias.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Antes de cambiar piezas</h2>
 <ul class="lista-ok">

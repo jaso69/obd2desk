@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Ruta"><a href="/">Inicio</a> <span aria-hidden="true">›</span> <a href="/codigos-obd2/">Códigos OBD2</a> <span aria-hidden="true">›</span> <span aria-current="page">P0Cxx</span></nav>
 <h1>Códigos OBD2 P0Cxx: Propulsión híbrida y eléctrica</h1>
 <p class="intro">Significado de los 256 códigos de avería OBD2 P0Cxx (Propulsión híbrida y eléctrica), válidos para cualquier marca con OBD2. Con buscador.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">Qué son los códigos P0Cxx</h2>
+<p>Los P0Cxx cubren más electrónica de los híbridos y eléctricos: la corriente y temperatura de los <strong>motores eléctricos y sus inversores</strong>, las bombas de refrigerante de la electrónica (P0C73…), el tiempo de precarga del sistema de alta tensión (P0C78), el convertidor DC/DC, la tapa del puerto de carga y las primeras señales del <strong>cargador</strong> (piloto de control).</p>
+<p>Las bombas de refrigerante de la electrónica son una causa frecuente: si se paran, el inversor se calienta y el coche limita la potencia.</p>
+<h3>Los códigos P0Cxx que más se ven</h3><ul class="lista-familias"><li><a href="#P0C73">P0C73</a> · Bomba de refrigerante de la electrónica del motor eléctrico A: control, funcionamiento incorrecto</li><li><a href="#P0C78">P0C78</a> · Tiempo de precarga del sistema de la batería de alta tensión: tiempo demasiado largo</li><li><a href="#P0CA2">P0CA2</a> · DC/DC Converter Step Down Voltage Performance</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Buscar un código</label>
   <input id="buscar" type="search" placeholder="Ej.: P0420, U0100, P2463 o «catalizador»" autocomplete="off" spellcheck="false"
@@ -321,6 +325,7 @@
 <tr id="P0CFF"><th scope="row">P0CFF</th><td>Bomba de refrigerante del paquete de la batería de alta tensión A: bloqueo o calado</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Títulos de <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, una base de datos abierta (dominio público, CC0). La traducción al español es automática; en los códigos más comunes, revisada a mano. Si ves alguna rara, cuéntalo en <a href="https://github.com/jaso69/obd2/issues">GitHub</a>. Los pocos títulos que no se han podido traducir aparecen en inglés.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">Qué mirar primero</h2><ul class="lista-ok"><li><strong>Bombas de refrigerante (P0C73):</strong> nivel del circuito de refrigeración de la electrónica (es distinto del del motor) y que la bomba funcione.</li><li><strong>P0C78 (precarga lenta):</strong> puede ser la batería de 12 V baja o un contactor de alta tensión; prueba primero la de 12 V.</li><li><strong>Carga (piloto de control):</strong> prueba con otro cable y otro punto de carga antes de buscar el fallo en el coche.</li><li><strong>Seguridad:</strong> no manipules componentes de alta tensión sin formación.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Antes de cambiar piezas</h2>
 <ul class="lista-ok">

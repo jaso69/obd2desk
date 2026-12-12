@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">P00xx</span></nav>
 <h1>OBD2 codes P00xx: Fuel and air metering and auxiliary emission controls</h1>
 <p class="intro">Meaning of the 255 OBD2 fault codes P00xx (Fuel and air metering and auxiliary emission controls), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What P00xx codes are</h2>
+<p>P00xx codes are the first block of the standard and cover several systems: <strong>variable valve timing</strong> (P0010–P0025, camshafts over-advanced or retarded), <strong>crankshaft–camshaft correlation</strong> (P0016–P0019), <strong>oxygen sensor heaters</strong> (P0030–P0064), <strong>turbo boost control</strong> (P0045–P0050) and <strong>fuel rail pressure</strong> (P0087–P0094).</p>
+<p>On common rail diesels the usual ones are P0087 (rail pressure too low) and P0088 (too high); on petrol engines with variable timing, P0011 and P0016, which often point to a stretched timing chain or old oil.</p>
+<h3>The P00xx codes you see most</h3><ul class="lista-familias"><li><a href="#P0016">P0016</a> · Crankshaft Position - Camshaft Position Correlation (Bank 1 Sensor A)</li><li><a href="#P0011">P0011</a> · &quot;A&quot; Camshaft Position - Timing Over-Advanced or System Performance (Bank 1)</li><li><a href="#P0030">P0030</a> · HO2S Heater Control Circuit (Bank 1 Sensor 1)</li><li><a href="#P0036">P0036</a> · HO2S Heater Control Circuit (Bank 1 Sensor 2)</li><li><a href="#P0068">P0068</a> · MAP/MAF - Throttle Position Correlation</li><li><a href="#P0087">P0087</a> · Fuel Rail/System Pressure - Too Low</li><li><a href="#P0088">P0088</a> · Fuel Rail/System Pressure - Too High</li><li><a href="#P0093">P0093</a> · Fuel System Leak Detected - Large Leak</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -320,6 +324,7 @@
 <tr id="P00FF"><th scope="row">P00FF</th><td>Body Control Module Requested MIL Illumination</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>P0016–P0019:</strong> before replacing sensors, check the oil level and condition and the timing chain or belt (timing marks).</li><li><strong>O2 sensor heaters (P0030…):</strong> measure the heater resistance (usually a few ohms) and check the fuse and the connector, which suffers from exhaust heat.</li><li><strong>P0087/P0088:</strong> watch actual against requested rail pressure live; a clogged fuel filter, air in the system or the pressure regulator are the usual causes.</li><li><strong>P0093:</strong> large fuel leak: inspect it before starting the engine again.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

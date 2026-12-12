@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">P24xx</span></nav>
 <h1>OBD2 codes P24xx: Auxiliary emission controls</h1>
 <p class="intro">Meaning of the 256 OBD2 fault codes P24xx (Auxiliary emission controls), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What P24xx codes are</h2>
+<p>P24xx codes extend emission controls: the EVAP leak detection pump (P2400–P2409) and vent valve (P2418–P2422), <strong>EGR</strong> system performance (P2413) and the <strong>EGR cooler</strong> (P2457), and above all the <strong>diesel particulate filter</strong>: its differential pressure sensor (P2452–P2456), regeneration duration and frequency (P2458, P2459) and soot accumulation (P2463).</p>
+<p>P2463 and P2458 are typical of diesels that only do short trips: the filter never gets to regenerate and fills up with soot.</p>
+<h3>The P24xx codes you see most</h3><ul class="lista-familias"><li><a href="#P2401">P2401</a> · EVAP System Leak Detection Pump Control Circuit Low</li><li><a href="#P2413">P2413</a> · EGR System Performance</li><li><a href="#P2422">P2422</a> · EVAP System Vent Valve Stuck Closed</li><li><a href="#P2452">P2452</a> · Diesel Particulate Filter Pressure Sensor A Circuit</li><li><a href="#P2453">P2453</a> · Diesel Particulate Filter Pressure Sensor A Circuit Range/Performance</li><li><a href="#P2457">P2457</a> · EGR Cooler A Efficiency Below Threshold</li><li><a href="#P2458">P2458</a> · Diesel Particulate Filter Regeneration Duration</li><li><a href="#P2459">P2459</a> · Diesel Particulate Filter Regeneration Frequency</li><li><a href="#P2463">P2463</a> · Diesel Particulate Filter Restriction - Soot Accumulation (Bank 1)</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -321,6 +325,7 @@
 <tr id="P24FF"><th scope="row">P24FF</th><td>Reductant Temperature Too High</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>DPF (P2463, P2458, P2459):</strong> watch soot load and differential pressure live; a 20–30 minute motorway drive above 2000 rpm is usually enough for a regeneration.</li><li><strong>DPF pressure sensor (P2452, P2453):</strong> check the two pipes to the sensor: if one is cracked or blocked, the reading is wrong.</li><li><strong>P2457:</strong> the EGR cooler is not cooling enough or is losing coolant: keep an eye on the expansion tank level.</li><li><strong>EVAP (P2401, P2422):</strong> connectors and hoses of the leak detection pump, which usually sits near the tank and gets dirty.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

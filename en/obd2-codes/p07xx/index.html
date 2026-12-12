@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">P07xx</span></nav>
 <h1>OBD2 codes P07xx: Transmission</h1>
 <p class="intro">Meaning of the 256 OBD2 fault codes P07xx (Transmission), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What P07xx codes are</h2>
+<p>P07xx codes belong to the <strong>automatic transmission</strong>: the general warning P0700 (the transmission unit asks for the engine light), the range sensor (P0705–P0709), input and output speed sensors (P0715–P0718, P0720–P0723), <strong>incorrect gear ratios</strong> (P0730–P0736), the torque converter clutch (P0740–P0744) and the shift solenoids (P0750 onwards).</p>
+<p>P0700 on its own does not say what is wrong: it only tells you that the transmission unit has its own stored faults, which you need to read there.</p>
+<h3>The P07xx codes you see most</h3><ul class="lista-familias"><li><a href="#P0700">P0700</a> · Transmission Control System (MIL Request)</li><li><a href="#P0705">P0705</a> · Transmission Range Sensor A Circuit (PRNDL Input)</li><li><a href="#P0715">P0715</a> · Input/Turbine Shaft Speed Sensor A Circuit</li><li><a href="#P0720">P0720</a> · Output Shaft Speed Sensor Circuit</li><li><a href="#P0730">P0730</a> · Incorrect Gear Ratio</li><li><a href="#P0740">P0740</a> · Torque Converter Clutch Circuit/Open</li><li><a href="#P0741">P0741</a> · Torque Converter Clutch Circuit Performance/Stuck Off</li><li><a href="#P0750">P0750</a> · Shift Solenoid A</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -321,6 +325,7 @@
 <tr id="P07FF"><th scope="row">P07FF</th><td>Cold Start Transmission Performance</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>P0700:</strong> read the faults in the transmission control unit (module scan in OBD2Desk) to get the actual code.</li><li><strong>Incorrect ratio or slipping (P0730–P0736, P0741):</strong> check the fluid level and condition; burnt or low fluid is the most common cause.</li><li><strong>Solenoids (P0750…):</strong> measure their resistance at the transmission connector and check the connector, which sometimes leaks fluid inside.</li><li><strong>P0705:</strong> if the car will not start in P or N, check the range sensor adjustment.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

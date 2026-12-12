@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">P20xx</span></nav>
 <h1>OBD2 codes P20xx: Fuel and air metering and auxiliary emission controls</h1>
 <p class="intro">Meaning of the 256 OBD2 fault codes P20xx (Fuel and air metering and auxiliary emission controls), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What P20xx codes are</h2>
+<p>P20xx codes extend the fuel, air and emissions block with newer systems: <strong>diesel particulate filter</strong> efficiency (P2002–P2003), NOx catalysts, <strong>intake manifold runner flaps</strong> (P2004–P2023), <strong>exhaust gas temperature sensors</strong> (P2031–P2039, P2080–P2085), the <strong>AdBlue/DEF</strong> system (P2040–P206F, injector, tank, quality) and post-catalyst fuel trim (P2096–P2099).</p>
+<p>On modern diesels, intake flaps (P2004, P2015) and exhaust temperature sensors are among the most frequent faults.</p>
+<h3>The P20xx codes you see most</h3><ul class="lista-familias"><li><a href="#P2002">P2002</a> · Diesel Particulate Filter Efficiency Below Threshold (Bank 1)</li><li><a href="#P2004">P2004</a> · Intake Manifold Runner Control Stuck Open (Bank 1)</li><li><a href="#P2015">P2015</a> · Intake Manifold Runner Position Sensor/Switch Circuit Range/Performance (Bank 1)</li><li><a href="#P2031">P2031</a> · Exhaust Gas Temperature Sensor Circuit (Bank 1 Sensor 2)</li><li><a href="#P2047">P2047</a> · Reductant Injection Valve Circuit/Open (Bank 1 Unit 1)</li><li><a href="#P2080">P2080</a> · Exhaust Gas Temperature Sensor Circuit Range/Performance (Bank 1 Sensor 1)</li><li><a href="#P2096">P2096</a> · Post Catalyst Fuel Trim System Too Lean (Bank 1)</li><li><a href="#P2097">P2097</a> · Post Catalyst Fuel Trim System Too Rich (Bank 1)</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -321,6 +325,7 @@
 <tr id="P20FF"><th scope="row">P20FF</th><td>Reductant Control Module Performance</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>Runner flaps (P2004–P2015):</strong> check whether the linkage is loose or broken and whether the actuator moves; carbon makes them stick.</li><li><strong>Exhaust temperature (P2031, P2080):</strong> cold readings should be close to the outside temperature; a sensor reading −40 °C is open circuit.</li><li><strong>AdBlue/DEF (P2047…):</strong> fluid quality and level, crystals on the injector and tank heaters in winter.</li><li><strong>P2096/P2097:</strong> the rear sensor corrects too much: an exhaust leak before it or a worn-out converter.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

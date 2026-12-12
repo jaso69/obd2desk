@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">U3xxx</span></nav>
 <h1>OBD2 codes U3xxx: Network: high voltage, fuel cell and more</h1>
 <p class="intro">Meaning of the 174 OBD2 fault codes U3xxx (Network: high voltage, fuel cell and more), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What U3xxx codes are</h2>
+<p>U3xxx codes group network codes of the unit itself and of high voltage vehicles: the general control module fault (U3000), the <strong>battery voltage</strong> the unit receives (U3003), its power inputs (U3006, U3018…) and ignition and start inputs (U3010…), the <strong>high voltage interlock loop</strong> (U3500 onwards) and, on fuel cell cars, hydrogen tank and stack sensors.</p>
+<p>U3003 "battery voltage" is the most common: the unit has seen a voltage out of range, usually from a weak battery or a poor contact at its terminals.</p>
+<h3>The U3xxx codes you see most</h3><ul class="lista-familias"><li><a href="#U3000">U3000</a> · Control Module</li><li><a href="#U3003">U3003</a> · Battery Voltage</li><li><a href="#U3006">U3006</a> · Control Module Input Power A Circuit/Open</li><li><a href="#U3010">U3010</a> · Ignition Input Start</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -239,6 +243,7 @@
 <tr id="U3576"><th scope="row">U3576</th><td>Stack Differential Pressure Sensor Circuit</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>U3003, U3006:</strong> test the battery and charging (OBD2Desk has a battery and cranking test) and clean and tighten the terminals.</li><li><strong>Ignition inputs (U3010…):</strong> ignition fuses and relay and the ignition switch or start button.</li><li><strong>High voltage loop (U35xx):</strong> a poorly seated high voltage connector opens the loop; only with high voltage training.</li><li><strong>U3000:</strong> general internal fault; read that unit's other faults to narrow it down.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

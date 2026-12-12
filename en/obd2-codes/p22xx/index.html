@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">P22xx</span></nav>
 <h1>OBD2 codes P22xx: Fuel and air metering and auxiliary emission controls</h1>
 <p class="intro">Meaning of the 256 OBD2 fault codes P22xx (Fuel and air metering and auxiliary emission controls), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What P22xx codes are</h2>
+<p>P22xx codes have three main themes: <strong>NOx sensors</strong> on modern diesels (from P2200, signal and heater), the <strong>barometric pressure sensor</strong> (P2226–P2230) and <strong>wide-band oxygen sensors</strong> (from P2237, pumping current and reference voltage). They also include turbo boost performance (P2263), stuck rear oxygen sensors (P2270–P2275) and intake air leaks (P2279).</p>
+<p>P2263 (boost system performance) is among the most frequent on diesels; it has the same causes as P0299: hoses, boost control valve and variable geometry.</p>
+<h3>The P22xx codes you see most</h3><ul class="lista-familias"><li><a href="#P2200">P2200</a> · NOx Sensor Circuit (Bank 1 Sensor 1)</li><li><a href="#P2209">P2209</a> · NOx Sensor Heater Sense Circuit Range/Performance (Bank 1 Sensor 1)</li><li><a href="#P2226">P2226</a> · Barometric Pressure Sensor A Circuit</li><li><a href="#P2237">P2237</a> · O2 Sensor Positive Current Control Circuit/Open (Bank 1 Sensor 1)</li><li><a href="#P2263">P2263</a> · Turbocharger/Supercharger A Boost System Performance</li><li><a href="#P2270">P2270</a> · O2 Sensor Signal Biased/Stuck Lean (Bank 1, Sensor 2)</li><li><a href="#P2271">P2271</a> · O2 Sensor Signal Biased/Stuck Rich (Bank 1, Sensor 2)</li><li><a href="#P2279">P2279</a> · Intake Air System Leak (Bank 1)</li><li><a href="#P2293">P2293</a> · Fuel Pressure Regulator B Performance</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -321,6 +325,7 @@
 <tr id="P22FF"><th scope="row">P22FF</th><td>SCR NOx Catalyst Inlet Temperature Too Low</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>NOx sensors (P2200…):</strong> they are expensive; check the connector, the fuse and for exhaust leaks near the sensor first.</li><li><strong>P2226:</strong> the barometric sensor is often inside the ECU; compare its value with manifold pressure with the engine off (they should match).</li><li><strong>P2263/P2279:</strong> smoke or low pressure leak test of the intake; one loose hose causes both.</li><li><strong>Wide-band sensor (P2237…):</strong> check the whole wiring; a single broken wire gives these codes.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Ruta"><a href="/">Inicio</a> <span aria-hidden="true">›</span> <a href="/codigos-obd2/">Códigos OBD2</a> <span aria-hidden="true">›</span> <span aria-current="page">P03xx</span></nav>
 <h1>Códigos OBD2 P03xx: Encendido y fallos de combustión</h1>
 <p class="intro">Significado de los 253 códigos de avería OBD2 P03xx (Encendido y fallos de combustión), válidos para cualquier marca con OBD2. Con buscador.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">Qué son los códigos P03xx</h2>
+<p>Los P03xx son el <strong>encendido y los fallos de combustión</strong>: P0300 (fallos en varios cilindros) y P0301–P0312 (fallo en el cilindro 1 a 12), el sensor de picado (P0325–P0334), el <strong>sensor del cigüeñal</strong> (P0335–P0339) y el del <strong>árbol de levas</strong> (P0340–P0349), las bobinas (P0350–P0362) y, en diésel, los <strong>calentadores</strong> (P0380–P0384).</p>
+<p>La última cifra de P0301–P0312 es el número de cilindro, así que es de los códigos más fáciles de acotar. Con fallos de combustión fuertes, el testigo del motor parpadea: conviene no forzar el coche para no dañar el catalizador.</p>
+<h3>Los códigos P03xx que más se ven</h3><ul class="lista-familias"><li><a href="#P0300">P0300</a> · Fallos de encendido aleatorios / múltiples cilindros</li><li><a href="#P0301">P0301</a> · Fallo de encendido cilindro 1</li><li><a href="#P0325">P0325</a> · Sensor de picado 1: circuito</li><li><a href="#P0335">P0335</a> · Sensor posición cigüeñal A: circuito</li><li><a href="#P0336">P0336</a> · Sensor posición cigüeñal A: rango / rendimiento</li><li><a href="#P0340">P0340</a> · Sensor posición árbol de levas A: circuito</li><li><a href="#P0341">P0341</a> · Sensor posición árbol de levas A: rango / rendimiento</li><li><a href="#P0380">P0380</a> · Bujías de precalentamiento: circuito A</li><li><a href="#P0381">P0381</a> · Indicador de la bujía de precalentamiento/calentador: circuito de control abierto</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Buscar un código</label>
   <input id="buscar" type="search" placeholder="Ej.: P0420, U0100, P2463 o «catalizador»" autocomplete="off" spellcheck="false"
@@ -318,6 +322,7 @@
 <tr id="P03FF"><th scope="row">P03FF</th><td>Señal del control del encendido L: circuito, valor alto</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Títulos de <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, una base de datos abierta (dominio público, CC0). La traducción al español es automática; en los códigos más comunes, revisada a mano. Si ves alguna rara, cuéntalo en <a href="https://github.com/jaso69/obd2/issues">GitHub</a>. Los pocos títulos que no se han podido traducir aparecen en inglés.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">Qué mirar primero</h2><ul class="lista-ok"><li><strong>Fallo en un cilindro (P0301…):</strong> cambia la bobina o la bujía con la de otro cilindro; si el código se mueve, has encontrado la pieza.</li><li><strong>P0300:</strong> si fallan todos, piensa en algo común: tomas de aire, presión de combustible, combustible malo o sensor del cigüeñal.</li><li><strong>Sensores de cigüeñal y levas:</strong> mira las rpm durante el arranque; si el cuentavueltas no se mueve al girar el motor, la señal no llega.</li><li><strong>Calentadores (P0380, P0670…):</strong> mide cada calentador (menos de 1–2 Ω) y el relé o centralita de precalentamiento.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Antes de cambiar piezas</h2>
 <ul class="lista-ok">

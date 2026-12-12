@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">P01xx</span></nav>
 <h1>OBD2 codes P01xx: Fuel and air metering</h1>
 <p class="intro">Meaning of the 256 OBD2 fault codes P01xx (Fuel and air metering), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What P01xx codes are</h2>
+<p>P01xx codes cover <strong>fuel and air metering</strong>: mass air flow sensor (MAF, P0100–P0104), manifold pressure (MAP, P0105–P0109), intake air and coolant temperature, throttle, oxygen sensors (P0130–P0167) and mixture (P0170–P0175, lean or rich).</p>
+<p>It is probably the group an OBD2 reader shows most often. P0171 "system too lean" is rarely a broken part: it is usually a vacuum leak, a dirty MAF or low fuel pressure.</p>
+<h3>The P01xx codes you see most</h3><ul class="lista-familias"><li><a href="#P0100">P0100</a> · Mass or Volume Air Flow Sensor A Circuit</li><li><a href="#P0101">P0101</a> · Mass or Volume Air Flow Sensor A Circuit Range/Performance</li><li><a href="#P0113">P0113</a> · Intake Air Temperature Sensor 1 Circuit High Bank 1</li><li><a href="#P0117">P0117</a> · Engine Coolant Temperature Sensor 1 Circuit Low</li><li><a href="#P0128">P0128</a> · Coolant Thermostat (Coolant Temperature Below Thermostat Regulating Temperature)</li><li><a href="#P0130">P0130</a> · O2 Sensor Circuit Bank 1 Sensor 1</li><li><a href="#P0133">P0133</a> · O2 Sensor Circuit Slow Response Bank 1 Sensor 1</li><li><a href="#P0171">P0171</a> · System Too Lean Bank 1</li><li><a href="#P0172">P0172</a> · System Too Rich Bank 1</li><li><a href="#P0190">P0190</a> · Fuel Rail Pressure Sensor A Circuit</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -321,6 +325,7 @@
 <tr id="P01FF"><th scope="row">P01FF</th><td>Turbocharger Outlet Pressure Sensor A/B Correlation</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>Lean or rich (P0171–P0175):</strong> look at the fuel trims at idle and at 2500 rpm; if they improve with engine speed, look for vacuum leaks.</li><li><strong>MAF (P0101):</strong> compare the g/s at idle with the engine size (roughly 1 g/s per litre when warm) before replacing it.</li><li><strong>Temperature sensors:</strong> with a cold engine, coolant and intake air should read almost the same as the outside temperature.</li><li><strong>P0128:</strong> the engine takes too long to warm up: it is nearly always a thermostat stuck open.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">P25xx</span></nav>
 <h1>OBD2 codes P25xx: Auxiliary inputs</h1>
 <p class="intro">Meaning of the 256 OBD2 fault codes P25xx (Auxiliary inputs), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What P25xx codes are</h2>
+<p>P25xx codes are engine ECU <strong>auxiliary inputs</strong>: the <strong>alternator</strong> signal (L terminal, P2500–P2501) and charging voltage (P2502–P2504), the ECU power supply (P2505–P2509), A/C, ignition and PTO requests, the low pressure fuel sensor (P2539) and the <strong>turbo actuator position sensor</strong> (P2562–P2566).</p>
+<p>P2563 is very common on diesels with variable geometry turbos: the electronic actuator loses its position or the turbo vanes are sticking.</p>
+<h3>The P25xx codes you see most</h3><ul class="lista-familias"><li><a href="#P2500">P2500</a> · Generator Lamp/L-Terminal Circuit Low</li><li><a href="#P2501">P2501</a> · Generator Lamp/L-Terminal Circuit High</li><li><a href="#P2502">P2502</a> · Charging System Voltage</li><li><a href="#P2503">P2503</a> · Charging System Voltage Low</li><li><a href="#P2507">P2507</a> · ECM/PCM Power Input Signal Low</li><li><a href="#P2509">P2509</a> · ECM/PCM Power Input Signal Intermittent</li><li><a href="#P2539">P2539</a> · Low Pressure Fuel System Sensor Circuit</li><li><a href="#P2563">P2563</a> · Turbocharger Boost Control Position Sensor A Circuit Range/Performance</li><li><a href="#P2564">P2564</a> · Turbocharger Boost Control Position Sensor A Circuit Low</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -321,6 +325,7 @@
 <tr id="P25FF"><th scope="row">P25FF</th><td>Electrical System Voltage Stabilizer Control Module Performance</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>Charging (P2500–P2504):</strong> with the engine running you should see 13.8–14.5 V; OBD2Desk's battery test measures it from the OBD socket.</li><li><strong>ECU supply (P2507, P2509):</strong> fuse, main relay and grounds.</li><li><strong>Turbo actuator (P2563, P2564):</strong> check whether the rod moves through its full travel; often the variable geometry needs cleaning and the actuator calibrating.</li><li><strong>P2539:</strong> low pressure sensor: fuel filter and in-tank pump.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

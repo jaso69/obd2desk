@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">P02xx</span></nav>
 <h1>OBD2 codes P02xx: Fuel and air metering (injector circuit)</h1>
 <p class="intro">Meaning of the 256 OBD2 fault codes P02xx (Fuel and air metering (injector circuit)), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What P02xx codes are</h2>
+<p>P02xx codes continue with fuel and air, focused on the <strong>injector circuits</strong> (P0200–P0212 and on, one per cylinder), <strong>cylinder contribution/balance</strong> (P0263, P0266…), the second throttle or pedal sensor (P0220–P0229), the fuel pump (P0230–P0233) and the <strong>turbo</strong>: overboost (P0234) and underboost (P0299).</p>
+<p>P0299 is one of the most common on diesels: the engine goes into limp mode under hard acceleration. The cause is usually an intercooler hose, the boost control valve or sticking variable geometry vanes.</p>
+<h3>The P02xx codes you see most</h3><ul class="lista-familias"><li><a href="#P0201">P0201</a> · Cylinder 1 Injector A Circuit/Open</li><li><a href="#P0217">P0217</a> · Engine Coolant Over Temperature Condition</li><li><a href="#P0219">P0219</a> · Engine Overspeed Condition</li><li><a href="#P0220">P0220</a> · Throttle/Pedal Position Sensor/Switch B Circuit</li><li><a href="#P0230">P0230</a> · Fuel Pump Primary Circuit</li><li><a href="#P0234">P0234</a> · Turbocharger/Supercharger A Overboost Condition</li><li><a href="#P0263">P0263</a> · Cylinder 1 Contribution/Balance</li><li><a href="#P0299">P0299</a> · Turbocharger/Supercharger A Underboost Condition</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -321,6 +325,7 @@
 <tr id="P02FF"><th scope="row">P02FF</th><td>Propulsion System Inactive Timer Performance</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>One cylinder's injector (P0201…):</strong> measure the injector resistance and check the connector; swapping injectors between cylinders shows whether the fault follows it.</li><li><strong>P0299/P0234:</strong> log requested and actual boost while driving; check hoses, intercooler and the vacuum lines to the turbo valve.</li><li><strong>P0217:</strong> overheating: stop the engine and check coolant level, fan and thermostat before carrying on.</li><li><strong>Cylinder contribution (P0263…):</strong> one cylinder is weaker: injector, compression or, on petrol engines, ignition.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

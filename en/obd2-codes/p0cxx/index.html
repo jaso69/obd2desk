@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">P0Cxx</span></nav>
 <h1>OBD2 codes P0Cxx: Hybrid and electric propulsion</h1>
 <p class="intro">Meaning of the 256 OBD2 fault codes P0Cxx (Hybrid and electric propulsion), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What P0Cxx codes are</h2>
+<p>P0Cxx codes cover more hybrid and EV electronics: current and temperature of the <strong>drive motors and their inverters</strong>, the electronics coolant pumps (P0C73…), high voltage precharge time (P0C78), the DC/DC converter, the charge port door and the first <strong>charger</strong> signals (control pilot).</p>
+<p>The electronics coolant pumps are a frequent cause: if they stop, the inverter heats up and the car limits power.</p>
+<h3>The P0Cxx codes you see most</h3><ul class="lista-familias"><li><a href="#P0C73">P0C73</a> · Motor Electronics Coolant Pump A Control Performance</li><li><a href="#P0C78">P0C78</a> · Hybrid/EV Battery System Precharge Time Too Long</li><li><a href="#P0CA2">P0CA2</a> · DC/DC Converter Step Down Voltage Performance</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -321,6 +325,7 @@
 <tr id="P0CFF"><th scope="row">P0CFF</th><td>Hybrid/EV Battery Pack Coolant Pump A Stuck/Stalled</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>Coolant pumps (P0C73):</strong> level of the electronics cooling circuit (separate from the engine's) and whether the pump runs.</li><li><strong>P0C78 (slow precharge):</strong> it can be a low 12 V battery or a high voltage contactor; test the 12 V battery first.</li><li><strong>Charging (control pilot):</strong> try another cable and another charge point before looking for the fault in the car.</li><li><strong>Safety:</strong> do not handle high voltage parts without training.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

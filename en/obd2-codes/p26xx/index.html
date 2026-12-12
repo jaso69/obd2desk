@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">P26xx</span></nav>
 <h1>OBD2 codes P26xx: Computer and auxiliary outputs</h1>
 <p class="intro">Meaning of the 256 OBD2 fault codes P26xx (Computer and auxiliary outputs), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What P26xx codes are</h2>
+<p>P26xx codes are ECU <strong>auxiliary outputs</strong> and functions: the <strong>electric coolant pump</strong> (P2600–P2603), A/C refrigerant valves, injector control pressure, the internal engine-off timer (P2610), wide-band oxygen sensor trim (P2626–P2629), low flow fuel pump (P2635), switchable rocker arms and injector data (P2690 onwards).</p>
+<p>P2610 often appears with a low battery or after disconnecting it: the internal timer loses count and the ECU notices.</p>
+<h3>The P26xx codes you see most</h3><ul class="lista-familias"><li><a href="#P2600">P2600</a> · Coolant Pump A Control Circuit/Open</li><li><a href="#P2602">P2602</a> · Coolant Pump A Control Circuit Low</li><li><a href="#P2610">P2610</a> · ECM/PCM Internal Engine Off Timer Performance</li><li><a href="#P2626">P2626</a> · O2 Sensor Pumping Current Trim Circuit/Open (Bank 1 Sensor 1)</li><li><a href="#P2635">P2635</a> · Fuel Pump A Low Flow/Performance</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -321,6 +325,7 @@
 <tr id="P26FF"><th scope="row">P26FF</th><td>Auto Configuration Throttle Input Not Present (Bank 2)</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>Electric coolant pump (P2600–P2603):</strong> connector and fuse; if the pump does not run, the engine or turbo may overheat.</li><li><strong>P2610:</strong> check the battery and charging; often clearing the code after fixing the voltage is enough.</li><li><strong>P2635:</strong> low fuel flow: filter, in-tank pump and its supply.</li><li><strong>Injector data (P2690…):</strong> after replacing an injector, its calibration code must be written to the ECU.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

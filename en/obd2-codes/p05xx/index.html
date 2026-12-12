@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">P05xx</span></nav>
 <h1>OBD2 codes P05xx: Vehicle speed, idle control and auxiliary inputs</h1>
 <p class="intro">Meaning of the 256 OBD2 fault codes P05xx (Vehicle speed, idle control and auxiliary inputs), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What P05xx codes are</h2>
+<p>P05xx codes cover <strong>vehicle speed</strong> (P0500–P0503), <strong>idle control</strong> (P0505–P0509), oil pressure (P0520–P0524), air conditioning, cruise control and the brake switch (P0571), and <strong>system voltage</strong> (P0562 low, P0563 high).</p>
+<p>P0562 often shows up next to other odd codes: with a weak battery or alternator several control units complain at once. That is why it pays to check the voltage before chasing the rest.</p>
+<h3>The P05xx codes you see most</h3><ul class="lista-familias"><li><a href="#P0500">P0500</a> · Vehicle Speed Sensor A Circuit</li><li><a href="#P0505">P0505</a> · Idle Control System</li><li><a href="#P0506">P0506</a> · Idle Control System RPM - Lower Than Expected</li><li><a href="#P0507">P0507</a> · Idle Control System RPM - Higher Than Expected</li><li><a href="#P0520">P0520</a> · Engine Oil Pressure Sensor/Switch A Circuit</li><li><a href="#P0524">P0524</a> · Engine Oil Pressure Too Low</li><li><a href="#P0562">P0562</a> · System Voltage Low</li><li><a href="#P0563">P0563</a> · System Voltage High</li><li><a href="#P0571">P0571</a> · Brake Switch A Circuit</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -321,6 +325,7 @@
 <tr id="P05FF"><th scope="row">P05FF</th><td>Brake Pressure Sensor/Brake Pedal Position Sensor Correlation</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>P0562/P0563:</strong> measure the voltage with the engine off (about 12.6 V) and running (13.8–14.5 V); OBD2Desk has a battery and cranking test.</li><li><strong>Idle (P0505–P0507):</strong> clean the throttle body and look for vacuum leaks; after cleaning, some cars need an idle relearn.</li><li><strong>P0500:</strong> if the speedometer works, the fault may come from the ABS unit, which feeds the speed to the engine on many cars.</li><li><strong>P0524:</strong> low oil pressure: check the level on the dipstick before starting the engine again.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

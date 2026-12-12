@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">P0Exx-P0Fxx</span></nav>
 <h1>OBD2 codes P0Exx-P0Fxx: Hybrid and electric propulsion</h1>
 <p class="intro">Meaning of the 256 OBD2 fault codes P0Exx-P0Fxx (Hybrid and electric propulsion), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What P0Exx-P0Fxx codes are</h2>
+<p>P0Exx and P0Fxx codes are the last generic block for hybrids and EVs: phase current sensors of the <strong>generator</strong> and drive motors, the battery coolant heater, more <strong>DC/DC converter</strong> and inverter sensors, the charging system precharge contactors (P0E6C), the electric A/C compressor and the charger inputs.</p>
+<p>They come from recent vehicles and are very specific; the manufacturer nearly always has its own test procedure for each one.</p>
+<h3>The P0Exx-P0Fxx codes you see most</h3><ul class="lista-familias"><li><a href="#P0E00">P0E00</a> · Generator Phase U Current Sensor Circuit</li><li><a href="#P0E6C">P0E6C</a> · Battery Charging System Precharge Contactor Circuit Stuck Open</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -321,6 +325,7 @@
 <tr id="P0FFF"><th scope="row">P0FFF</th><td>Not Documented - No Defined Meaning</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>Contactors (P0E6C):</strong> a contactor that will not close usually brings precharge codes too; start with the 12 V battery.</li><li><strong>Phase sensors:</strong> a current sensor fault usually comes with reduced power; write down the freeze frame.</li><li><strong>Battery heater:</strong> it mainly affects charging in winter.</li><li><strong>Safety:</strong> high voltage work only with training and equipment.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

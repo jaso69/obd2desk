@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">U01xx</span></nav>
 <h1>OBD2 codes U01xx: Lost communication with modules</h1>
 <p class="intro">Meaning of the 182 OBD2 fault codes U01xx (Lost communication with modules), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What U01xx codes are</h2>
+<p>U01xx codes mean <strong>"lost communication with…"</strong> a particular unit: the engine (U0100), the transmission (U0101), the <strong>ABS</strong> (U0121), the steering angle sensor (U0126), power steering (U0131), the body control module (U0140), the gateway (U0146), the airbag unit (U0151), the instrument cluster (U0155), climate control (U0164) and many more.</p>
+<p>The code is stored by the unit that <em>expects</em> the message, not by the faulty one. If several units say they cannot see the same unit, that one is the problem; if a single unit says it cannot see anyone, the problem is in the unit reporting the code.</p>
+<h3>The U01xx codes you see most</h3><ul class="lista-familias"><li><a href="#U0100">U0100</a> · Lost Communication With ECM/PCM A</li><li><a href="#U0101">U0101</a> · Lost Communication With TCM</li><li><a href="#U0121">U0121</a> · Lost Communication With Anti-Lock Brake System (ABS) Control Module A</li><li><a href="#U0126">U0126</a> · Lost Communication With Steering Angle Sensor Module</li><li><a href="#U0129">U0129</a> · Lost Communication With Brake System Control Module A</li><li><a href="#U0131">U0131</a> · Lost Communication With Power Steering Control Module A</li><li><a href="#U0140">U0140</a> · Lost Communication With Body Control Module</li><li><a href="#U0146">U0146</a> · Lost Communication With Serial Data Gateway Module A</li><li><a href="#U0151">U0151</a> · Lost Communication With Restraints Control Module</li><li><a href="#U0155">U0155</a> · Lost Communication With Instrument Panel Cluster (IPC) Control Module</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -247,6 +251,7 @@
 <tr id="U01BF"><th scope="row">U01BF</th><td>Lost Communication With Battery Management Control Module</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>Scan every control unit:</strong> the one that does not answer is the suspect; OBD2Desk does it with its module scan.</li><li><strong>Power and ground</strong> of the silent unit: fuses, relays and connectors, before assuming it is broken.</li><li><strong>Low voltage:</strong> many U01xx codes appear after cranking on a weak battery; clear them and see whether they return.</li><li>Check where the unit is fitted: units on the floor or in the engine bay suffer from moisture.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

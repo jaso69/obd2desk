@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">U00xx</span></nav>
 <h1>OBD2 codes U00xx: Communication buses (CAN)</h1>
 <p class="intro">Meaning of the 116 OBD2 fault codes U00xx (Communication buses (CAN)), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What U00xx codes are</h2>
+<p>U00xx codes are faults in the <strong>communication bus</strong> itself, not in a particular unit: high, medium and low speed <strong>CAN</strong> (U0001–U0027, lines shorted together, open, to ground or to battery), vehicle buses A to I and a module's "bus off" state (U0073–U0077), when it stops talking on the bus because it sees too many errors.</p>
+<p>A bus fault makes many units lose communication at once, so they usually appear together with many U01xx codes.</p>
+<h3>The U00xx codes you see most</h3><ul class="lista-familias"><li><a href="#U0001">U0001</a> · High Speed CAN Communication Bus</li><li><a href="#U0002">U0002</a> · High Speed CAN Communication Bus Performance</li><li><a href="#U0010">U0010</a> · Medium Speed CAN Communication Bus</li><li><a href="#U0019">U0019</a> · Low Speed CAN Communication Bus</li><li><a href="#U0028">U0028</a> · Vehicle Communication Bus A</li><li><a href="#U0073">U0073</a> · Control Module Communication Bus A Off</li><li><a href="#U0074">U0074</a> · Control Module Communication Bus B Off</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -181,6 +185,7 @@
 <tr id="U009E"><th scope="row">U009E</th><td>Vehicle Communication Bus J Performance</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>Bus resistance:</strong> with the battery disconnected, there should be about 60 Ω between pins 6 and 14 of the OBD socket (the two 120 Ω resistors in parallel).</li><li><strong>Shorted bus:</strong> unplug units one at a time until the bus comes back; a wet unit or a chafed wire is usually the cause.</li><li><strong>Accessories:</strong> alarms, aftermarket radios or trackers connected to the CAN bus cause these faults.</li><li><strong>Battery:</strong> low voltage while cranking leaves U codes in several units without a real fault.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

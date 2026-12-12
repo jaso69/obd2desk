@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">U04xx</span></nav>
 <h1>OBD2 codes U04xx: Invalid data received</h1>
 <p class="intro">Meaning of the 181 OBD2 fault codes U04xx (Invalid data received), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What U04xx codes are</h2>
+<p>U04xx codes are <strong>"invalid data received from…"</strong>: communication works, but what arrives makes no sense or the other unit flags its own value as wrong. For example from the engine (U0401), the transmission (U0402), the <strong>ABS</strong> (U0415), stability control (U0416), the body control module (U0422), the cluster (U0423) or the steering angle sensor (U0428).</p>
+<p>Often the sending unit has its own fault: a U0415 in the engine ECU usually comes from a failed wheel sensor that the ABS unit has already logged.</p>
+<h3>The U04xx codes you see most</h3><ul class="lista-familias"><li><a href="#U0401">U0401</a> · Invalid Data Received From ECM/PCM A</li><li><a href="#U0402">U0402</a> · Invalid Data Received From TCM</li><li><a href="#U0415">U0415</a> · Invalid Data Received From Anti-Lock Brake System (ABS) Control Module</li><li><a href="#U0416">U0416</a> · Invalid Data Received From Vehicle Dynamics Control Module</li><li><a href="#U0422">U0422</a> · Invalid Data Received From Body Control Module</li><li><a href="#U0423">U0423</a> · Invalid Data Received From Instrument Panel Cluster Control Module</li><li><a href="#U0428">U0428</a> · Invalid Data Received From Steering Angle Sensor Module</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -246,6 +250,7 @@
 <tr id="U04C0"><th scope="row">U04C0</th><td>Invalid Data Received From Battery Management Control Module</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>Read the sending unit:</strong> its own fault (sensor, switch) usually explains the U04xx.</li><li><strong>Steering angle (U0428):</strong> sensor not calibrated after an alignment or a battery change.</li><li><strong>Coding:</strong> a wrongly coded unit sends data the others do not understand.</li><li>Clear all faults and see which come back first: that is the cause, the rest are knock-on effects.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

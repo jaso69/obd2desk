@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Ruta"><a href="/">Inicio</a> <span aria-hidden="true">›</span> <a href="/codigos-obd2/">Códigos OBD2</a> <span aria-hidden="true">›</span> <span aria-current="page">U01xx</span></nav>
 <h1>Códigos OBD2 U01xx: Sin comunicación con módulos</h1>
 <p class="intro">Significado de los 182 códigos de avería OBD2 U01xx (Sin comunicación con módulos), válidos para cualquier marca con OBD2. Con buscador.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">Qué son los códigos U01xx</h2>
+<p>Los U01xx significan <strong>«sin comunicación con…»</strong> una centralita concreta: el motor (U0100), el cambio (U0101), el <strong>ABS</strong> (U0121), el sensor de ángulo de dirección (U0126), la dirección asistida (U0131), el módulo de carrocería (U0140), la pasarela o gateway (U0146), el airbag (U0151), el cuadro de instrumentos (U0155), el climatizador (U0164) y muchas más.</p>
+<p>El código lo guarda la centralita que <em>espera</em> el mensaje, no la que falla. Si varias centralitas dicen que no ven a la misma, el problema está en esa; si una sola dice que no ve a nadie, el problema está en la que da el código.</p>
+<h3>Los códigos U01xx que más se ven</h3><ul class="lista-familias"><li><a href="#U0100">U0100</a> · Sin comunicación con el ECM/PCM A</li><li><a href="#U0101">U0101</a> · Sin comunicación con el TCM</li><li><a href="#U0121">U0121</a> · Sin comunicación con el módulo de control del sistema antibloqueo de frenos (ABS) A</li><li><a href="#U0126">U0126</a> · Sin comunicación con el módulo del sensor del ángulo de giro</li><li><a href="#U0129">U0129</a> · Sin comunicación con el módulo de control del sistema del freno A</li><li><a href="#U0131">U0131</a> · Sin comunicación con el módulo de control de la dirección asistida A</li><li><a href="#U0140">U0140</a> · Sin comunicación con el módulo de control de la carrocería</li><li><a href="#U0146">U0146</a> · Sin comunicación con el módulo de la pasarela de datos series A</li><li><a href="#U0151">U0151</a> · Sin comunicación con el módulo de control del sistema de retención</li><li><a href="#U0155">U0155</a> · Sin comunicación con el módulo de control del cuadro de instrumentos (IPC)</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Buscar un código</label>
   <input id="buscar" type="search" placeholder="Ej.: P0420, U0100, P2463 o «catalizador»" autocomplete="off" spellcheck="false"
@@ -247,6 +251,7 @@
 <tr id="U01BF"><th scope="row">U01BF</th><td>Sin comunicación con el módulo de control de gestión de la batería</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Títulos de <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, una base de datos abierta (dominio público, CC0). La traducción al español es automática; en los códigos más comunes, revisada a mano. Si ves alguna rara, cuéntalo en <a href="https://github.com/jaso69/obd2/issues">GitHub</a>. Los pocos títulos que no se han podido traducir aparecen en inglés.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">Qué mirar primero</h2><ul class="lista-ok"><li><strong>Haz un escaneo de todas las centralitas:</strong> la que no responde es la sospechosa; OBD2Desk lo hace con el escaneo de centralitas.</li><li><strong>Alimentación y masa</strong> de la centralita que no habla: fusibles, relés y conectores, antes de pensar que está rota.</li><li><strong>Tensión baja:</strong> muchos U01xx aparecen tras arrancar con la batería floja; bórralos y mira si vuelven.</li><li>Revisa el código de la centralita en su ubicación: las del suelo o del vano motor sufren humedad.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Antes de cambiar piezas</h2>
 <ul class="lista-ok">

@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">P0Axx</span></nav>
 <h1>OBD2 codes P0Axx: Hybrid and electric propulsion</h1>
 <p class="intro">Meaning of the 256 OBD2 fault codes P0Axx (Hybrid and electric propulsion), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What P0Axx codes are</h2>
+<p>P0Axx codes are the first block of <strong>hybrid and electric propulsion</strong>: electronics cooling, the high voltage interlock loop (P0A0A–P0A0E), the electric motors and generator with their position and current sensors, the <strong>DC/DC converter</strong> that charges the 12 V battery (P0A08–P0A09, P0A94) and the <strong>high voltage battery</strong>: temperature, deterioration (P0A7F), replacement (P0A80) and isolation fault (P0AA6).</p>
+<p>P0A80 "replace hybrid battery pack" is very common on older hybrids: usually one or more battery modules have drifted, not the whole battery.</p>
+<h3>The P0Axx codes you see most</h3><ul class="lista-familias"><li><a href="#P0A0D">P0A0D</a> · High Voltage System Interlock Circuit A High</li><li><a href="#P0A0F">P0A0F</a> · Engine Failed to Start</li><li><a href="#P0A1F">P0A1F</a> · Battery Energy Control Module A Performance</li><li><a href="#P0A7F">P0A7F</a> · Hybrid/EV Battery Pack Deterioration</li><li><a href="#P0A80">P0A80</a> · Replace Hybrid/EV Battery Pack</li><li><a href="#P0A94">P0A94</a> · DC/DC Converter A Performance</li><li><a href="#P0AA6">P0AA6</a> · Hybrid/EV Battery Voltage System Isolation Fault</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -321,6 +325,7 @@
 <tr id="P0AFF"><th scope="row">P0AFF</th><td>System Voltage Too Low for Voltage Step Down Conversion</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>Safety:</strong> the orange cables carry hundreds of volts; do not open any high voltage part without proper training and equipment.</li><li><strong>P0A80/P0A7F:</strong> with the manufacturer's diagnostics you can see each battery block's voltage; a large spread between blocks confirms the fault.</li><li><strong>Battery temperature:</strong> on many hybrids the battery cooling fan and its air filter get clogged and cause overheating.</li><li><strong>P0AA6:</strong> isolation fault: it can be moisture in a connector or the electric A/C compressor.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

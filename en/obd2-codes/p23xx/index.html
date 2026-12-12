@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">P23xx</span></nav>
 <h1>OBD2 codes P23xx: Ignition system and misfire</h1>
 <p class="intro">Meaning of the 256 OBD2 fault codes P23xx (Ignition system and misfire), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What P23xx codes are</h2>
+<p>P23xx codes extend <strong>ignition</strong>: primary and secondary circuits of each <strong>coil</strong> (P2300–P2335, A to L, three codes per coil), knock per cylinder (P2336 onwards), cylinder pressure sensors, exhaust heat exchanger valves and diesel intake air flow.</p>
+<p>The coil letter normally matches the cylinder (A = cylinder 1, B = cylinder 2…), but it is worth confirming on each engine's wiring diagram.</p>
+<h3>The P23xx codes you see most</h3><ul class="lista-familias"><li><a href="#P2300">P2300</a> · Ignition Coil A Primary Control Circuit Low</li><li><a href="#P2301">P2301</a> · Ignition Coil A Primary Control Circuit High</li><li><a href="#P2302">P2302</a> · Ignition Coil A Secondary Circuit</li><li><a href="#P2303">P2303</a> · Ignition Coil B Primary Control Circuit Low</li><li><a href="#P2304">P2304</a> · Ignition Coil B Primary Control Circuit High</li><li><a href="#P2305">P2305</a> · Ignition Coil B Secondary Circuit</li><li><a href="#P2336">P2336</a> · Cylinder 1 Above Knock/Combustion Vibration Sensor Threshold</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -321,6 +325,7 @@
 <tr id="P23FF"><th scope="row">P23FF</th><td>Bank 2 System B Air-Fuel Ratio Imbalance</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>Primary (P2300, P2301…):</strong> an electrical problem between the ECU and the coil: connector, wiring or the coil itself.</li><li><strong>Secondary (P2302, P2305…):</strong> the spark is not jumping properly: plug, boot or coil; move it to another cylinder to see whether the code follows.</li><li><strong>Knock (P2336…):</strong> lower octane fuel than required, carbon build-up or a loose knock sensor (torque).</li><li>With ignition faults, the P030x code for the same cylinder usually appears too.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

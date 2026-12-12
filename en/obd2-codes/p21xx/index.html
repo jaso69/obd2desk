@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">P21xx</span></nav>
 <h1>OBD2 codes P21xx: Fuel and air metering and auxiliary emission controls</h1>
 <p class="intro">Meaning of the 256 OBD2 fault codes P21xx (Fuel and air metering and auxiliary emission controls), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What P21xx codes are</h2>
+<p>P21xx codes are mainly about <strong>drive-by-wire throttle</strong>: the throttle motor (P2100–P2119), the <strong>accelerator pedal</strong> sensors D and E (P2120–P2130) and the <strong>correlation</strong> between the two tracks of each sensor (P2135–P2140). They also cover lean or rich mixture off idle and at idle (P2177–P2191) and stuck oxygen sensors (P2195–P2199).</p>
+<p>A throttle or pedal fault usually puts the car in limp mode, with the engine held at low rpm, because the ECU no longer trusts the accelerator request.</p>
+<h3>The P21xx codes you see most</h3><ul class="lista-familias"><li><a href="#P2100">P2100</a> · Throttle Actuator A Control Motor Circuit/Open</li><li><a href="#P2101">P2101</a> · Throttle Actuator A Control Motor Circuit Range/Performance</li><li><a href="#P2122">P2122</a> · Throttle/Pedal Position Sensor/Switch D Circuit Low</li><li><a href="#P2127">P2127</a> · Throttle/Pedal Position Sensor/Switch E Circuit Low</li><li><a href="#P2135">P2135</a> · Throttle/Pedal Position Sensor/Switch A/B Voltage Correlation</li><li><a href="#P2138">P2138</a> · Throttle/Pedal Position Sensor/Switch D/E Voltage Correlation</li><li><a href="#P2177">P2177</a> · System Too Lean Off Idle (Bank 1)</li><li><a href="#P2187">P2187</a> · System Too Lean at Idle (Bank 1)</li><li><a href="#P2195">P2195</a> · O2 Sensor Signal Biased/Stuck Lean (Bank 1, Sensor 1)</li><li><a href="#P2196">P2196</a> · O2 Sensor Signal Biased/Stuck Rich (Bank 1, Sensor 1)</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -321,6 +325,7 @@
 <tr id="P21FF"><th scope="row">P21FF</th><td>Fuel Control System B Too Rich at Higher Load (Bank 2)</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>Throttle (P2100–P2112):</strong> clean the throttle body and check the connector; then run the throttle adaptation or basic setting.</li><li><strong>Pedal (P2122–P2138):</strong> watch both pedal signals live while pressing it slowly: they should rise smoothly and keep their ratio.</li><li><strong>P2177/P2187:</strong> like P0171: vacuum leaks (at idle) or lack of fuel (under load).</li><li><strong>P2195/P2196:</strong> before replacing the sensor, look for exhaust leaks ahead of it and check the actual mixture.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

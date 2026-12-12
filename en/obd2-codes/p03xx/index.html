@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">P03xx</span></nav>
 <h1>OBD2 codes P03xx: Ignition system and misfire</h1>
 <p class="intro">Meaning of the 253 OBD2 fault codes P03xx (Ignition system and misfire), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What P03xx codes are</h2>
+<p>P03xx codes cover <strong>ignition and misfire</strong>: P0300 (random/multiple misfire) and P0301–P0312 (misfire on cylinder 1 to 12), the knock sensor (P0325–P0334), the <strong>crankshaft sensor</strong> (P0335–P0339) and the <strong>camshaft sensor</strong> (P0340–P0349), ignition coils (P0350–P0362) and, on diesels, the <strong>glow plugs</strong> (P0380–P0384).</p>
+<p>The last digit of P0301–P0312 is the cylinder number, so these are among the easiest codes to narrow down. With heavy misfires the engine light flashes: avoid driving hard so the catalytic converter is not damaged.</p>
+<h3>The P03xx codes you see most</h3><ul class="lista-familias"><li><a href="#P0300">P0300</a> · Random/Multiple Cylinder Misfire Detected</li><li><a href="#P0301">P0301</a> · Cylinder 1 Misfire Detected</li><li><a href="#P0325">P0325</a> · Knock/Combustion Vibration Sensor A Circuit</li><li><a href="#P0335">P0335</a> · Crankshaft Position Sensor A Circuit</li><li><a href="#P0336">P0336</a> · Crankshaft Position Sensor A Circuit Range/Performance</li><li><a href="#P0340">P0340</a> · Camshaft Position Sensor A Circuit Bank 1 or Single Sensor</li><li><a href="#P0341">P0341</a> · Camshaft Position Sensor A Circuit Range/Performance Bank 1 or Single Sensor</li><li><a href="#P0380">P0380</a> · Glow Plug/Heater Circuit A</li><li><a href="#P0381">P0381</a> · Glow Plug/Heater Indicator Control Circuit/Open</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -318,6 +322,7 @@
 <tr id="P03FF"><th scope="row">P03FF</th><td>Ignition L Control Signal Circuit High</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>One cylinder misfiring (P0301…):</strong> swap the coil or spark plug with another cylinder; if the code moves, you have found the part.</li><li><strong>P0300:</strong> if they all misfire, look for something shared: vacuum leaks, fuel pressure, bad fuel or the crankshaft sensor.</li><li><strong>Crank and cam sensors:</strong> watch the rpm while cranking; if the rev counter does not move while the engine turns, the signal is missing.</li><li><strong>Glow plugs (P0380, P0670…):</strong> measure each plug (under 1–2 Ω) and the glow plug relay or control unit.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

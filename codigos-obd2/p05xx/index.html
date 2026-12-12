@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Ruta"><a href="/">Inicio</a> <span aria-hidden="true">›</span> <a href="/codigos-obd2/">Códigos OBD2</a> <span aria-hidden="true">›</span> <span aria-current="page">P05xx</span></nav>
 <h1>Códigos OBD2 P05xx: Velocidad, ralentí y entradas auxiliares</h1>
 <p class="intro">Significado de los 256 códigos de avería OBD2 P05xx (Velocidad, ralentí y entradas auxiliares), válidos para cualquier marca con OBD2. Con buscador.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">Qué son los códigos P05xx</h2>
+<p>Los P05xx agrupan la <strong>velocidad del coche</strong> (P0500–P0503), el <strong>control del ralentí</strong> (P0505–P0509), la presión de aceite (P0520–P0524), el climatizador, el control de crucero y el interruptor del freno (P0571), y la <strong>tensión del sistema</strong> (P0562 baja, P0563 alta).</p>
+<p>P0562 aparece a menudo junto a otros códigos raros: con la batería o el alternador flojos, varias centralitas se quejan a la vez. Por eso conviene mirar la tensión antes de perseguir el resto.</p>
+<h3>Los códigos P05xx que más se ven</h3><ul class="lista-familias"><li><a href="#P0500">P0500</a> · Sensor de velocidad del vehículo</li><li><a href="#P0505">P0505</a> · Control de ralentí: sistema</li><li><a href="#P0506">P0506</a> · Ralentí más bajo de lo esperado</li><li><a href="#P0507">P0507</a> · Ralentí más alto de lo esperado</li><li><a href="#P0520">P0520</a> · Sensor/interruptor de presión del aceite del motor A: circuito</li><li><a href="#P0524">P0524</a> · Aceite del motor: presión demasiado baja</li><li><a href="#P0562">P0562</a> · Tensión del sistema baja</li><li><a href="#P0563">P0563</a> · Tensión del sistema alta</li><li><a href="#P0571">P0571</a> · Interruptor de freno A: circuito</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Buscar un código</label>
   <input id="buscar" type="search" placeholder="Ej.: P0420, U0100, P2463 o «catalizador»" autocomplete="off" spellcheck="false"
@@ -321,6 +325,7 @@
 <tr id="P05FF"><th scope="row">P05FF</th><td lang="en">Brake Pressure Sensor/Brake Pedal Position Sensor Correlation</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Títulos de <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, una base de datos abierta (dominio público, CC0). La traducción al español es automática; en los códigos más comunes, revisada a mano. Si ves alguna rara, cuéntalo en <a href="https://github.com/jaso69/obd2/issues">GitHub</a>. Los pocos títulos que no se han podido traducir aparecen en inglés.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">Qué mirar primero</h2><ul class="lista-ok"><li><strong>P0562/P0563:</strong> mide la tensión con el motor parado (unos 12,6 V) y en marcha (13,8–14,5 V); OBD2Desk tiene una prueba de batería y arranque.</li><li><strong>Ralentí (P0505–P0507):</strong> limpia el cuerpo de mariposa y busca tomas de aire; tras limpiar, algunos coches necesitan un aprendizaje del ralentí.</li><li><strong>P0500:</strong> si el velocímetro va bien, el fallo puede venir del ABS, que en muchos coches da la velocidad al motor.</li><li><strong>P0524:</strong> presión de aceite baja: comprueba el nivel con la varilla antes de arrancar otra vez.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Antes de cambiar piezas</h2>
 <ul class="lista-ok">

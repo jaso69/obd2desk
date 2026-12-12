@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">U06xx-U09xx</span></nav>
 <h1>OBD2 codes U06xx-U09xx: Lost communication with sensors and modules</h1>
 <p class="intro">Meaning of the 161 OBD2 fault codes U06xx-U09xx (Lost communication with sensors and modules), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What U06xx-U09xx codes are</h2>
+<p>U06xx to U09xx codes mean <strong>"lost communication with…"</strong> a <strong>smart sensor or actuator</strong>, one that sends messages over a bus (CAN or LIN) instead of an analogue voltage: oil pressure (U0600), boost pressure sensors, the mass air flow sensor (U0610), exhaust temperature sensors (U0620…), coolant valves, EVAP pressure, windscreen temperature, charge air cooler, catalyst and EGR sensors.</p>
+<p>Unlike U01xx codes, the part that does not answer here is a small component with its own connector, so the fault is usually in that connector or its supply.</p>
+<h3>The U06xx-U09xx codes you see most</h3><ul class="lista-familias"><li><a href="#U0600">U0600</a> · Lost Communication With Engine Oil Pressure Sensor A</li><li><a href="#U0610">U0610</a> · Lost Communication With Mass or Volume Air Flow Sensor B</li><li><a href="#U0620">U0620</a> · Lost Communication With Exhaust Gas Temperature Sensor Bank 1 Sensor 2</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -226,6 +230,7 @@
 <tr id="U0901"><th scope="row">U0901</th><td>Invalid Data from Ion Sense Module</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>Sensor connector and supply:</strong> many have 12 V, ground and a data line; measure all three.</li><li><strong>LIN bus:</strong> several sensors may share the line; if they all drop out together, look for the shared wire.</li><li><strong>Exhaust sensors (U0620…):</strong> heat damages their connectors; inspect them carefully.</li><li>After replacing a smart sensor, some must be coded or learned by the ECU.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

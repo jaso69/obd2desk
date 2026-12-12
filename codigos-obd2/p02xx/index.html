@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Ruta"><a href="/">Inicio</a> <span aria-hidden="true">›</span> <a href="/codigos-obd2/">Códigos OBD2</a> <span aria-hidden="true">›</span> <span aria-current="page">P02xx</span></nav>
 <h1>Códigos OBD2 P02xx: Medición de aire y combustible (circuito de inyectores)</h1>
 <p class="intro">Significado de los 256 códigos de avería OBD2 P02xx (Medición de aire y combustible (circuito de inyectores)), válidos para cualquier marca con OBD2. Con buscador.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">Qué son los códigos P02xx</h2>
+<p>Los P02xx siguen con aire y combustible, centrados en el <strong>circuito de los inyectores</strong> (P0200–P0212 y siguientes, uno por cilindro), la <strong>contribución de cada cilindro</strong> (P0263, P0266…), el segundo sensor de mariposa o pedal (P0220–P0229), la bomba de combustible (P0230–P0233) y el <strong>turbo</strong>: sobrepresión (P0234) y falta de presión (P0299).</p>
+<p>P0299 es de los más comunes en diésel: el motor entra en modo de emergencia al acelerar fuerte. La causa suele estar en un manguito del intercooler, la válvula de control del turbo o las aletas de geometría variable agarrotadas.</p>
+<h3>Los códigos P02xx que más se ven</h3><ul class="lista-familias"><li><a href="#P0201">P0201</a> · Inyector cilindro 1: circuito</li><li><a href="#P0217">P0217</a> · Sobretemperatura del motor</li><li><a href="#P0219">P0219</a> · Engine Overspeed Condition</li><li><a href="#P0220">P0220</a> · Sensor/interruptor de posición de la mariposa/pedal B: circuito</li><li><a href="#P0230">P0230</a> · Fuel Pump Primary Circuit</li><li><a href="#P0234">P0234</a> · Sobrepresión del turbo</li><li><a href="#P0263">P0263</a> · Contribución/equilibrio del cilindro 1</li><li><a href="#P0299">P0299</a> · Presión del turbo insuficiente</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Buscar un código</label>
   <input id="buscar" type="search" placeholder="Ej.: P0420, U0100, P2463 o «catalizador»" autocomplete="off" spellcheck="false"
@@ -321,6 +325,7 @@
 <tr id="P02FF"><th scope="row">P02FF</th><td lang="en">Propulsion System Inactive Timer Performance</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Títulos de <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, una base de datos abierta (dominio público, CC0). La traducción al español es automática; en los códigos más comunes, revisada a mano. Si ves alguna rara, cuéntalo en <a href="https://github.com/jaso69/obd2/issues">GitHub</a>. Los pocos títulos que no se han podido traducir aparecen en inglés.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">Qué mirar primero</h2><ul class="lista-ok"><li><strong>Inyector de un cilindro (P0201…):</strong> mide la resistencia del inyector y revisa el conector; cambiar el inyector de cilindro confirma si el fallo le sigue.</li><li><strong>P0299/P0234:</strong> registra en marcha la presión de sobrealimentación pedida y real; revisa manguitos, intercooler y tubos de vacío de la válvula del turbo.</li><li><strong>P0217:</strong> sobretemperatura: para el motor y revisa nivel de refrigerante, ventilador y termostato antes de seguir.</li><li><strong>Contribución de cilindro (P0263…):</strong> indica un cilindro que rinde menos: inyector, compresión o, en gasolina, encendido.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Antes de cambiar piezas</h2>
 <ul class="lista-ok">

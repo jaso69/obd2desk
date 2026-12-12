@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">P0Bxx</span></nav>
 <h1>OBD2 codes P0Bxx: Hybrid and electric propulsion</h1>
 <p class="intro">Meaning of the 256 OBD2 fault codes P0Bxx (Hybrid and electric propulsion), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What P0Bxx codes are</h2>
+<p>P0Bxx codes continue with hybrids and EVs, mainly the <strong>high voltage battery measurement</strong>: current sensors, unstable voltage, the <strong>voltage sense lines</strong> of each cell block (P0B3B onwards, one per letter), their temperature sensors and those of the drive motor inverter.</p>
+<p>A block "voltage sense" code is often caused by a corroded sense lead or a weak cell module rather than the control electronics.</p>
+<h3>The P0Bxx codes you see most</h3><ul class="lista-familias"><li><a href="#P0B13">P0B13</a> · Hybrid/EV Battery Pack Current Sensor A/B Correlation</li><li><a href="#P0B24">P0B24</a> · Hybrid/EV Battery A Voltage Unstable</li><li><a href="#P0B3B">P0B3B</a> · Hybrid/EV Battery Voltage Sense A Circuit</li><li><a href="#P0BBD">P0BBD</a> · Hybrid/EV Battery Pack Voltage Variation Exceeded Limit</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -321,6 +325,7 @@
 <tr id="P0BFF"><th scope="row">P0BFF</th><td>Drive Motor A Current</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>Safety:</strong> high voltage work; without training, leave it to a specialist workshop.</li><li><strong>P0BBD (voltage variation):</strong> means unbalanced blocks, like P0A80.</li><li><strong>Voltage sense (P0B3B…):</strong> the letter points to the block; check that block's connections and corrosion.</li><li>Write down the freeze frame too: state of charge and temperature when the fault happened help a lot.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

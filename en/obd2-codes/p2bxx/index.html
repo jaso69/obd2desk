@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">P2Bxx</span></nav>
 <h1>OBD2 codes P2Bxx: Engine, emissions and hybrid (extension)</h1>
 <p class="intro">Meaning of the 256 OBD2 fault codes P2Bxx (Engine, emissions and hybrid (extension)), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What P2Bxx codes are</h2>
+<p>P2Bxx codes extend engine, emissions and hybrids again: <strong>injection pulse per cylinder</strong> and its learning (P2B00 onwards), hybrid electronics cooling, camshaft profile actuators, <strong>coolant pumps and valves</strong>, EVAP pressure, turbo temperature and, very important on AdBlue diesels, <strong>NOx exceedance</strong> warnings (P2BA7–P2BAE).</p>
+<p>NOx exceedance codes usually come with a countdown of starts: if it is not fixed, the car may limit power or refuse to restart when it reaches zero.</p>
+<h3>The P2Bxx codes you see most</h3><ul class="lista-familias"><li><a href="#P2B00">P2B00</a> · Cylinder 1 Injection Pulse Performance</li><li><a href="#P2BA7">P2BA7</a> · NOx Exceedence - Empty Reagent Tank</li><li><a href="#P2BA8">P2BA8</a> · NOx Exceedence - Interruption of Reagent Dosing Activity</li><li><a href="#P2BAC">P2BAC</a> · NOx Exceedence - Deactivation of EGR</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -321,6 +325,7 @@
 <tr id="P2BFF"><th scope="row">P2BFF</th><td>Exhaust Flow Control Valve B Position Circuit High</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>P2BA7:</strong> empty AdBlue tank: refill it; sometimes you need to drive for a while or clear it with a scan tool for it to go out.</li><li><strong>P2BA8:</strong> AdBlue dosing was interrupted: injector, pump, heaters or poor quality fluid.</li><li><strong>P2BAC:</strong> NOx exceedance with EGR deactivated: check the EGR valve and its cooler.</li><li><strong>Coolant pumps:</strong> an "air in system" warning means the circuit must be bled.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">

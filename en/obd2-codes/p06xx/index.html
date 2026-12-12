@@ -53,6 +53,10 @@
 <nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/obd2-codes/">OBD2 codes</a> <span aria-hidden="true">›</span> <span aria-current="page">P06xx</span></nav>
 <h1>OBD2 codes P06xx: Computer and auxiliary outputs</h1>
 <p class="intro">Meaning of the 256 OBD2 fault codes P06xx (Computer and auxiliary outputs), valid for any make with OBD2. With search.</p>
+<section aria-labelledby="que-h"><h2 id="que-h">What P06xx codes are</h2>
+<p>P06xx codes cover the <strong>engine control unit</strong> and what it drives directly: internal memory and processor errors (P0601–P0606), internal communication (P0600), <strong>sensor reference voltages</strong> (P0641, P0651, P0697…, the 5 V supply shared by several sensors), fuel pump control, dashboard warning lamps and, on diesels, the <strong>glow plug system</strong> (P0670–P0684).</p>
+<p>An "internal error" code does not always mean the unit must be replaced: low voltage while cranking, a poor ground or an interrupted reflash give the same codes.</p>
+<h3>The P06xx codes you see most</h3><ul class="lista-familias"><li><a href="#P0600">P0600</a> · Serial Communication Link</li><li><a href="#P0601">P0601</a> · Internal Control Module Memory Checksum Error</li><li><a href="#P0603">P0603</a> · Internal Control Module Keep Alive Memory (KAM) Error</li><li><a href="#P0606">P0606</a> · Control Module Processor</li><li><a href="#P0627">P0627</a> · Fuel Pump A Control Circuit/Open</li><li><a href="#P0641">P0641</a> · Sensor Reference Voltage A Circuit/Open</li><li><a href="#P0651">P0651</a> · Sensor Reference Voltage B Circuit/Open</li><li><a href="#P0670">P0670</a> · Glow Plug Control Module 1 Control Circuit/Open</li><li><a href="#P0671">P0671</a> · Cylinder 1 Glow Plug Circuit/Open</li></ul></section>
 <div class="buscador" role="search">
   <label for="buscar">Search for a code</label>
   <input id="buscar" type="search" placeholder="E.g. P0420, U0100, P2463 or “catalyst”" autocomplete="off" spellcheck="false"
@@ -321,6 +325,7 @@
 <tr id="P06FF"><th scope="row">P06FF</th><td>Economy Mode Lamp Control Circuit</td></tr>
 </tbody></table></div>
 <p class="aclaracion">Titles from <a href="https://github.com/foerbsnavi/OBDex">OBDex</a>, an open database (public domain, CC0). If you spot a mistake, please report it on <a href="https://github.com/jaso69/obd2/issues">GitHub</a>.</p>
+<section aria-labelledby="mirar-h"><h2 id="mirar-h">What to check first</h2><ul class="lista-ok"><li><strong>P0601–P0606:</strong> check the battery, grounds and ECU supply first; clear the code and see whether it returns before replacing anything.</li><li><strong>Reference voltage (P0641, P0651):</strong> one shorted sensor pulls down the 5 V for everything sharing that line; unplug them one at a time.</li><li><strong>Glow plugs (P0670–P0684):</strong> the last digit gives the cylinder; measure its plug and the wiring to the glow plug control unit.</li><li><strong>P0627:</strong> fuel pump control: relay, fuse and pump connector.</li></ul></section>
 <section aria-labelledby="consejos-h">
 <h2 id="consejos-h">Before replacing parts</h2>
 <ul class="lista-ok">
