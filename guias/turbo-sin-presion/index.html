@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turbo sin presión o modo emergencia (P0299, 17964, 17965): causas y cómo diagnosticarlo · OBD2Desk</title>
+<meta name="description" content="El coche pierde fuerza al acelerar y entra en modo emergencia: qué significan P0299, P0234 y los códigos VAG 17964 y 17965, y cómo encontrar la causa comparando la presión de turbo pedida y la real.">
+<meta name="theme-color" content="#111418">
+<link rel="icon" type="image/png" href="/img/icono.png">
+<link rel="apple-touch-icon" href="/img/icono.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OBD2Desk">
+<meta property="og:title" content="Turbo sin presión o modo emergencia (P0299, 17964, 17965): causas y cómo diagnosticarlo · OBD2Desk">
+<meta property="og:description" content="El coche pierde fuerza al acelerar y entra en modo emergencia: qué significan P0299, P0234 y los códigos VAG 17964 y 17965, y cómo encontrar la causa comparando la presión de turbo pedida y la real.">
+<meta property="og:image" content="https://www.obd2desk.com/img/og.jpg">
+<meta property="og:url" content="https://www.obd2desk.com/guias/turbo-sin-presion/">
+<meta property="og:locale" content="es_ES">
+<link rel="canonical" href="https://www.obd2desk.com/guias/turbo-sin-presion/">
+<link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/turbo-sin-presion/">
+<link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/turbo-underboost-limp-mode/">
+<link rel="alternate" hreflang="x-default" href="https://www.obd2desk.com/guias/turbo-sin-presion/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+[{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.obd2desk.com/"}, {"@type": "ListItem", "position": 2, "name": "Guías", "item": "https://www.obd2desk.com/guias/"}, {"@type": "ListItem", "position": 3, "name": "Turbo sin presión o modo emergencia", "item": "https://www.obd2desk.com/guias/turbo-sin-presion/"}]}, {"@context": "https://schema.org", "@type": "TechArticle", "headline": "Turbo sin presión o modo emergencia: causas y diagnóstico", "inLanguage": "es", "description": "El coche pierde fuerza al acelerar y entra en modo emergencia: qué significan P0299, P0234 y los códigos VAG 17964 y 17965, y cómo encontrar la causa comparando la presión de turbo pedida y la real.", "url": "https://www.obd2desk.com/guias/turbo-sin-presion/", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "OBD2Desk", "url": "https://www.obd2desk.com/"}, "publisher": {"@type": "Organization", "name": "OBD2Desk", "url": "https://www.obd2desk.com/"}}]
+</script>
+<link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="contenedor cabecera-fila">
+    <a class="marca" href="/"><img src="/img/icono.png" alt="" width="32" height="32"> OBD2Desk</a>
+    <button class="menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <a href="/#funciones">Funciones</a>
+      <a href="/#ia">Asistente IA</a>
+      <a href="/#android">Android</a>
+      <a href="/#descargar">Descargar</a>
+      <a href="/codigos-obd2/">Códigos OBD2</a>
+      <a href="/averias-vag/">Averías VAG</a>
+      <a href="/guias/">Guías</a>
+      <a href="/#nuevo">Novedades</a>
+      <a class="idioma" href="/en/guides/turbo-underboost-limp-mode/" hreflang="en" lang="en" data-idioma="en" title="English">EN</a>
+      <a class="boton boton-secundario boton-peque" href="https://github.com/jaso69/obd2">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<div class="contenedor contenedor-codigos">
+<nav class="migas" aria-label="Ruta"><a href="/">Inicio</a> <span aria-hidden="true">›</span> <a href="/guias/">Guías</a> <span aria-hidden="true">›</span> <span aria-current="page">Turbo sin presión o modo emergencia</span></nav>
+<article>
+<h1>Turbo sin presión o modo emergencia: causas y diagnóstico</h1>
+
+<p class="intro">Aceleras fuerte, el coche empuja un momento y de repente se queda sin fuerza, como si llevara un limitador. Si apagas y vuelves a arrancar, vuelve a ir bien… hasta la próxima vez. Es el <strong>modo emergencia</strong> (o «modo avería») por presión de turbo, una de las averías más típicas de los diésel con turbo.</p>
+
+<h2>Qué códigos da</h2>
+<ul class="lista-ok">
+<li><strong>Falta de presión</strong>: <a href="/codigos-obd2/p02xx/#P0299">P0299</a> en OBD2 genérico, o <a href="/averias-vag/p15xx/#17964">17964 (P1556)</a> «desviación negativa» en VAG.</li>
+<li><strong>Sobrepresión</strong>: <a href="/codigos-obd2/p02xx/#P0234">P0234</a>, o <a href="/averias-vag/p15xx/#17965">17965 (P1557)</a> «desviación positiva» en VAG.</li>
+<li>Otros: <a href="/codigos-obd2/p22xx/#P2263">P2263</a> (rendimiento del sistema de sobrealimentación) y los del actuador del turbo (P2562–P2566).</li>
+</ul>
+<p>La centralita compara la presión que <strong>pide</strong> con la que <strong>mide</strong> el sensor del colector. Si durante unos segundos la real se queda muy por debajo (o muy por encima) de la pedida, guarda la avería y recorta la potencia para proteger el motor.</p>
+
+<h2>Cómo diagnosticarlo: presión pedida frente a real</h2>
+<p>La prueba clave es ver las dos presiones a la vez mientras aceleras a fondo, por ejemplo en <strong>3.ª marcha desde unas 1500 hasta 3500 rpm</strong> (en un sitio seguro y sin superar los límites de velocidad).</p>
+<ul class="lista-ok">
+<li><strong>VAG con KKL</strong>: <strong>grupo 011</strong>, con régimen, presión teórica, presión real y ciclo de la válvula N75. Ver los <a href="/guias/grupos-1-9-tdi/">grupos del 1.9 TDI</a>.</li>
+<li><strong>Cualquier coche con ELM327</strong>: en el Panel o en «Valores medidos», la presión del colector (MAP) y, si el coche lo da, la presión pedida.</li>
+<li>Graba la prueba en CSV o con la gráfica en vivo: se ve muy claro en qué momento la real deja de seguir a la pedida.</li>
+</ul>
+<p>La presión real debe seguir de cerca a la pedida. Lo que te dice la gráfica:</p>
+<ul class="lista-ok">
+<li><strong>La real sube despacio y nunca llega</strong>: fuga de aire (manguitos, intercooler, abrazaderas) o el turbo no cierra sus álabes.</li>
+<li><strong>La real llega y cae de golpe</strong>: un manguito que se abre con la presión, típico de las abrazaderas o de un manguito con poros.</li>
+<li><strong>La real se pasa de la pedida</strong> (sobrepresión): álabes de geometría variable agarrotados en posición cerrada o la válvula de control que no ventila.</li>
+</ul>
+
+<h2>Causas más habituales</h2>
+<ul class="lista-ok">
+<li><strong>Manguitos e intercooler</strong>: grietas, abrazaderas flojas o un manguito que se infla. Algo de aceite en los manguitos es normal; mucho aceite puede indicar desgaste del turbo.</li>
+<li><strong>Válvula de control del turbo y tubos de vacío</strong> (en los VAG, la <strong>N75</strong>): tubos agrietados o la válvula que no regula. Con la bomba de vacío débil tampoco llega depresión al actuador.</li>
+<li><strong>Geometría variable agarrotada</strong>: la carbonilla bloquea los álabes, sobre todo en coches que van siempre despacio. A veces se libera con una limpieza; si no, hay que desmontar el turbo.</li>
+<li><strong>Sensor de presión del colector</strong> sucio o averiado: si con el motor parado no marca lo mismo que la presión atmosférica, desconfía de él.</li>
+<li><strong>Actuador electrónico del turbo</strong> (en motores más modernos): pierde su posición y hay que calibrarlo o cambiarlo.</li>
+</ul>
+
+<h2>Antes de cambiar el turbo</h2>
+<p>El turbo es caro y muchas veces no es el culpable. Revisa primero manguitos, vacío y sensor; la gráfica de presión pedida y real te dice en qué dirección buscar. El asistente IA de OBD2Desk puede leer las averías y el grupo 011 por ti y proponerte por dónde empezar.</p>
+
+<p class="aclaracion">¿Buscas qué significa un código? Mira la <a href="/averias-vag/">lista de códigos de avería VAG</a>.</p>
+</article>
+<section class="tarjeta tarjeta-grande descarga-codigos" aria-labelledby="descarga-h">
+  <h2 id="descarga-h">Lee y borra estas averías con OBD2Desk</h2>
+  <p>OBD2Desk es un programa gratuito para Windows y Linux. Con un cable KKL lee las averías de los VAG antiguos (KW1281) de todas las centralitas; con un ELM327, las de cualquier coche OBD2, y describe los P1 de VAG si el VIN es de SEAT, VW, Audi o Skoda.</p>
+  <div class="botones botones-izq">
+    <a class="boton boton-principal" href="/#descargar">Descargar OBD2Desk</a>
+    <a class="boton boton-secundario" href="/#funciones">Ver qué hace</a>
+  </div>
+</section>
+<section aria-labelledby="mas-h"><h2 id="mas-h">Guías</h2><ul class="lista-familias"><li><a href="/guias/cable-kkl/">Cable KKL 409.1 para VAG: cómo elegir uno que funcione</a></li><li><a href="/guias/elm327-bluetooth-wifi/">Conectar un ELM327 Bluetooth o WiFi al portátil</a></li><li><a href="/guias/grupos-1-9-tdi/">Valores medidos del 1.9 TDI: qué grupos mirar</a></li><li><a href="/guias/testigo-motor-encendido/">Testigo del motor encendido: qué significa y qué hacer</a></li><li><a href="/guias/coche-no-conecta-elm327/">El ELM327 no conecta con el coche: causas y soluciones</a></li></ul></section>
+</div>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <nav class="pie-columnas" aria-label="Mapa de la web"><div><p class="pie-titulo">OBD2Desk</p><ul><li><a href="/#funciones">Funciones</a></li><li><a href="/#ia">Asistente IA</a></li><li><a href="/#hardware">Qué cable necesitas</a></li><li><a href="/#compatibles">Coches compatibles</a></li><li><a href="/#guia">Primeros pasos</a></li><li><a href="/#nuevo">Novedades</a></li><li><a href="/#faq">Problemas frecuentes</a></li><li><a href="/#opiniones">Opiniones</a></li><li><a href="/#android">App para Android</a></li><li><a href="/#descargar">Descargar</a></li></ul></div><div><p class="pie-titulo">Códigos de avería</p><ul><li><a href="/codigos-obd2/">Códigos OBD2 (todas las marcas)</a></li><li><a href="/averias-vag/">Códigos de avería VAG</a></li></ul></div><div><p class="pie-titulo">Guías</p><ul><li><a href="/guias/">Todas las guías</a></li><li><a href="/guias/cable-kkl/">Cable KKL 409.1</a></li><li><a href="/guias/elm327-bluetooth-wifi/">ELM327 Bluetooth y WiFi</a></li><li><a href="/guias/grupos-1-9-tdi/">Valores medidos del 1.9 TDI</a></li><li><a href="/guias/testigo-motor-encendido/">Testigo del motor encendido</a></li><li><a href="/guias/coche-no-conecta-elm327/">El coche no conecta con el ELM327</a></li><li><a href="/guias/turbo-sin-presion/">Turbo sin presión o modo emergencia</a></li></ul></div><div><p class="pie-titulo">Proyecto</p><ul><li>Contacto: <a class="pie-correo" href="mailto:contact@obd2desk.com">contact@obd2desk.com</a></li><li><a href="/privacidad/">Privacidad</a></li><li><a href="https://github.com/jaso69/obd2/releases">Todas las versiones</a></li><li><a href="https://github.com/jaso69/obd2/issues">Informar de un problema</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/LICENSE">Licencia</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/TERCEROS.txt">Componentes de terceros</a></li></ul></div></nav>
+    <p><strong>OBD2Desk</strong> © 2026 jaso69. Programa gratuito, también para uso profesional; no se permite venderlo ni redistribuirlo (<a href="https://github.com/jaso69/obd2/blob/main/LICENSE">licencia</a>). Un proyecto de <a href="https://www.jasodev.es/">jasodev.es</a>.</p>
+    <p class="legal">Proyecto independiente, sin relación con SEAT, Volkswagen Group ni Bosch. Las marcas pertenecen a sus propietarios. La información se ofrece tal cual, sin garantía; para reparar, sigue el manual de taller.</p>
+  </div>
+</footer>
+
+<script src="/averias.js"></script>
+</body>
+</html>

@@ -241,6 +241,42 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/1-9-tdi-measuring-blocks/"/>
   </url>
   <url>
+    <loc>https://www.obd2desk.com/guias/testigo-motor-encendido/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/testigo-motor-encendido/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/check-engine-light/"/>
+  </url>
+  <url>
+    <loc>https://www.obd2desk.com/en/guides/check-engine-light/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/testigo-motor-encendido/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/check-engine-light/"/>
+  </url>
+  <url>
+    <loc>https://www.obd2desk.com/guias/coche-no-conecta-elm327/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/coche-no-conecta-elm327/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/car-will-not-connect-elm327/"/>
+  </url>
+  <url>
+    <loc>https://www.obd2desk.com/en/guides/car-will-not-connect-elm327/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/coche-no-conecta-elm327/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/car-will-not-connect-elm327/"/>
+  </url>
+  <url>
+    <loc>https://www.obd2desk.com/guias/turbo-sin-presion/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/turbo-sin-presion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/turbo-underboost-limp-mode/"/>
+  </url>
+  <url>
+    <loc>https://www.obd2desk.com/en/guides/turbo-underboost-limp-mode/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/turbo-sin-presion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/turbo-underboost-limp-mode/"/>
+  </url>
+  <url>
     <loc>https://www.obd2desk.com/codigos-obd2/</loc>
     <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.obd2desk.com/codigos-obd2/"/>

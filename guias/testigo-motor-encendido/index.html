@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testigo del motor encendido (fijo o parpadeando): qué significa y qué hacer · OBD2Desk</title>
+<meta name="description" content="Qué significa el testigo de avería del motor encendido fijo o parpadeando, si puedes seguir circulando, cómo leer el código con un ELM327 y qué pasa si borras la avería antes de la ITV.">
+<meta name="theme-color" content="#111418">
+<link rel="icon" type="image/png" href="/img/icono.png">
+<link rel="apple-touch-icon" href="/img/icono.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OBD2Desk">
+<meta property="og:title" content="Testigo del motor encendido (fijo o parpadeando): qué significa y qué hacer · OBD2Desk">
+<meta property="og:description" content="Qué significa el testigo de avería del motor encendido fijo o parpadeando, si puedes seguir circulando, cómo leer el código con un ELM327 y qué pasa si borras la avería antes de la ITV.">
+<meta property="og:image" content="https://www.obd2desk.com/img/og.jpg">
+<meta property="og:url" content="https://www.obd2desk.com/guias/testigo-motor-encendido/">
+<meta property="og:locale" content="es_ES">
+<link rel="canonical" href="https://www.obd2desk.com/guias/testigo-motor-encendido/">
+<link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/testigo-motor-encendido/">
+<link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/check-engine-light/">
+<link rel="alternate" hreflang="x-default" href="https://www.obd2desk.com/guias/testigo-motor-encendido/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+[{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.obd2desk.com/"}, {"@type": "ListItem", "position": 2, "name": "Guías", "item": "https://www.obd2desk.com/guias/"}, {"@type": "ListItem", "position": 3, "name": "Testigo del motor encendido", "item": "https://www.obd2desk.com/guias/testigo-motor-encendido/"}]}, {"@context": "https://schema.org", "@type": "TechArticle", "headline": "Testigo del motor encendido: qué significa y qué hacer", "inLanguage": "es", "description": "Qué significa el testigo de avería del motor encendido fijo o parpadeando, si puedes seguir circulando, cómo leer el código con un ELM327 y qué pasa si borras la avería antes de la ITV.", "url": "https://www.obd2desk.com/guias/testigo-motor-encendido/", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "OBD2Desk", "url": "https://www.obd2desk.com/"}, "publisher": {"@type": "Organization", "name": "OBD2Desk", "url": "https://www.obd2desk.com/"}}]
+</script>
+<link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="contenedor cabecera-fila">
+    <a class="marca" href="/"><img src="/img/icono.png" alt="" width="32" height="32"> OBD2Desk</a>
+    <button class="menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <a href="/#funciones">Funciones</a>
+      <a href="/#ia">Asistente IA</a>
+      <a href="/#android">Android</a>
+      <a href="/#descargar">Descargar</a>
+      <a href="/codigos-obd2/">Códigos OBD2</a>
+      <a href="/averias-vag/">Averías VAG</a>
+      <a href="/guias/">Guías</a>
+      <a href="/#nuevo">Novedades</a>
+      <a class="idioma" href="/en/guides/check-engine-light/" hreflang="en" lang="en" data-idioma="en" title="English">EN</a>
+      <a class="boton boton-secundario boton-peque" href="https://github.com/jaso69/obd2">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<div class="contenedor contenedor-codigos">
+<nav class="migas" aria-label="Ruta"><a href="/">Inicio</a> <span aria-hidden="true">›</span> <a href="/guias/">Guías</a> <span aria-hidden="true">›</span> <span aria-current="page">Testigo del motor encendido</span></nav>
+<article>
+<h1>Testigo del motor encendido: qué significa y qué hacer</h1>
+
+<p class="intro">El testigo amarillo con forma de motor (el <strong>MIL</strong>, «testigo de avería») se enciende cuando la centralita del motor guarda una avería que puede afectar a las emisiones. No dice qué pasa: para saberlo hay que leer el <strong>código de avería</strong> por el conector OBD2.</p>
+
+<h2>Fijo o parpadeando: no es lo mismo</h2>
+<ul class="lista-ok">
+<li><strong>Fijo</strong>: hay una avería guardada. Normalmente puedes seguir circulando con calma hasta revisarla, salvo que notes el coche raro (pierde fuerza, tirones, ruidos, temperatura alta).</li>
+<li><strong>Parpadeando</strong>: la centralita está detectando <strong>fallos de combustión</strong> fuertes. El combustible sin quemar llega al catalizador y puede recalentarlo y romperlo. Levanta el pie, evita acelerar fuerte y revísalo cuanto antes.</li>
+<li>Si además se encienden el testigo rojo de temperatura o el de presión de aceite, <strong>para el motor</strong>: esos sí pueden romperlo en minutos.</li>
+</ul>
+<p>En los VAG diésel antiguos (TDI anteriores a ~2004) a veces no hay testigo de motor: avisa el <strong>testigo de precalentamiento</strong>, que parpadea con el motor en marcha.</p>
+
+<h2>Cómo leer el código</h2>
+<ol>
+<li>Compra un adaptador <strong>ELM327</strong> (USB, Bluetooth o WiFi; unos pocos euros) y enchúfalo al conector OBD2, normalmente bajo el volante. Si tu coche es un VAG de antes de 2004, necesitas un <a href="/guias/cable-kkl/">cable KKL</a>.</li>
+<li>Pon el contacto (no hace falta arrancar) y conecta con un programa como OBD2Desk, en el portátil o en el móvil. Ver <a href="/guias/elm327-bluetooth-wifi/">cómo conectar un ELM327</a>.</li>
+<li>Lee las averías. Cada una tiene un código como <strong>P0420</strong> y, en OBD2Desk, su descripción en español. Puedes buscarlo también en la <a href="/codigos-obd2/">lista de códigos OBD2</a>.</li>
+<li>Apunta también los <strong>datos congelados</strong>: régimen, temperatura y carga en el momento del fallo. Ayudan mucho a saber cuándo ocurre.</li>
+</ol>
+
+<h2>Los códigos que más encienden el testigo</h2>
+<ul class="lista-ok">
+<li><a href="/codigos-obd2/p04xx/#P0420">P0420</a>: eficiencia del catalizador baja. Puede ser el catalizador o la sonda lambda trasera.</li>
+<li><a href="/codigos-obd2/p01xx/#P0171">P0171</a>: mezcla pobre. Casi siempre una toma de aire o un caudalímetro sucio.</li>
+<li><a href="/codigos-obd2/p03xx/#P0300">P0300</a> a P0304: fallos de combustión, en general o en un cilindro: bujías, bobinas o inyectores.</li>
+<li><a href="/codigos-obd2/p04xx/#P0401">P0401</a>: poco caudal de EGR, típico de diésel con carbonilla.</li>
+<li><a href="/codigos-obd2/p02xx/#P0299">P0299</a>: falta presión del turbo. Ver <a href="/guias/turbo-sin-presion/">turbo sin presión o modo emergencia</a>.</li>
+<li><a href="/codigos-obd2/p24xx/#P2463">P2463</a>: filtro de partículas lleno de hollín, típico de diésel que solo hace trayectos cortos.</li>
+</ul>
+
+<h2>¿Y si borro la avería?</h2>
+<p>Borrar apaga el testigo, pero no arregla nada: si la causa sigue ahí, vuelve a encenderse en uno o varios viajes. Además, al borrar se ponen a cero los <strong>monitores de preparación</strong> (las autopruebas del catalizador, sondas, EGR…), y la centralita tarda varios días de conducción normal en volver a completarlos.</p>
+<ul class="lista-ok">
+<li>Un coche con monitores «no listos» delata que se han borrado averías hace poco; si en la inspección leen el OBD, puede no pasarla.</li>
+<li>Las <strong>averías permanentes</strong> (en coches recientes) no se pueden borrar con el lector: desaparecen solas cuando la centralita comprueba que el fallo ya no está.</li>
+<li>Lo correcto: leer, apuntar, reparar y, después, borrar y comprobar que no vuelve.</li>
+</ul>
+<p>OBD2Desk muestra los monitores de preparación y las averías permanentes, guarda un historial por coche para ver si una avería vuelve, y tiene un asistente con IA que puede leer los datos y sugerirte las causas probables.</p>
+
+<p class="aclaracion">¿Buscas qué significa un código? Mira la <a href="/averias-vag/">lista de códigos de avería VAG</a>.</p>
+</article>
+<section class="tarjeta tarjeta-grande descarga-codigos" aria-labelledby="descarga-h">
+  <h2 id="descarga-h">Lee y borra estas averías con OBD2Desk</h2>
+  <p>OBD2Desk es un programa gratuito para Windows y Linux. Con un cable KKL lee las averías de los VAG antiguos (KW1281) de todas las centralitas; con un ELM327, las de cualquier coche OBD2, y describe los P1 de VAG si el VIN es de SEAT, VW, Audi o Skoda.</p>
+  <div class="botones botones-izq">
+    <a class="boton boton-principal" href="/#descargar">Descargar OBD2Desk</a>
+    <a class="boton boton-secundario" href="/#funciones">Ver qué hace</a>
+  </div>
+</section>
+<section aria-labelledby="mas-h"><h2 id="mas-h">Guías</h2><ul class="lista-familias"><li><a href="/guias/cable-kkl/">Cable KKL 409.1 para VAG: cómo elegir uno que funcione</a></li><li><a href="/guias/elm327-bluetooth-wifi/">Conectar un ELM327 Bluetooth o WiFi al portátil</a></li><li><a href="/guias/grupos-1-9-tdi/">Valores medidos del 1.9 TDI: qué grupos mirar</a></li><li><a href="/guias/coche-no-conecta-elm327/">El ELM327 no conecta con el coche: causas y soluciones</a></li><li><a href="/guias/turbo-sin-presion/">Turbo sin presión o modo emergencia: causas y diagnóstico</a></li></ul></section>
+</div>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <nav class="pie-columnas" aria-label="Mapa de la web"><div><p class="pie-titulo">OBD2Desk</p><ul><li><a href="/#funciones">Funciones</a></li><li><a href="/#ia">Asistente IA</a></li><li><a href="/#hardware">Qué cable necesitas</a></li><li><a href="/#compatibles">Coches compatibles</a></li><li><a href="/#guia">Primeros pasos</a></li><li><a href="/#nuevo">Novedades</a></li><li><a href="/#faq">Problemas frecuentes</a></li><li><a href="/#opiniones">Opiniones</a></li><li><a href="/#android">App para Android</a></li><li><a href="/#descargar">Descargar</a></li></ul></div><div><p class="pie-titulo">Códigos de avería</p><ul><li><a href="/codigos-obd2/">Códigos OBD2 (todas las marcas)</a></li><li><a href="/averias-vag/">Códigos de avería VAG</a></li></ul></div><div><p class="pie-titulo">Guías</p><ul><li><a href="/guias/">Todas las guías</a></li><li><a href="/guias/cable-kkl/">Cable KKL 409.1</a></li><li><a href="/guias/elm327-bluetooth-wifi/">ELM327 Bluetooth y WiFi</a></li><li><a href="/guias/grupos-1-9-tdi/">Valores medidos del 1.9 TDI</a></li><li><a href="/guias/testigo-motor-encendido/">Testigo del motor encendido</a></li><li><a href="/guias/coche-no-conecta-elm327/">El coche no conecta con el ELM327</a></li><li><a href="/guias/turbo-sin-presion/">Turbo sin presión o modo emergencia</a></li></ul></div><div><p class="pie-titulo">Proyecto</p><ul><li>Contacto: <a class="pie-correo" href="mailto:contact@obd2desk.com">contact@obd2desk.com</a></li><li><a href="/privacidad/">Privacidad</a></li><li><a href="https://github.com/jaso69/obd2/releases">Todas las versiones</a></li><li><a href="https://github.com/jaso69/obd2/issues">Informar de un problema</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/LICENSE">Licencia</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/TERCEROS.txt">Componentes de terceros</a></li></ul></div></nav>
+    <p><strong>OBD2Desk</strong> © 2026 jaso69. Programa gratuito, también para uso profesional; no se permite venderlo ni redistribuirlo (<a href="https://github.com/jaso69/obd2/blob/main/LICENSE">licencia</a>). Un proyecto de <a href="https://www.jasodev.es/">jasodev.es</a>.</p>
+    <p class="legal">Proyecto independiente, sin relación con SEAT, Volkswagen Group ni Bosch. Las marcas pertenecen a sus propietarios. La información se ofrece tal cual, sin garantía; para reparar, sigue el manual de taller.</p>
+  </div>
+</footer>
+
+<script src="/averias.js"></script>
+</body>
+</html>
