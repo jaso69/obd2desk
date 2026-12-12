@@ -80,7 +80,7 @@
       </div>
       <div class="tarjeta">
         <h2 class="tarjeta-titulo">Any OBD2 car with an ELM327</h2>
-        <p>With a USB, Bluetooth or WiFi ELM327 it reads fault codes from <strong>any make with their meaning</strong> (9,533 generic codes, including pending and permanent), <strong>freeze frame data</strong>, readiness monitors for the emissions test, the VIN and dozens of live values from any OBD2/EOBD car, and <strong>scans all its control units</strong> over CAN on VAG, Renault, Dacia, Peugeot and Citroën. If automatic detection fails, it tries the K-line protocols (KWP2000 and ISO 9141) of pre-CAN cars one by one.</p>
+        <p>With a USB, Bluetooth or WiFi ELM327 it reads fault codes from <strong>any make with their meaning</strong> (9,533 generic codes, including pending and permanent), <strong>freeze frame data</strong>, readiness monitors for the emissions test, the <strong>on-board tests</strong> (which cylinder misfires), the VIN, the <strong>battery while cranking</strong> and dozens of live values from any OBD2/EOBD car, and <strong>scans all its control units</strong> over CAN on VAG, Renault, Dacia, Peugeot and Citroën. If automatic detection fails, it tries the K-line protocols (KWP2000 and ISO 9141) of pre-CAN cars one by one.</p>
       </div>
       <div class="tarjeta">
         <h2 class="tarjeta-titulo">An assistant that checks</h2>
@@ -139,25 +139,36 @@
 <!-- ============ NEW ============ -->
 <section id="nuevo" class="seccion seccion-alterna seccion-nuevo">
   <div class="contenedor">
-    <p class="etiqueta">New · version 1.0</p>
-    <h2>Every control unit in the car, not just the engine</h2>
-    <p class="intro">A regular OBD2 reader only sees the engine fault codes. OBD2Desk 1.0 goes through the other control units over CAN with an ordinary ELM327: gearbox, ABS, airbag, instrument cluster, body, climate control…</p>
+    <p class="etiqueta">New · version 1.1</p>
+    <h2>Get ahead of the fault: alarms, on-board tests and battery</h2>
+    <p class="intro">Three new checks to spot problems before the warning light comes on or before the battery leaves you stranded.</p>
     <div class="fila-funcion">
       <div class="texto-funcion">
-        <h3>CAN control unit scanner</h3>
+        <h3>Three new checks</h3>
         <ul class="lista-ok">
-          <li><strong>Name and part number</strong> of every control unit that answers, and whether it speaks UDS or KWP2000.</li>
-          <li><strong>Manufacturer-specific codes</strong>, not just the generic ones, with the <strong>failure type</strong>: short to ground, open circuit, missing message…</li>
-          <li><strong>VAG</strong> (SEAT, VW, Audi, Škoda), <strong>Renault and Dacia</strong> and <strong>Peugeot and Citroën</strong>: it picks the addresses from the VIN. On other makes, engine and gearbox.</li>
-          <li>In <strong>less than a minute</strong>, read-only (it clears nothing) and it can be stopped. It is saved in the car's history and included in the report.</li>
+          <li><strong>Dashboard alarms</strong>: choose what to watch (coolant, voltage, RPM, boost pressure…) and its limits. If a value goes outside them, a sound plays and it is shown in red. With the KKL cable and with an ELM327.</li>
+          <li><strong>On-board tests (mode 06)</strong>: the latest self-test of each system with its value and limits: oxygen sensors, catalyst, EGR, particulate filter and <strong>misfires of each cylinder</strong>. It tells you which cylinder misfires even when the fault code is the generic P0300.</li>
+          <li><strong>Battery and cranking test</strong>: four guided measurements with a chart (battery at rest, voltage drop while cranking, alternator charging at idle and with loads on) and a verdict: weak battery, alternator not charging or all good.</li>
+          <li>The <strong>AI assistant</strong> can also read the on-board tests and measure the battery while you crank, and both go into the <strong>report</strong>.</li>
         </ul>
-        <p>Needs a car with CAN (most from 2008 on); on older cars the usual OBD2 fault codes are still read. <strong>Tested on Renault, Dacia and Peugeot cars.</strong></p>
-        <a class="boton boton-principal boton-peque" href="#descargar">Download version 1.0</a>
+        <p>On-board tests and battery test with an ELM327 (on-board tests on CAN cars, most from 2008 on). Tested with the simulator; if you try it on your car, <a href="#opiniones">tell us how it went</a>.</p>
+        <div class="selector" role="group" aria-label="Choose screenshot" data-grupo="nuevo">
+          <button type="button" aria-pressed="true" data-img="../img/en/bateria.webp" data-alt="Battery and cranking test: voltage chart with the drop while cranking and the verdict of each measurement">Battery and cranking</button>
+          <button type="button" aria-pressed="false" data-img="../img/en/pruebas-a-bordo.webp" data-alt="On-board tests (mode 06): oxygen sensors, catalyst and misfires per cylinder with their limits; the catalyst and cylinder 1 outside the limits">On-board tests</button>
+          <button type="button" aria-pressed="false" data-img="../img/en/panel-alarma.webp" data-alt="OBD2 dashboard with the RPM alarm in red">Dashboard alarms</button>
+        </div>
+        <a class="boton boton-principal boton-peque" href="#descargar">Download OBD2Desk</a>
       </div>
-      <figure class="captura"><a href="../img/en/escaneo-can.webp" class="ampliar"><img src="../img/en/escaneo-can.webp" srcset="../img/en/escaneo-can-1000.webp 1000w, ../img/en/escaneo-can.webp 2015w" sizes="(max-width: 960px) calc(100vw - 48px), 640px" width="2015" height="1200" loading="lazy" alt="CAN control unit scan with an ELM327: engine, gearbox, ABS, airbag and instrument cluster with their part numbers and fault codes, with the failure type"></a></figure>
+      <figure class="captura"><a href="../img/en/bateria.webp" class="ampliar" data-grupo="nuevo"><img src="../img/en/bateria.webp" srcset="../img/en/bateria-1000.webp 1000w, ../img/en/bateria.webp 2015w" sizes="(max-width: 960px) calc(100vw - 48px), 640px" width="2015" height="1200" loading="lazy" alt="Battery and cranking test: voltage chart with the drop while cranking and the verdict of each measurement"></a></figure>
     </div>
     <h3 class="titulo-bloque">Also new in recent versions</h3>
     <div class="tres">
+      <a class="tarjeta tarjeta-enlace" href="#averias">
+        <p class="etiqueta">v1.0 · ELM327</p>
+        <h4 class="tarjeta-titulo">Every control unit over CAN</h4>
+        <p>Engine, gearbox, ABS, airbag, instrument cluster, body… with an ordinary ELM327: part number, manufacturer-specific codes and failure type. VAG, Renault, Dacia, Peugeot and Citroën.</p>
+        <span class="mas">Read more <span aria-hidden="true">→</span></span>
+      </a>
       <a class="tarjeta tarjeta-enlace" href="#averias">
         <p class="etiqueta">v0.9</p>
         <h4 class="tarjeta-titulo">Fault codes of any make</h4>
@@ -168,12 +179,6 @@
         <p class="etiqueta">v0.8 · KKL cable</p>
         <h4 class="tarjeta-titulo">Adaptation and coding</h4>
         <p>Read and change the control unit's adaptation channels and coding: test first, then save, and go back to the previous value if needed.</p>
-        <span class="mas">Read more <span aria-hidden="true">→</span></span>
-      </a>
-      <a class="tarjeta tarjeta-enlace" href="#actuadores">
-        <p class="etiqueta">v0.7 · KKL cable</p>
-        <h4 class="tarjeta-titulo">Output tests and basic settings</h4>
-        <p>The control unit activates its relays, solenoid valves and injectors one by one, or enters basic settings: pump timing, EGR, throttle body…</p>
         <span class="mas">Read more <span aria-hidden="true">→</span></span>
       </a>
     </div>
@@ -190,10 +195,12 @@
       <div class="texto-funcion">
         <h3>Live dashboard</h3>
         <p>Gauges and charts of the last 60 seconds. With the KKL cable you see RPM, injected quantity, actual vs. specified boost pressure, air mass, and N75 and EGR duty cycle; on a petrol VAG, load, throttle, ignition timing and injection time. With an ELM327: RPM, speed, temperatures, load, MAF, throttle and voltage.</p>
+        <p><strong>Alarms</strong>: choose which values to watch and their limits; if one goes outside them while the Dashboard is reading, a sound plays and it is shown in red. By default it warns if the coolant goes above 105 °C or the voltage leaves 11.8-15.2 V.</p>
         <div class="selector" role="group" aria-label="Choose screenshot" data-grupo="panel">
           <button type="button" aria-pressed="true" data-img="../img/en/panel-kkl.webp" data-alt="Dashboard in KKL mode with boost and air mass">KKL · VAG</button>
           <button type="button" aria-pressed="false" data-img="../img/en/panel-obd.webp" data-alt="Dashboard in OBD2 mode with RPM, speed, coolant and load">ELM327 · OBD2</button>
           <button type="button" aria-pressed="false" data-img="../img/en/panel-gasolina.webp" data-alt="Dashboard of a petrol VAG via KKL: RPM, load, temperatures, timing and throttle">KKL · petrol</button>
+          <button type="button" aria-pressed="false" data-img="../img/en/panel-alarma.webp" data-alt="OBD2 dashboard with the RPM alarm in red">Alarm</button>
         </div>
       </div>
       <figure class="captura"><a href="../img/en/panel-kkl.webp" class="ampliar" data-grupo="panel"><img src="../img/en/panel-kkl.webp" srcset="../img/en/panel-kkl-1000.webp 1000w, ../img/en/panel-kkl.webp 2015w" sizes="(max-width: 960px) calc(100vw - 48px), 640px" width="2015" height="1200" loading="lazy" alt="Dashboard in KKL mode with boost and air mass"></a></figure>
@@ -258,6 +265,19 @@
         </div>
       </div>
       <figure class="captura"><a href="../img/en/vehiculo-kkl.webp" class="ampliar" data-grupo="vehiculo"><img src="../img/en/vehiculo-kkl.webp" srcset="../img/en/vehiculo-kkl-1000.webp 1000w, ../img/en/vehiculo-kkl.webp 2015w" sizes="(max-width: 960px) calc(100vw - 48px), 640px" width="2015" height="1200" loading="lazy" alt="Engine control unit identification"></a></figure>
+    </div>
+
+    <div class="fila-funcion" id="bateria">
+      <div class="texto-funcion">
+        <h3>Battery, cranking and on-board tests</h3>
+        <p><strong>Battery and cranking test</strong> with an ELM327: it measures the battery at rest, how far the voltage drops while cranking and whether the alternator charges at idle and with the headlights, rear demister and fan on. You see it on a chart and each measurement tells you whether it is fine; at the end, whether the problem is the battery, the alternator or neither. It is indicative: at the OBD socket the voltage is slightly lower than at the terminals.</p>
+        <p><strong>On-board tests (mode 06)</strong>: the ECU keeps the latest result of each self-test with its limits: oxygen sensors, catalyst, EGR, particulate filter and misfires of each cylinder. Anything outside the limits is shown in red, and anything close to them warns you before the warning light comes on. On CAN cars (most from 2008 on).</p>
+        <div class="selector" role="group" aria-label="Choose screenshot" data-grupo="bateria">
+          <button type="button" aria-pressed="true" data-img="../img/en/bateria.webp" data-alt="Battery and cranking test: voltage chart with the drop while cranking and the verdict of each measurement">Battery and cranking</button>
+          <button type="button" aria-pressed="false" data-img="../img/en/pruebas-a-bordo.webp" data-alt="On-board tests (mode 06): oxygen sensors, catalyst and misfires per cylinder with their limits">On-board tests</button>
+        </div>
+      </div>
+      <figure class="captura"><a href="../img/en/bateria.webp" class="ampliar" data-grupo="bateria"><img src="../img/en/bateria.webp" srcset="../img/en/bateria-1000.webp 1000w, ../img/en/bateria.webp 2015w" sizes="(max-width: 960px) calc(100vw - 48px), 640px" width="2015" height="1200" loading="lazy" alt="Battery and cranking test: voltage chart with the drop while cranking and the verdict of each measurement"></a></figure>
     </div>
 
     <div class="fila-funcion">
@@ -344,8 +364,10 @@
         <tr><td>Scan every control unit</td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>21 addresses: engine, ABS, airbag, instrument cluster, comfort…</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>over CAN (UDS): VAG, Renault, Dacia, Peugeot and Citroën; on other makes, engine and gearbox</span></td></tr>
         <tr><td>Freeze frame data</td><td class="no"><span aria-hidden="true">—</span><span class="sr">No</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span></td></tr>
         <tr><td>Readiness monitors (emissions test)</td><td class="no"><span aria-hidden="true">—</span><span class="sr">No</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span></td></tr>
+        <tr><td>On-board tests (mode 06)</td><td class="no"><span aria-hidden="true">—</span><span class="sr">No</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>on CAN cars: oxygen sensors, catalyst, misfires per cylinder…</span></td></tr>
+        <tr><td>Battery and cranking test</td><td class="no"><span aria-hidden="true">—</span><span class="sr">No</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>rest, drop while cranking and alternator charging</span></td></tr>
         <tr><td>Identification</td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>control unit part number, software and coding</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>decoded VIN, calibration (CALID/CVN) and voltage</span></td></tr>
-        <tr><td>Dashboard with gauges and charts</td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>TDI and petrol</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span></td></tr>
+        <tr><td>Dashboard with gauges, charts and alarms</td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>TDI and petrol</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span></td></tr>
         <tr><td>Measured values in a table and graph</td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>blocks, named for the engine</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>up to 50 PIDs, those the car supports</span></td></tr>
         <tr><td>CSV logging and recording viewer</td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span></td></tr>
         <tr><td>Trip fuel consumption</td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>TDI in L/h; petrol in L/100 km</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>L/100 km</span></td></tr>
@@ -379,6 +401,7 @@
       <li><strong>Read the fault codes</strong> from the control unit, with freeze frame data and monitors on OBD2.</li>
       <li><strong>Read live values</strong> (boost pressure, air mass, temperatures…), once or several times in a row to see how they change, for example during a rev.</li>
       <li><strong>Record values</strong> for up to 2 minutes (for example, while the engine warms up) and analyse the minimum, average and maximum. The recording is saved as a CSV you can open yourself in the viewer.</li>
+      <li><strong>Read the on-board tests</strong> (which cylinder misfires, how the catalyst is doing) and <strong>measure the battery</strong> while you crank, with an ELM327.</li>
       <li><strong>Check the car's history</strong>: which fault codes are new, which came back after clearing and which have been there for a long time.</li>
       <li><strong>Generate the report</strong> with its diagnosis included, ready to print or save as PDF and take to the workshop.</li>
       <li><strong>Ask you to do something</strong> (start the engine, hold 2500 rpm, look at a hose) and wait until you have done it.</li>
@@ -642,6 +665,15 @@ sudo usermod -aG dialout $USER</code></pre>
   <div class="contenedor contenedor-estrecho">
     <h2>What's new in each version</h2>
     <p class="intro">What has been added to OBD2Desk over time. Full details of every version are on <a href="https://github.com/jaso69/obd2/releases">GitHub Releases</a>.</p>
+    <div class="version">
+      <h3>v1.1.0 <time datetime="2026-12-12">12 December 2026</time></h3>
+      <ul>
+        <li><strong>Dashboard alarms</strong>: choose which values to watch and their limits; if one goes outside them, a sound plays and it is shown in red (<a href="#funciones">Live dashboard</a>).</li>
+        <li><strong>On-board tests (mode 06)</strong> with an ELM327 on CAN cars: oxygen sensors, catalyst, EGR, particulate filter and misfires of each cylinder, with their limits (<a href="#bateria">more information</a>).</li>
+        <li><strong>Battery and cranking test</strong> with an ELM327: battery at rest, drop while cranking and alternator charging, with a chart and a verdict (<a href="#bateria">more information</a>).</li>
+        <li>The <strong>AI assistant</strong> can read the on-board tests and measure the battery, and both go into the <strong>report</strong>.</li>
+      </ul>
+    </div>
     <div class="version">
       <h3>v1.0.3 <time datetime="2026-12-08">8 December 2026</time></h3>
       <ul>
