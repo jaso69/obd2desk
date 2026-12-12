@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leer averías del ABS y del airbag: por qué un lector OBD2 normal no las ve · OBD2Desk</title>
+<meta name="description" content="Por qué un lector OBD2 genérico solo lee el motor, cómo leer las averías del ABS, airbag y demás centralitas con un ELM327 o un cable KKL, y las causas más típicas del testigo del ABS y del airbag.">
+<meta name="theme-color" content="#111418">
+<link rel="icon" type="image/png" href="/img/icono.png">
+<link rel="apple-touch-icon" href="/img/icono.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OBD2Desk">
+<meta property="og:title" content="Leer averías del ABS y del airbag: por qué un lector OBD2 normal no las ve · OBD2Desk">
+<meta property="og:description" content="Por qué un lector OBD2 genérico solo lee el motor, cómo leer las averías del ABS, airbag y demás centralitas con un ELM327 o un cable KKL, y las causas más típicas del testigo del ABS y del airbag.">
+<meta property="og:image" content="https://www.obd2desk.com/img/og.jpg">
+<meta property="og:url" content="https://www.obd2desk.com/guias/averias-abs-airbag/">
+<meta property="og:locale" content="es_ES">
+<link rel="canonical" href="https://www.obd2desk.com/guias/averias-abs-airbag/">
+<link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/averias-abs-airbag/">
+<link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/abs-airbag-fault-codes/">
+<link rel="alternate" hreflang="x-default" href="https://www.obd2desk.com/guias/averias-abs-airbag/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+[{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.obd2desk.com/"}, {"@type": "ListItem", "position": 2, "name": "Guías", "item": "https://www.obd2desk.com/guias/"}, {"@type": "ListItem", "position": 3, "name": "Averías del ABS y del airbag", "item": "https://www.obd2desk.com/guias/averias-abs-airbag/"}]}, {"@context": "https://schema.org", "@type": "TechArticle", "headline": "Leer averías del ABS y del airbag", "inLanguage": "es", "description": "Por qué un lector OBD2 genérico solo lee el motor, cómo leer las averías del ABS, airbag y demás centralitas con un ELM327 o un cable KKL, y las causas más típicas del testigo del ABS y del airbag.", "url": "https://www.obd2desk.com/guias/averias-abs-airbag/", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "OBD2Desk", "url": "https://www.obd2desk.com/"}, "publisher": {"@type": "Organization", "name": "OBD2Desk", "url": "https://www.obd2desk.com/"}}]
+</script>
+<link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="contenedor cabecera-fila">
+    <a class="marca" href="/"><img src="/img/icono.png" alt="" width="32" height="32"> OBD2Desk</a>
+    <button class="menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <a href="/#funciones">Funciones</a>
+      <a href="/#ia">Asistente IA</a>
+      <a href="/#android">Android</a>
+      <a href="/#descargar">Descargar</a>
+      <a href="/codigos-obd2/">Códigos OBD2</a>
+      <a href="/averias-vag/">Averías VAG</a>
+      <a href="/guias/">Guías</a>
+      <a href="/#nuevo">Novedades</a>
+      <a class="idioma" href="/en/guides/abs-airbag-fault-codes/" hreflang="en" lang="en" data-idioma="en" title="English">EN</a>
+      <a class="boton boton-secundario boton-peque" href="https://github.com/jaso69/obd2">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<div class="contenedor contenedor-codigos">
+<nav class="migas" aria-label="Ruta"><a href="/">Inicio</a> <span aria-hidden="true">›</span> <a href="/guias/">Guías</a> <span aria-hidden="true">›</span> <span aria-current="page">Averías del ABS y del airbag</span></nav>
+<article>
+<h1>Leer averías del ABS y del airbag</h1>
+
+<p class="intro">Tienes encendido el testigo del ABS o del airbag, conectas un lector OBD2 y te dice que «no hay averías». No es que no las haya: el <strong>OBD2 genérico</strong> solo obliga a dar las averías del <strong>motor</strong> (y, en algunos coches, del cambio). El ABS, el airbag, el cuadro o la carrocería guardan sus averías en <strong>sus propias centralitas</strong>, y hay que hablar con cada una con el protocolo del fabricante.</p>
+
+<h2>Cómo leerlas</h2>
+<ul class="lista-ok">
+<li><strong>VAG antiguos (SEAT, VW, Audi, Skoda hasta ~2004) con <a href="/guias/cable-kkl/">cable KKL</a></strong>: cada centralita tiene su dirección (01 motor, 03 ABS, 15 airbag, 17 cuadro…) y se puede entrar en todas por KW1281: leer y borrar averías, ver valores y más.</li>
+<li><strong>Coches con CAN y un ELM327</strong>: las centralitas responden en identificadores CAN que dependen de la marca. OBD2Desk hace un <strong>escaneo de centralitas</strong> por UDS y KWP2000 con las direcciones de VAG, Renault, Dacia y Peugeot/Citroën (las elige por el VIN) y lee su identificación y sus averías.</li>
+<li><strong>Otras marcas</strong>: necesitan una herramienta con los protocolos de ese fabricante.</li>
+</ul>
+<p>En el escaneo por CAN, OBD2Desk solo <strong>lee</strong>: no borra ni cambia nada en esas centralitas. Para borrar averías del airbag o del ABS en coches con CAN hace falta, por ahora, otra herramienta.</p>
+
+<h2>Testigo del ABS: causas típicas</h2>
+<ul class="lista-ok">
+<li><strong>Sensor de velocidad de rueda</strong>: la más frecuente. Suciedad, el cable roto junto a la rueda o el anillo magnético del rodamiento dañado. La avería dice qué rueda.</li>
+<li><strong>Tensión baja</strong>: con la batería floja, el ABS puede guardar averías de tensión al arrancar.</li>
+<li><strong>Interruptor del pedal de freno</strong>: también afecta a las luces de freno y al control de crucero.</li>
+<li><strong>El grupo hidráulico</strong> (bomba o centralita): menos frecuente y más caro; descarta antes lo anterior.</li>
+<li>Ver los códigos de chasis en la <a href="/codigos-obd2/c0xxx/">lista de códigos C0xxx</a>.</li>
+</ul>
+
+<h2>Testigo del airbag: causas típicas</h2>
+<ul class="lista-ok">
+<li><strong>Conectores bajo los asientos</strong>: se sueltan o hacen mal contacto al mover el asiento o al limpiar. Es la causa número uno.</li>
+<li><strong>La espiral del volante</strong> (cinta de contacto): se rompe con los años; suele dar avería del airbag del conductor y, a veces, fallan también los botones del volante o el claxon.</li>
+<li><strong>Una avería antigua guardada</strong>: tras reparar, el testigo sigue encendido hasta que se borra la avería.</li>
+<li>Ver los códigos de carrocería en la <a href="/codigos-obd2/b0xxx/">lista de códigos B0xxx</a>.</li>
+</ul>
+<p><strong>Seguridad</strong>: antes de tocar conectores del airbag, desconecta la batería y espera unos minutos. Nunca midas un airbag con el polímetro.</p>
+
+<p class="aclaracion">¿Buscas qué significa un código? Mira la <a href="/averias-vag/">lista de códigos de avería VAG</a>.</p>
+</article>
+<section class="tarjeta tarjeta-grande descarga-codigos" aria-labelledby="descarga-h">
+  <h2 id="descarga-h">Lee y borra estas averías con OBD2Desk</h2>
+  <p>OBD2Desk es un programa gratuito para Windows y Linux. Con un cable KKL lee las averías de los VAG antiguos (KW1281) de todas las centralitas; con un ELM327, las de cualquier coche OBD2, y describe los P1 de VAG si el VIN es de SEAT, VW, Audi o Skoda.</p>
+  <div class="botones botones-izq">
+    <a class="boton boton-principal" href="/#descargar">Descargar OBD2Desk</a>
+    <a class="boton boton-secundario" href="/#funciones">Ver qué hace</a>
+  </div>
+</section>
+<section aria-labelledby="mas-h"><h2 id="mas-h">Guías</h2><ul class="lista-familias"><li><a href="/guias/cable-kkl/">Cable KKL 409.1 para VAG: cómo elegir uno que funcione</a></li><li><a href="/guias/elm327-bluetooth-wifi/">Conectar un ELM327 Bluetooth o WiFi al portátil</a></li><li><a href="/guias/grupos-1-9-tdi/">Valores medidos del 1.9 TDI: qué grupos mirar</a></li><li><a href="/guias/testigo-motor-encendido/">Testigo del motor encendido: qué significa y qué hacer</a></li><li><a href="/guias/coche-no-conecta-elm327/">El ELM327 no conecta con el coche: causas y soluciones</a></li><li><a href="/guias/turbo-sin-presion/">Turbo sin presión o modo emergencia: causas y diagnóstico</a></li><li><a href="/guias/filtro-particulas-p2463/">Filtro de partículas atascado: por qué pasa y cómo regenerarlo</a></li><li><a href="/guias/valvula-egr-p0401/">Válvula EGR: síntomas, códigos y cómo comprobarla</a></li><li><a href="/guias/que-elm327-comprar/">Qué ELM327 comprar: USB, Bluetooth, BLE o WiFi</a></li></ul></section>
+</div>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <nav class="pie-columnas" aria-label="Mapa de la web"><div><p class="pie-titulo">OBD2Desk</p><ul><li><a href="/#funciones">Funciones</a></li><li><a href="/#ia">Asistente IA</a></li><li><a href="/#hardware">Qué cable necesitas</a></li><li><a href="/#compatibles">Coches compatibles</a></li><li><a href="/#guia">Primeros pasos</a></li><li><a href="/#nuevo">Novedades</a></li><li><a href="/#faq">Problemas frecuentes</a></li><li><a href="/#opiniones">Opiniones</a></li><li><a href="/#android">App para Android</a></li><li><a href="/#descargar">Descargar</a></li></ul></div><div><p class="pie-titulo">Códigos de avería</p><ul><li><a href="/codigos-obd2/">Códigos OBD2 (todas las marcas)</a></li><li><a href="/averias-vag/">Códigos de avería VAG</a></li></ul></div><div><p class="pie-titulo">Guías</p><ul><li><a href="/guias/">Todas las guías</a></li><li><a href="/guias/cable-kkl/">Cable KKL 409.1</a></li><li><a href="/guias/elm327-bluetooth-wifi/">ELM327 Bluetooth y WiFi</a></li><li><a href="/guias/grupos-1-9-tdi/">Valores medidos del 1.9 TDI</a></li><li><a href="/guias/testigo-motor-encendido/">Testigo del motor encendido</a></li><li><a href="/guias/coche-no-conecta-elm327/">El coche no conecta con el ELM327</a></li><li><a href="/guias/turbo-sin-presion/">Turbo sin presión o modo emergencia</a></li><li><a href="/guias/filtro-particulas-p2463/">Filtro de partículas atascado</a></li><li><a href="/guias/valvula-egr-p0401/">Válvula EGR</a></li><li><a href="/guias/que-elm327-comprar/">Qué ELM327 comprar</a></li><li><a href="/guias/averias-abs-airbag/">Averías del ABS y del airbag</a></li></ul></div><div><p class="pie-titulo">Proyecto</p><ul><li>Contacto: <a class="pie-correo" href="mailto:contact@obd2desk.com">contact@obd2desk.com</a></li><li><a href="/privacidad/">Privacidad</a></li><li><a href="https://github.com/jaso69/obd2/releases">Todas las versiones</a></li><li><a href="https://github.com/jaso69/obd2/issues">Informar de un problema</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/LICENSE">Licencia</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/TERCEROS.txt">Componentes de terceros</a></li></ul></div></nav>
+    <p><strong>OBD2Desk</strong> © 2026 jaso69. Programa gratuito, también para uso profesional; no se permite venderlo ni redistribuirlo (<a href="https://github.com/jaso69/obd2/blob/main/LICENSE">licencia</a>). Un proyecto de <a href="https://www.jasodev.es/">jasodev.es</a>.</p>
+    <p class="legal">Proyecto independiente, sin relación con SEAT, Volkswagen Group ni Bosch. Las marcas pertenecen a sus propietarios. La información se ofrece tal cual, sin garantía; para reparar, sigue el manual de taller.</p>
+  </div>
+</footer>
+
+<script src="/averias.js"></script>
+</body>
+</html>

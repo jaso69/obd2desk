@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filtro de partículas atascado (P2463, P2002): por qué pasa y cómo regenerarlo · OBD2Desk</title>
+<meta name="description" content="Testigo del filtro de partículas (FAP o DPF) encendido y códigos P2463, P2002, P2452 o P2458: cómo funciona la regeneración, cómo provocarla conduciendo y qué revisar antes de cambiar el filtro.">
+<meta name="theme-color" content="#111418">
+<link rel="icon" type="image/png" href="/img/icono.png">
+<link rel="apple-touch-icon" href="/img/icono.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OBD2Desk">
+<meta property="og:title" content="Filtro de partículas atascado (P2463, P2002): por qué pasa y cómo regenerarlo · OBD2Desk">
+<meta property="og:description" content="Testigo del filtro de partículas (FAP o DPF) encendido y códigos P2463, P2002, P2452 o P2458: cómo funciona la regeneración, cómo provocarla conduciendo y qué revisar antes de cambiar el filtro.">
+<meta property="og:image" content="https://www.obd2desk.com/img/og.jpg">
+<meta property="og:url" content="https://www.obd2desk.com/guias/filtro-particulas-p2463/">
+<meta property="og:locale" content="es_ES">
+<link rel="canonical" href="https://www.obd2desk.com/guias/filtro-particulas-p2463/">
+<link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/filtro-particulas-p2463/">
+<link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/dpf-blocked-p2463/">
+<link rel="alternate" hreflang="x-default" href="https://www.obd2desk.com/guias/filtro-particulas-p2463/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+[{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.obd2desk.com/"}, {"@type": "ListItem", "position": 2, "name": "Guías", "item": "https://www.obd2desk.com/guias/"}, {"@type": "ListItem", "position": 3, "name": "Filtro de partículas atascado", "item": "https://www.obd2desk.com/guias/filtro-particulas-p2463/"}]}, {"@context": "https://schema.org", "@type": "TechArticle", "headline": "Filtro de partículas atascado: por qué pasa y cómo regenerarlo", "inLanguage": "es", "description": "Testigo del filtro de partículas (FAP o DPF) encendido y códigos P2463, P2002, P2452 o P2458: cómo funciona la regeneración, cómo provocarla conduciendo y qué revisar antes de cambiar el filtro.", "url": "https://www.obd2desk.com/guias/filtro-particulas-p2463/", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "OBD2Desk", "url": "https://www.obd2desk.com/"}, "publisher": {"@type": "Organization", "name": "OBD2Desk", "url": "https://www.obd2desk.com/"}}]
+</script>
+<link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="contenedor cabecera-fila">
+    <a class="marca" href="/"><img src="/img/icono.png" alt="" width="32" height="32"> OBD2Desk</a>
+    <button class="menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <a href="/#funciones">Funciones</a>
+      <a href="/#ia">Asistente IA</a>
+      <a href="/#android">Android</a>
+      <a href="/#descargar">Descargar</a>
+      <a href="/codigos-obd2/">Códigos OBD2</a>
+      <a href="/averias-vag/">Averías VAG</a>
+      <a href="/guias/">Guías</a>
+      <a href="/#nuevo">Novedades</a>
+      <a class="idioma" href="/en/guides/dpf-blocked-p2463/" hreflang="en" lang="en" data-idioma="en" title="English">EN</a>
+      <a class="boton boton-secundario boton-peque" href="https://github.com/jaso69/obd2">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<div class="contenedor contenedor-codigos">
+<nav class="migas" aria-label="Ruta"><a href="/">Inicio</a> <span aria-hidden="true">›</span> <a href="/guias/">Guías</a> <span aria-hidden="true">›</span> <span aria-current="page">Filtro de partículas atascado</span></nav>
+<article>
+<h1>Filtro de partículas atascado: por qué pasa y cómo regenerarlo</h1>
+
+<p class="intro">Los diésel desde ~2006 llevan un <strong>filtro de partículas</strong> (FAP o DPF) en el escape que atrapa el hollín. Cada cierto tiempo el coche lo quema subiendo mucho la temperatura del escape: es la <strong>regeneración</strong>. Si no llega a hacerla, el filtro se llena, se enciende un testigo y el coche puede entrar en modo emergencia.</p>
+
+<h2>Por qué se atasca</h2>
+<ul class="lista-ok">
+<li><strong>Trayectos cortos y en ciudad</strong>: la regeneración necesita unos minutos con el escape muy caliente. Si siempre apagas el motor antes, nunca termina.</li>
+<li><strong>Una avería que produce mucho hollín</strong>: EGR que se queda abierta, inyector que gotea, caudalímetro que mide mal o turbo con poca presión. El filtro se llena más rápido de lo que se quema.</li>
+<li><strong>Un sensor que engaña</strong>: el sensor de presión diferencial mide cuánto se frena el gas al pasar por el filtro. Si sus tubos están agrietados o tapados, la centralita cree que el filtro está lleno (o vacío) sin estarlo.</li>
+<li><strong>Ceniza</strong>: a muchos kilómetros (normalmente más de 150 000-200 000 km) se acumula ceniza que no se quema. Ahí sí hay que limpiar o cambiar el filtro.</li>
+<li>En muchos Peugeot y Citroën el filtro necesita un <strong>aditivo</strong> en un depósito aparte; si se acaba, las regeneraciones fallan.</li>
+</ul>
+
+<h2>Los códigos</h2>
+<ul class="lista-ok">
+<li><a href="/codigos-obd2/p24xx/#P2463">P2463</a>: acumulación de hollín. El filtro está lleno.</li>
+<li><a href="/codigos-obd2/p24xx/#P2458">P2458</a> y <a href="/codigos-obd2/p24xx/#P2459">P2459</a>: las regeneraciones duran demasiado o son demasiado frecuentes.</li>
+<li><a href="/codigos-obd2/p24xx/#P2452">P2452</a> y <a href="/codigos-obd2/p24xx/#P2453">P2453</a>: el sensor de presión diferencial o sus tubos.</li>
+<li><a href="/codigos-obd2/p20xx/#P2002">P2002</a>: eficiencia del filtro baja; a menudo un filtro roto o vaciado.</li>
+</ul>
+
+<h2>Cómo provocar una regeneración conduciendo</h2>
+<ol>
+<li>Con el motor caliente, conduce <strong>20-30 minutos por autovía</strong> a velocidad constante y <strong>por encima de 2000-2500 rpm</strong> (usa una marcha más corta si hace falta).</li>
+<li>Durante la regeneración puedes notar el ralentí algo más alto, el ventilador funcionando al parar o un olor a caliente: no apagues el motor si puedes evitarlo.</li>
+<li>Si el testigo se apaga, la regeneración ha terminado. Si el filtro está muy lleno, el coche puede negarse a regenerar solo: entonces hace falta una <strong>regeneración forzada</strong> con el equipo del fabricante, en el taller.</li>
+</ol>
+
+<h2>Qué revisar antes de cambiar el filtro</h2>
+<ul class="lista-ok">
+<li><strong>Lee todas las averías</strong>: un fallo de EGR, inyectores, caudalímetro o turbo puede ser la causa real. Si no lo arreglas, el filtro nuevo se llenará igual.</li>
+<li><strong>Los tubos del sensor de presión diferencial</strong>: van del sensor al escape antes y después del filtro. Una grieta o un tubo tapado es una avería barata que se confunde con un filtro lleno.</li>
+<li><strong>Las pruebas de a bordo</strong> (modo 06, en coches con CAN): muestran el último autodiagnóstico del filtro con su valor y sus límites.</li>
+<li><strong>El monitor del filtro</strong> en los monitores de preparación: dice si la centralita ha podido completar su comprobación.</li>
+<li>No lo vacíes: es ilegal para circular, el coche no pasa la ITV y la centralita lo detecta (<a href="/codigos-obd2/p20xx/#P2002">P2002</a>).</li>
+</ul>
+<p>OBD2Desk lee estas averías con un ELM327, junto con los datos congelados, los monitores de preparación y las pruebas de a bordo (modo 06). No hace regeneraciones forzadas: eso necesita el equipo del fabricante.</p>
+
+<p class="aclaracion">¿Buscas qué significa un código? Mira la <a href="/averias-vag/">lista de códigos de avería VAG</a>.</p>
+</article>
+<section class="tarjeta tarjeta-grande descarga-codigos" aria-labelledby="descarga-h">
+  <h2 id="descarga-h">Lee y borra estas averías con OBD2Desk</h2>
+  <p>OBD2Desk es un programa gratuito para Windows y Linux. Con un cable KKL lee las averías de los VAG antiguos (KW1281) de todas las centralitas; con un ELM327, las de cualquier coche OBD2, y describe los P1 de VAG si el VIN es de SEAT, VW, Audi o Skoda.</p>
+  <div class="botones botones-izq">
+    <a class="boton boton-principal" href="/#descargar">Descargar OBD2Desk</a>
+    <a class="boton boton-secundario" href="/#funciones">Ver qué hace</a>
+  </div>
+</section>
+<section aria-labelledby="mas-h"><h2 id="mas-h">Guías</h2><ul class="lista-familias"><li><a href="/guias/cable-kkl/">Cable KKL 409.1 para VAG: cómo elegir uno que funcione</a></li><li><a href="/guias/elm327-bluetooth-wifi/">Conectar un ELM327 Bluetooth o WiFi al portátil</a></li><li><a href="/guias/grupos-1-9-tdi/">Valores medidos del 1.9 TDI: qué grupos mirar</a></li><li><a href="/guias/testigo-motor-encendido/">Testigo del motor encendido: qué significa y qué hacer</a></li><li><a href="/guias/coche-no-conecta-elm327/">El ELM327 no conecta con el coche: causas y soluciones</a></li><li><a href="/guias/turbo-sin-presion/">Turbo sin presión o modo emergencia: causas y diagnóstico</a></li><li><a href="/guias/valvula-egr-p0401/">Válvula EGR: síntomas, códigos y cómo comprobarla</a></li><li><a href="/guias/que-elm327-comprar/">Qué ELM327 comprar: USB, Bluetooth, BLE o WiFi</a></li><li><a href="/guias/averias-abs-airbag/">Leer averías del ABS y del airbag</a></li></ul></section>
+</div>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <nav class="pie-columnas" aria-label="Mapa de la web"><div><p class="pie-titulo">OBD2Desk</p><ul><li><a href="/#funciones">Funciones</a></li><li><a href="/#ia">Asistente IA</a></li><li><a href="/#hardware">Qué cable necesitas</a></li><li><a href="/#compatibles">Coches compatibles</a></li><li><a href="/#guia">Primeros pasos</a></li><li><a href="/#nuevo">Novedades</a></li><li><a href="/#faq">Problemas frecuentes</a></li><li><a href="/#opiniones">Opiniones</a></li><li><a href="/#android">App para Android</a></li><li><a href="/#descargar">Descargar</a></li></ul></div><div><p class="pie-titulo">Códigos de avería</p><ul><li><a href="/codigos-obd2/">Códigos OBD2 (todas las marcas)</a></li><li><a href="/averias-vag/">Códigos de avería VAG</a></li></ul></div><div><p class="pie-titulo">Guías</p><ul><li><a href="/guias/">Todas las guías</a></li><li><a href="/guias/cable-kkl/">Cable KKL 409.1</a></li><li><a href="/guias/elm327-bluetooth-wifi/">ELM327 Bluetooth y WiFi</a></li><li><a href="/guias/grupos-1-9-tdi/">Valores medidos del 1.9 TDI</a></li><li><a href="/guias/testigo-motor-encendido/">Testigo del motor encendido</a></li><li><a href="/guias/coche-no-conecta-elm327/">El coche no conecta con el ELM327</a></li><li><a href="/guias/turbo-sin-presion/">Turbo sin presión o modo emergencia</a></li><li><a href="/guias/filtro-particulas-p2463/">Filtro de partículas atascado</a></li><li><a href="/guias/valvula-egr-p0401/">Válvula EGR</a></li><li><a href="/guias/que-elm327-comprar/">Qué ELM327 comprar</a></li><li><a href="/guias/averias-abs-airbag/">Averías del ABS y del airbag</a></li></ul></div><div><p class="pie-titulo">Proyecto</p><ul><li>Contacto: <a class="pie-correo" href="mailto:contact@obd2desk.com">contact@obd2desk.com</a></li><li><a href="/privacidad/">Privacidad</a></li><li><a href="https://github.com/jaso69/obd2/releases">Todas las versiones</a></li><li><a href="https://github.com/jaso69/obd2/issues">Informar de un problema</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/LICENSE">Licencia</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/TERCEROS.txt">Componentes de terceros</a></li></ul></div></nav>
+    <p><strong>OBD2Desk</strong> © 2026 jaso69. Programa gratuito, también para uso profesional; no se permite venderlo ni redistribuirlo (<a href="https://github.com/jaso69/obd2/blob/main/LICENSE">licencia</a>). Un proyecto de <a href="https://www.jasodev.es/">jasodev.es</a>.</p>
+    <p class="legal">Proyecto independiente, sin relación con SEAT, Volkswagen Group ni Bosch. Las marcas pertenecen a sus propietarios. La información se ofrece tal cual, sin garantía; para reparar, sigue el manual de taller.</p>
+  </div>
+</footer>
+
+<script src="/averias.js"></script>
+</body>
+</html>
