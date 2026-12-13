@@ -392,3 +392,10 @@ button.boton { font-family: inherit; cursor: pointer; }
 .moviles a { display: block; cursor: zoom-in; }
 .moviles img { width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--pista); box-shadow: 0 14px 40px rgba(0, 0, 0, .45); }
 @media (max-width: 760px) { .moviles { grid-template-columns: 1fr 1fr; gap: 14px; } }
+
+/* ---- donaciones ---- */
+.donar { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-top: 24px; padding: 24px 28px; }
+.donar h3 { margin-top: 0; }
+.donar p { margin-bottom: 0; }
+.donar .boton { flex-shrink: 0; }
+@media (max-width: 700px) { .donar { flex-direction: column; align-items: stretch; } .donar .boton { text-align: center; } }
