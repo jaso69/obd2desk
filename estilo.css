@@ -62,10 +62,17 @@ main:focus { outline: none; }
 .marca { display: flex; align-items: center; gap: 10px; color: var(--texto); font-weight: 700; font-size: 1.05rem; }
 .marca:hover { text-decoration: none; }
 .marca img { border-radius: 7px; }
-.menu { display: flex; align-items: center; gap: 22px; }
+.menu { display: flex; align-items: center; gap: 20px; }
 .menu a { color: var(--suave); font-size: .95rem; white-space: nowrap; }
 .menu a:hover { color: var(--texto); text-decoration: none; }
 .menu-boton { display: none; background: none; border: 0; color: var(--texto); font-size: 1.5rem; cursor: pointer; }
+
+/* donar: fuera del menú plegable, siempre a la vista */
+.marca { margin-right: auto; }
+a.boton-donar { margin-left: 18px; white-space: nowrap; background: rgba(255, 122, 41, .14); color: var(--acento); border-color: var(--acento); }
+a.boton-donar:hover { background: var(--acento); color: #111418; }
+.apoyo { margin: 0 0 14px; text-align: center; color: var(--suave); }
+.apoyo span { color: var(--acento); }
 
 /* ---- botones ---- */
 .botones { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 28px 0 14px; }
@@ -193,9 +200,9 @@ details p { padding: 0 20px 6px; color: #c5cbd5; }
 }
 
 /* ---- móvil ---- */
-/* menú plegado: la cabecera tiene 7 enlaces y no caben por debajo de ~1120 px */
-@media (max-width: 1120px) {
-  .menu-boton { display: block; }
+/* menú plegado: la cabecera tiene 7 enlaces y no caben (con el botón de donar) por debajo de ~1240 px */
+@media (max-width: 1240px) {
+  .menu-boton { display: block; order: 2; margin-left: 10px; }
   .menu {
     display: none; position: absolute; top: 60px; left: 0; right: 0;
     flex-direction: column; align-items: stretch; gap: 0;
@@ -395,7 +402,8 @@ button.boton { font-family: inherit; cursor: pointer; }
 
 /* ---- donaciones ---- */
 .donar { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-top: 24px; padding: 24px 28px; }
-.donar h3 { margin-top: 0; }
+.donar h3, .contenedor-codigos .donar h2 { margin-top: 0; }
+.contenedor-codigos .donar { margin-top: 44px; }
 .donar p { margin-bottom: 0; }
 .donar .boton { flex-shrink: 0; }
 @media (max-width: 700px) { .donar { flex-direction: column; align-items: stretch; } .donar .boton { text-align: center; } }
