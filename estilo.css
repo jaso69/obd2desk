@@ -407,3 +407,13 @@ button.boton { font-family: inherit; cursor: pointer; }
 .donar p { margin-bottom: 0; }
 .donar .boton { flex-shrink: 0; }
 @media (max-width: 700px) { .donar { flex-direction: column; align-items: stretch; } .donar .boton { text-align: center; } }
+
+/* ---- que nada ensanche la página en móviles estrechos ---- */
+.dos > *, .texto-funcion, .captura { min-width: 0; }
+.lista-pasos code { overflow-wrap: anywhere; }
+@media (max-width: 420px) {
+  .selector { flex-wrap: wrap; }
+  .marca { padding-right: 0; gap: 8px; }
+  a.boton-donar { margin-left: 8px; }
+  .menu-boton { margin-left: 4px; }
+}
