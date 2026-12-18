@@ -105,26 +105,29 @@
       <a href="img/android-averias.webp" class="ampliar"><img src="img/android-averias.webp" width="540" height="1072" loading="lazy" alt="App Android: averías guardadas y pendientes con su descripción y el testigo encendido"></a>
       <a href="img/android-consumo-0-100.webp" class="ampliar"><img src="img/android-consumo-0-100.webp" width="540" height="1072" loading="lazy" alt="App Android: consumo instantáneo y medio, y cronómetro 0-100 km/h con el paso por 50"></a>
       <a href="img/android-asistente-diagnostico.webp" class="ampliar"><img src="img/android-asistente-diagnostico.webp" width="540" height="1072" loading="lazy" alt="App Android: el asistente IA da su conclusión, las causas probables y qué hacer"></a>
+      <a href="img/android-borrar-centralitas.webp" class="ampliar"><img src="img/android-borrar-centralitas.webp" width="540" height="1072" loading="lazy" alt="App Android: elegir en qué centralitas borrar las averías, con el ABS y el cuadro marcados"></a>
+      <a href="img/android-itv.webp" class="ampliar"><img src="img/android-itv.webp" width="540" height="1072" loading="lazy" alt="App Android: repaso ¿Pasará la ITV? con el resultado en color y la explicación de cada punto"></a>
     </div>
     <div class="dos">
       <div class="tarjeta tarjeta-grande">
         <h3>Qué hace</h3>
         <ul class="lista-ok">
           <li><strong>Averías</strong> guardadas, pendientes y permanentes con su significado, testigo, <strong>datos congelados</strong> y monitores para la ITV. Borrarlas, con confirmación.</li>
-          <li><strong>Escanea todas las centralitas</strong> por CAN (VAG, Renault, Dacia, Peugeot y Citroën según el VIN).</li>
+          <li><strong>Escanea todas las centralitas</strong> por CAN (VAG, Renault, Dacia, Peugeot y Citroën según el VIN) y <strong>borra averías solo en las que elijas</strong>: ABS, airbag, cuadro…</li>
+          <li><strong>¿Pasará la ITV?</strong>: repaso orientativo, con semáforo, de lo que se ve por el conector OBD.</li>
           <li><strong>Panel de relojes</strong>, valores en directo de cualquier PID con <strong>grabación en CSV</strong> (se abre en el visor del programa de escritorio), <strong>consumo</strong> y <strong>cronómetro 0-100</strong>.</li>
           <li><strong>Alarmas en el panel</strong>, <strong>pruebas de a bordo (modo 06)</strong> con los fallos de encendido de cada cilindro y <strong>prueba de batería y arranque</strong>.</li>
           <li><strong>Historial de cada coche</strong> por su VIN, comparado con el diagnóstico anterior.</li>
           <li><strong>Informe de diagnóstico</strong> para guardar como PDF o compartir: vehículo, averías, datos congelados, monitores y escaneo.</li>
           <li><strong>Asistente IA</strong> con Claude, OpenAI o DeepSeek y tu propia clave, igual que en el escritorio.</li>
         </ul>
-        <p class="pequeno">Probada en coche con ELM327 Bluetooth clásico y Bluetooth LE. El cable KKL de los VAG antiguos sigue siendo solo del programa de escritorio.</p>
+        <p class="pequeno">Probada en coche con ELM327 Bluetooth clásico y Bluetooth LE; lo nuevo de la 0.4.0, de momento solo con el simulador. El cable KKL de los VAG antiguos sigue siendo solo del programa de escritorio.</p>
       </div>
       <div class="tarjeta tarjeta-grande">
         <h3>Descargar</h3>
         <a class="boton boton-principal" href="https://play.google.com/store/apps/details?id=com.obd2desk.app"><svg class="logo-play" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path fill="#4285F4" d="M3.61 1.81 13.79 12 3.61 22.19C3.24 22 3 21.6 3 21.1V2.9c0-.5.24-.9.61-1.09z"/><path fill="#34A853" d="M3.61 1.81c.29-.15.66-.15 1.03.06l12.16 7.11L13.79 12z"/><path fill="#EA4335" d="M3.61 22.19 13.79 12l3.01 3.02-12.16 7.11c-.37.21-.74.21-1.03.06z"/><path fill="#FBBC04" d="m16.8 8.98 3.6 2.09c.8.47.8 1.39 0 1.86l-3.6 2.09L13.79 12z"/></svg> Disponible en Google Play</a>
         <p class="pequeno">Android 8.0 o superior · ELM327 <strong>Bluetooth clásico</strong> (emparejado antes en los ajustes del móvil), <strong>Bluetooth LE</strong> (los «para iPhone», Vgate iCar Pro BLE, OBDLink CX…; no se emparejan) o <strong>WiFi</strong>.</p>
-        <p>Gratis, sin anuncios. Las actualizaciones llegan solas desde Google Play. Si ya tenías el APK de GitHub, la versión de Play se instala encima sin perder el historial.</p>
+        <p>Gratis, sin anuncios. Las actualizaciones llegan solas desde Google Play (la 0.4.0 tardará un poco más que en GitHub). Si ya tenías el APK de GitHub, la versión de Play se instala encima sin perder el historial.</p>
         <details class="grupos">
         <summary>Sin Google Play: instalar el APK</summary>
         <a class="boton boton-secundario" data-descarga="android" href="https://github.com/jaso69/obd2/releases"><span aria-hidden="true">⬇</span> Descargar APK</a>
@@ -681,6 +684,13 @@ sudo usermod -aG dialout $USER</code></pre>
         <li><strong>Borrar averías en las centralitas que elijas</strong> con ELM327 en coches con CAN: ABS, airbag, cuadro… Las vuelve a leer y dice cómo ha quedado cada una (<a href="#nuevo">más información</a>).</li>
         <li><strong>¿Pasará la ITV?</strong> con ELM327: repaso con semáforo según el manual de la ITV española (<a href="#nuevo">más información</a>).</li>
         <li><strong>Aviso de espera con «Abortar»</strong>, visible en todas las pestañas, para conectar, escanear, leer averías y todo lo que tarda.</li>
+      </ul>
+    </div>
+    <div class="version">
+      <h3>App Android 0.4.0 <time datetime="2026-12-18">18 de diciembre de 2026</time></h3>
+      <ul>
+        <li>Llegan a la app las novedades de la v1.2: <strong>borrar averías en las centralitas que elijas</strong>, <strong>¿Pasará la ITV?</strong> y el <strong>aviso de espera con «Abortar»</strong> en todas las pestañas (<a href="#android">más información</a>).</li>
+        <li>Ya se puede descargar la APK de GitHub; a Google Play llegará más adelante. Probada con el simulador: si borras en centralitas, hazlo con el contacto puesto, el motor parado y el coche quieto, y cuéntanos qué tal.</li>
       </ul>
     </div>
     <div class="version">

@@ -104,26 +104,29 @@
       <a href="../img/en/android-averias.webp" class="ampliar"><img src="../img/en/android-averias.webp" width="540" height="1072" loading="lazy" alt="Android app: stored and pending fault codes with their description and the check engine light on"></a>
       <a href="../img/en/android-consumo-0-100.webp" class="ampliar"><img src="../img/en/android-consumo-0-100.webp" width="540" height="1072" loading="lazy" alt="Android app: instant and average fuel consumption and the 0-100 km/h timer with the 0-50 split"></a>
       <a href="../img/en/android-vehiculo.webp" class="ampliar"><img src="../img/en/android-vehiculo.webp" width="540" height="1072" loading="lazy" alt="Android app: adapter, protocol and decoded VIN of the connected car"></a>
+      <a href="../img/en/android-borrar-centralitas.webp" class="ampliar"><img src="../img/en/android-borrar-centralitas.webp" width="540" height="1072" loading="lazy" alt="Android app: choosing the control units to clear, with the ABS and the instrument cluster ticked"></a>
+      <a href="../img/en/android-itv.webp" class="ampliar"><img src="../img/en/android-itv.webp" width="540" height="1072" loading="lazy" alt="Android app: Spanish ITV check with a coloured result and an explanation of each item"></a>
     </div>
     <div class="dos">
       <div class="tarjeta tarjeta-grande">
         <h3>What it does</h3>
         <ul class="lista-ok">
           <li><strong>Fault codes</strong> (stored, pending and permanent) with their meaning, check engine light, <strong>freeze frame</strong> and readiness monitors. Clear them, after confirming.</li>
-          <li><strong>Scans every control unit</strong> over CAN (VAG, Renault, Dacia, Peugeot and Citroën, based on the VIN).</li>
+          <li><strong>Scans every control unit</strong> over CAN (VAG, Renault, Dacia, Peugeot and Citroën, based on the VIN) and <strong>clears fault codes only in the ones you choose</strong>: ABS, airbag, instrument cluster…</li>
+          <li><strong>Spanish ITV check</strong>: an indicative, traffic-light review of what can be seen through the OBD socket.</li>
           <li><strong>Gauge dashboard</strong>, live values for any PID with <strong>CSV recording</strong> (opens in the desktop program's viewer), <strong>fuel consumption</strong> and a <strong>0-100 timer</strong>.</li>
           <li><strong>Dashboard alarms</strong>, <strong>on-board tests (mode 06)</strong> with the misfires of each cylinder and a <strong>battery and cranking test</strong>.</li>
           <li><strong>History of each car</strong> by its VIN, compared with the previous diagnosis.</li>
           <li><strong>Diagnostic report</strong> to save as PDF or share: vehicle, fault codes, freeze frame, monitors and scan.</li>
           <li><strong>AI assistant</strong> with Claude, OpenAI or DeepSeek and your own key, just like on the desktop.</li>
         </ul>
-        <p class="pequeno">Tested in a car with classic Bluetooth and Bluetooth LE ELM327s. The KKL cable for older VAG cars is still desktop-only.</p>
+        <p class="pequeno">Tested in a car with classic Bluetooth and Bluetooth LE ELM327s; the new 0.4.0 features, only with the simulator so far. The KKL cable for older VAG cars is still desktop-only.</p>
       </div>
       <div class="tarjeta tarjeta-grande">
         <h3>Download</h3>
         <a class="boton boton-principal" href="https://play.google.com/store/apps/details?id=com.obd2desk.app"><svg class="logo-play" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path fill="#4285F4" d="M3.61 1.81 13.79 12 3.61 22.19C3.24 22 3 21.6 3 21.1V2.9c0-.5.24-.9.61-1.09z"/><path fill="#34A853" d="M3.61 1.81c.29-.15.66-.15 1.03.06l12.16 7.11L13.79 12z"/><path fill="#EA4335" d="M3.61 22.19 13.79 12l3.01 3.02-12.16 7.11c-.37.21-.74.21-1.03.06z"/><path fill="#FBBC04" d="m16.8 8.98 3.6 2.09c.8.47.8 1.39 0 1.86l-3.6 2.09L13.79 12z"/></svg> Get it on Google Play</a>
         <p class="pequeno">Android 8.0 or later · <strong>Classic Bluetooth</strong> ELM327 (paired first in the phone's settings), <strong>Bluetooth LE</strong> (the “for iPhone” ones, Vgate iCar Pro BLE, OBDLink CX…; no pairing) or <strong>WiFi</strong>.</p>
-        <p>Free, no ads. Updates arrive automatically from Google Play. If you already had the APK from GitHub, the Play version installs over it without losing your history.</p>
+        <p>Free, no ads. Updates arrive automatically from Google Play (0.4.0 will take a little longer than on GitHub). If you already had the APK from GitHub, the Play version installs over it without losing your history.</p>
         <details class="grupos">
         <summary>Without Google Play: install the APK</summary>
         <a class="boton boton-secundario" data-descarga="android" href="https://github.com/jaso69/obd2/releases"><span aria-hidden="true">⬇</span> Download APK</a>
@@ -680,6 +683,13 @@ sudo usermod -aG dialout $USER</code></pre>
         <li><strong>Clear fault codes in the control units you choose</strong> with an ELM327 on CAN cars: ABS, airbag, instrument cluster… It reads them again and tells you how each one ended up (<a href="#nuevo">more information</a>).</li>
         <li><strong>Will it pass the ITV?</strong> with an ELM327: a traffic-light check based on the Spanish inspection manual (<a href="#nuevo">more information</a>).</li>
         <li><strong>Wait notice with “Abort”</strong>, visible in every tab, for connecting, scanning, reading fault codes and everything that takes time.</li>
+      </ul>
+    </div>
+    <div class="version">
+      <h3>Android app 0.4.0 <time datetime="2026-12-18">18 December 2026</time></h3>
+      <ul>
+        <li>The v1.2 features come to the app: <strong>clear fault codes in the control units you choose</strong>, the <strong>Spanish ITV check</strong> and the <strong>wait notice with “Abort”</strong> in every tab (<a href="#android">more information</a>).</li>
+        <li>The APK is already available on GitHub; Google Play will get it later. Tested with the simulator: if you clear control units, do it with the ignition on, the engine off and the car stationary, and let us know how it goes.</li>
       </ul>
     </div>
     <div class="version">
