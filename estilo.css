@@ -58,7 +58,7 @@ main:focus { outline: none; }
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--tarjeta);
 }
-.cabecera-fila { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+.cabecera-fila { max-width: 1240px; display: flex; align-items: center; justify-content: space-between; height: 60px; }
 .marca { display: flex; align-items: center; gap: 10px; color: var(--texto); font-weight: 700; font-size: 1.05rem; }
 .marca:hover { text-decoration: none; }
 .marca img { border-radius: 7px; }
@@ -68,7 +68,7 @@ main:focus { outline: none; }
 .menu-boton { display: none; background: none; border: 0; color: var(--texto); font-size: 1.5rem; cursor: pointer; }
 
 /* donar: fuera del menú plegable, siempre a la vista */
-.marca { margin-right: auto; }
+.marca { margin-right: auto; padding-right: 24px; flex-shrink: 0; }
 a.boton-donar { margin-left: 18px; white-space: nowrap; background: rgba(255, 122, 41, .14); color: var(--acento); border-color: var(--acento); }
 a.boton-donar:hover { background: var(--acento); color: #111418; }
 .apoyo { margin: 0 0 14px; text-align: center; color: var(--suave); }
