@@ -142,30 +142,35 @@
 <!-- ============ NEW ============ -->
 <section id="nuevo" class="seccion seccion-alterna seccion-nuevo">
   <div class="contenedor">
-    <p class="etiqueta">New · version 1.1</p>
-    <h2>Get ahead of the fault: alarms, on-board tests and battery</h2>
-    <p class="intro">Three new checks to spot problems before the warning light comes on or before the battery leaves you stranded.</p>
+    <p class="etiqueta">New · version 1.2</p>
+    <h2>Clear the control unit you want and check the car before its inspection</h2>
+    <p class="intro">Clear fault codes in the ABS, the airbag or the instrument cluster, get a traffic-light summary of what the Spanish inspection (ITV) reads through the OBD connector, and always see what the program is doing.</p>
     <div class="fila-funcion">
       <div class="texto-funcion">
-        <h3>Three new checks</h3>
+        <h3>Three new features</h3>
         <ul class="lista-ok">
-          <li><strong>Dashboard alarms</strong>: choose what to watch (coolant, voltage, RPM, boost pressure…) and its limits. If a value goes outside them, a sound plays and it is shown in red. With the KKL cable and with an ELM327.</li>
-          <li><strong>On-board tests (mode 06)</strong>: the latest self-test of each system with its value and limits: oxygen sensors, catalyst, EGR, particulate filter and <strong>misfires of each cylinder</strong>. It tells you which cylinder misfires even when the fault code is the generic P0300.</li>
-          <li><strong>Battery and cranking test</strong>: four guided measurements with a chart (battery at rest, voltage drop while cranking, alternator charging at idle and with loads on) and a verdict: weak battery, alternator not charging or all good.</li>
-          <li>The <strong>AI assistant</strong> can also read the on-board tests and measure the battery while you crank, and both go into the <strong>report</strong>.</li>
+          <li><strong>Clear codes by control unit</strong>: after the scan, tick the control units you want. It clears them, reads them again and tells you which are clean, where the fault has come back and which refused to clear, and why.</li>
+          <li><strong>Will it pass the ITV?</strong>: warning light, confirmed codes, distance driven with the light on and warnings worth checking before you go, based on the Spanish inspection manual (version 7.9, 2026). Indicative only: it does not measure exhaust gases or smoke.</li>
+          <li><strong>Wait notice with “Abort”</strong>: while it connects, scans or reads, every tab shows what it is doing and for how many seconds, and you can stop it without losing the connection. With the KKL cable and with an ELM327.</li>
         </ul>
-        <p>On-board tests and battery test with an ELM327 (on-board tests on CAN cars, most from 2008 on). Tested with the simulator; if you try it on your car, <a href="#opiniones">tell us how it went</a>.</p>
+        <p>Clearing by control unit and the inspection check need an ELM327 (clearing, on CAN cars, most from 2008 on). Tested with the simulator; if you try it on your car, <a href="#opiniones">tell us how it went</a>.</p>
         <div class="selector" role="group" aria-label="Choose screenshot" data-grupo="nuevo">
-          <button type="button" aria-pressed="true" data-img="../img/en/bateria.webp" data-alt="Battery and cranking test: voltage chart with the drop while cranking and the verdict of each measurement">Battery and cranking</button>
-          <button type="button" aria-pressed="false" data-img="../img/en/pruebas-a-bordo.webp" data-alt="On-board tests (mode 06): oxygen sensors, catalyst and misfires per cylinder with their limits; the catalyst and cylinder 1 outside the limits">On-board tests</button>
-          <button type="button" aria-pressed="false" data-img="../img/en/panel-alarma.webp" data-alt="OBD2 dashboard with the RPM alarm in red">Dashboard alarms</button>
+          <button type="button" aria-pressed="true" data-img="../img/en/itv.webp" data-alt="Pre-inspection check: traffic light with the warning light, confirmed fault codes, monitors and other control units">Will it pass the ITV?</button>
+          <button type="button" aria-pressed="false" data-img="../img/en/borrar-centralitas.webp" data-alt="Window to clear fault codes in the chosen control units: engine, ABS, instrument cluster and airbag with their faults">Clear by control unit</button>
+          <button type="button" aria-pressed="false" data-img="../img/en/espera.webp" data-alt="Wait notice during a scan, with the progress, the seconds and the Abort button, visible from the Vehicle tab">Notice and Abort</button>
         </div>
-        <a class="boton boton-principal boton-peque" href="#descargar">Download version 1.1</a>
+        <a class="boton boton-principal boton-peque" href="#descargar">Download OBD2Desk</a>
       </div>
-      <figure class="captura"><a href="../img/en/bateria.webp" class="ampliar" data-grupo="nuevo"><img src="../img/en/bateria.webp" srcset="../img/en/bateria-1000.webp 1000w, ../img/en/bateria.webp 2015w" sizes="(max-width: 960px) calc(100vw - 48px), 640px" width="2015" height="1200" loading="lazy" alt="Battery and cranking test: voltage chart with the drop while cranking and the verdict of each measurement"></a></figure>
+      <figure class="captura"><a href="../img/en/itv.webp" class="ampliar" data-grupo="nuevo"><img src="../img/en/itv.webp" srcset="../img/en/itv-1000.webp 1000w, ../img/en/itv.webp 2015w" sizes="(max-width: 960px) calc(100vw - 48px), 640px" width="2015" height="1200" loading="lazy" alt="Pre-inspection check: traffic light with the warning light, confirmed fault codes, monitors and other control units"></a></figure>
     </div>
     <h3 class="titulo-bloque">Also new in recent versions</h3>
     <div class="tres">
+      <a class="tarjeta tarjeta-enlace" href="#bateria">
+        <p class="etiqueta">v1.1 · ELM327</p>
+        <h4 class="tarjeta-titulo">Alarms, on-board tests and battery</h4>
+        <p>Dashboard warnings when a value leaves its limits, which cylinder misfires (mode 06) and a battery and cranking test with a verdict.</p>
+        <span class="mas">Read more <span aria-hidden="true">→</span></span>
+      </a>
       <a class="tarjeta tarjeta-enlace" href="#averias">
         <p class="etiqueta">v1.0 · ELM327</p>
         <h4 class="tarjeta-titulo">Every control unit over CAN</h4>
@@ -176,12 +181,6 @@
         <p class="etiqueta">v0.9</p>
         <h4 class="tarjeta-titulo">Fault codes of any make</h4>
         <p>9,533 generic OBD2 codes with their meaning, for Renault, Peugeot, Ford, Toyota… and over 500 VAG-specific P1 codes.</p>
-        <span class="mas">Read more <span aria-hidden="true">→</span></span>
-      </a>
-      <a class="tarjeta tarjeta-enlace" href="#adaptacion">
-        <p class="etiqueta">v0.8 · KKL cable</p>
-        <h4 class="tarjeta-titulo">Adaptation and coding</h4>
-        <p>Read and change the control unit's adaptation channels and coding: test first, then save, and go back to the previous value if needed.</p>
         <span class="mas">Read more <span aria-hidden="true">→</span></span>
       </a>
     </div>
@@ -261,7 +260,7 @@
       <div class="texto-funcion">
         <h3>Vehicle info, other modules and emissions</h3>
         <p>Control unit identification (part number, software, coding). With the KKL cable you can access around twenty control units: gearbox, ABS, Climatronic, airbag, instrument cluster, immobiliser, comfort, radio…</p>
-        <p>On OBD2: the <strong>decoded VIN</strong> (manufacturer, country, year and model), ECU calibration, battery voltage and the <strong>readiness monitors</strong>: which emissions self-tests are complete, exactly what the inspection checks.</p>
+        <p>On OBD2: the <strong>decoded VIN</strong> (manufacturer, country, year and model), ECU calibration, battery voltage and the <strong>readiness monitors</strong>: which emissions self-tests are complete. <strong>“Will it pass the ITV?”</strong> gives a traffic-light summary of what the Spanish inspection reads through OBD: warning light, confirmed codes and warnings.</p>
         <div class="selector" role="group" aria-label="Choose screenshot" data-grupo="vehiculo">
           <button type="button" aria-pressed="true" data-img="../img/en/vehiculo-kkl.webp" data-alt="Engine control unit identification">KKL · VAG</button>
           <button type="button" aria-pressed="false" data-img="../img/en/vehiculo-obd.webp" data-alt="OBD2 vehicle data with the decoded VIN and readiness monitors">ELM327 · OBD2</button>
@@ -366,7 +365,7 @@
         <tr><td>Read and clear fault codes</td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>5-digit VAG codes (about 1,600 described), with fault type and intermittent flag</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>stored, pending and permanent; 9,533 generic codes for any make and VAG P1 codes described</span></td></tr>
         <tr><td>Scan every control unit</td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>21 addresses: engine, ABS, airbag, instrument cluster, comfort…</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>over CAN (UDS): VAG, Renault, Dacia, Peugeot and Citroën; on other makes, engine and gearbox</span></td></tr>
         <tr><td>Freeze frame data</td><td class="no"><span aria-hidden="true">—</span><span class="sr">No</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span></td></tr>
-        <tr><td>Readiness monitors (emissions test)</td><td class="no"><span aria-hidden="true">—</span><span class="sr">No</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span></td></tr>
+        <tr><td>Readiness monitors and Spanish ITV check</td><td class="no"><span aria-hidden="true">—</span><span class="sr">No</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span></td></tr>
         <tr><td>On-board tests (mode 06)</td><td class="no"><span aria-hidden="true">—</span><span class="sr">No</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>on CAN cars: oxygen sensors, catalyst, misfires per cylinder…</span></td></tr>
         <tr><td>Battery and cranking test</td><td class="no"><span aria-hidden="true">—</span><span class="sr">No</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>rest, drop while cranking and alternator charging</span></td></tr>
         <tr><td>Identification</td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>control unit part number, software and coding</span></td><td class="si"><span class="sr">Yes. </span><span class="marca-si" aria-hidden="true">✓</span> <span>decoded VIN, calibration (CALID/CVN) and voltage</span></td></tr>
@@ -675,6 +674,14 @@ sudo usermod -aG dialout $USER</code></pre>
   <div class="contenedor contenedor-estrecho">
     <h2>What's new in each version</h2>
     <p class="intro">What has been added to OBD2Desk over time. Full details of every version are on <a href="https://github.com/jaso69/obd2/releases">GitHub Releases</a>.</p>
+    <div class="version">
+      <h3>v1.2.0 <time datetime="2026-12-18">18 December 2026</time></h3>
+      <ul>
+        <li><strong>Clear fault codes in the control units you choose</strong> with an ELM327 on CAN cars: ABS, airbag, instrument cluster… It reads them again and tells you how each one ended up (<a href="#nuevo">more information</a>).</li>
+        <li><strong>Will it pass the ITV?</strong> with an ELM327: a traffic-light check based on the Spanish inspection manual (<a href="#nuevo">more information</a>).</li>
+        <li><strong>Wait notice with “Abort”</strong>, visible in every tab, for connecting, scanning, reading fault codes and everything that takes time.</li>
+      </ul>
+    </div>
     <div class="version">
       <h3>v1.1.1 <time datetime="2026-12-15">15 December 2026</time></h3>
       <ul>
