@@ -83,7 +83,7 @@
       </div>
       <div class="tarjeta">
         <h2 class="tarjeta-titulo">Cualquier OBD2 con ELM327</h2>
-        <p>Con un ELM327 USB, Bluetooth o WiFi lee las averías de <strong>cualquier marca con su significado</strong> (9533 códigos genéricos, también pendientes y permanentes), los <strong>datos congelados</strong>, un <strong>repaso antes de la ITV</strong>, las <strong>pruebas de a bordo</strong> (qué cilindro falla), el VIN, la <strong>batería al arrancar</strong> y decenas de valores de cualquier coche con OBD2/EOBD, y <strong>escanea todas sus centralitas</strong> por CAN en VAG, Renault, Dacia, Peugeot y Citroën. Si la búsqueda automática falla, prueba uno a uno los protocolos de línea K (KWP2000 e ISO 9141) de los coches anteriores a CAN.</p>
+        <p>Con un ELM327 USB, Bluetooth o WiFi lee las averías de <strong>cualquier marca con su significado</strong> (9533 códigos genéricos, también pendientes y permanentes), los <strong>datos congelados</strong>, un <strong>repaso antes de la ITV</strong>, las <strong>pruebas de a bordo</strong> (qué cilindro falla), el VIN, la <strong>batería al arrancar</strong> y decenas de valores de cualquier coche con OBD2/EOBD, y <strong>escanea todas sus centralitas</strong> por CAN en VAG, Renault, Dacia, Peugeot y Citroën. Si la búsqueda automática falla, prueba uno a uno los protocolos de línea K (KWP2000 e ISO 9141) de los coches anteriores a CAN; y esos coches se pueden leer también <a href="#nuevo">con un cable KKL</a>.</p>
       </div>
       <div class="tarjeta">
         <h2 class="tarjeta-titulo">Un asistente que comprueba</h2>
@@ -146,8 +146,16 @@
 <!-- ============ LO NUEVO ============ -->
 <section id="nuevo" class="seccion seccion-alterna seccion-nuevo">
   <div class="contenedor">
-    <p class="etiqueta">Lo nuevo · versión 1.2</p>
-    <h2>Borra en la centralita que quieras y repasa el coche antes de la ITV</h2>
+    <p class="etiqueta">Lo nuevo · versión 1.3</p>
+    <h2>OBD2 de cualquier marca con un cable KKL</h2>
+    <p class="intro">El cable KKL de 10-20 € ya no es solo para los VAG: OBD2Desk también habla con él el OBD2 genérico por línea K (ISO 9141-2 y KWP2000), sin ELM327.</p>
+    <ul class="lista-ok">
+      <li><strong>Para qué coches</strong>: los que llevan el OBD2 del motor por la línea K, la mayoría de aproximadamente 2001 a 2008, de cualquier marca. El conector tiene que tener el pin 7. Útil si tu ELM327 no consigue conectar.</li>
+      <li><strong>Qué lee</strong>: averías del motor, datos congelados, monitores, repaso para la ITV, VIN y valores en directo. No mide la batería ni escanea otras centralitas.</li>
+      <li><strong>Cómo se usa</strong>: en <em>Conexión</em> elige «KKL · OBD2 genérico (línea K)». Si no conecta, el Registro guarda lo que ha contestado el coche.</li>
+    </ul>
+    <p><strong>Es nuevo y necesitamos que lo pruebes</strong>: de momento solo está comprobado con el simulador. <a href="#opiniones">Cuéntanos</a> qué coche tienes y si ha conectado.</p>
+    <h3 class="titulo-bloque">En la versión 1.2: borrar por centralita y repaso antes de la ITV</h3>
     <p class="intro">Borrado de averías en el ABS, el airbag o el cuadro, un semáforo con lo que la ITV lee por el conector OBD y un aviso que dice siempre qué está haciendo el programa.</p>
     <div class="fila-funcion">
       <div class="texto-funcion">
@@ -449,7 +457,7 @@
 <section id="hardware" class="seccion seccion-alterna">
   <div class="contenedor">
     <h2>Qué cable necesitas</h2>
-    <p class="intro">Depende del coche. Si es un VAG anterior a 2004 (sobre todo diésel), casi seguro necesitas el cable KKL: muchos no responden a OBD2 genérico aunque tengan el conector.</p>
+    <p class="intro">Depende del coche. Si es un VAG anterior a 2004 (sobre todo diésel), casi seguro necesitas el cable KKL: muchos no responden a OBD2 genérico aunque tengan el conector. Para lo demás, un ELM327; en coches de ~2001 a 2008 con línea K también puede servir el KKL.</p>
 
     <div class="dos">
       <div class="tarjeta tarjeta-grande">
@@ -620,7 +628,7 @@ sudo usermod -aG dialout $USER</code></pre>
     <details><summary>ELM327: «el vehículo no responde a OBD2»</summary>
       <p>Pon el contacto. Si es un VAG anterior a 2004, probablemente no tenga OBD2 genérico: necesitas el cable KKL.</p></details>
     <details><summary>ELM327: coche antiguo con conector OBD2 que no conecta (p. ej. Mercedes)</summary>
-      <p>Los coches anteriores a CAN (más o menos hasta 2005-2007) hablan OBD2 por la línea K, y con algunos coches y adaptadores la búsqueda automática del ELM327 no encuentra el protocolo. Por eso el programa prueba después KWP2000 (inicio rápido y lento) e ISO 9141 uno a uno, y en el <em>Registro</em> indica cuál ha funcionado. Si tampoco así responde, puede que el coche no cumpla OBD2 aunque tenga el conector (en Europa es obligatorio desde 2001 en gasolina y desde 2004 en diésel; muchos Mercedes anteriores solo responden a las herramientas de la marca) o que el adaptador sea un clon barato que no maneja bien la línea K.</p></details>
+      <p>Los coches anteriores a CAN (más o menos hasta 2005-2007) hablan OBD2 por la línea K, y con algunos coches y adaptadores la búsqueda automática del ELM327 no encuentra el protocolo. Por eso el programa prueba después KWP2000 (inicio rápido y lento) e ISO 9141 uno a uno, y en el <em>Registro</em> indica cuál ha funcionado. Si tampoco así responde, puede que el coche no cumpla OBD2 aunque tenga el conector (en Europa es obligatorio desde 2001 en gasolina y desde 2004 en diésel; muchos Mercedes anteriores solo responden a las herramientas de la marca) o que el adaptador sea un clon barato que no maneja bien la línea K. Desde la v1.3 puedes probar también con un cable KKL: elige la conexión «KKL · OBD2 genérico (línea K)».</p></details>
     <details><summary>No encuentro el puerto del ELM327 Bluetooth</summary>
       <p>El Bluetooth no se elige directamente: al emparejarlo, el sistema crea un puerto serie y ese es el que se selecciona (<a href="#bluetooth">paso a paso</a>). En Windows se crean dos puertos COM al emparejarlo: si uno no funciona, prueba el otro. En Linux hay que enlazarlo con <code>sudo rfcomm bind 0 &lt;MAC&gt;</code> y elegir <code>/dev/rfcomm0</code>.</p></details>
     <details><summary>Cómo conecto un ELM327 WiFi</summary>
@@ -678,6 +686,13 @@ sudo usermod -aG dialout $USER</code></pre>
   <div class="contenedor contenedor-estrecho">
     <h2>Novedades por versión</h2>
     <p class="intro">Lo que ha ido llegando a OBD2Desk. El detalle de cada versión está en <a href="https://github.com/jaso69/obd2/releases">GitHub Releases</a>.</p>
+    <div class="version">
+      <h3>v1.3.0 <time datetime="2026-12-19">19 de diciembre de 2026</time></h3>
+      <ul>
+        <li><strong>OBD2 genérico con cable KKL</strong>: averías, datos congelados, monitores y valores del motor en coches de cualquier marca con línea K (aproximadamente de 2001 a 2008), sin ELM327 (<a href="#nuevo">más información</a>).</li>
+        <li>Probado solo con el simulador: si lo pruebas en tu coche, <a href="#opiniones">cuéntanos qué tal</a>.</li>
+      </ul>
+    </div>
     <div class="version">
       <h3>v1.2.0 <time datetime="2026-12-18">18 de diciembre de 2026</time></h3>
       <ul>
