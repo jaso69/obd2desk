@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conectar OBD2 a un Mercedes: ELM327, cable KKL y conector de 38 pines · OBD2Desk</title>
+<meta name="description" content="El ELM327 no conecta con tu Mercedes: qué adaptador usar según el año y los pines del conector, qué pasa con el conector redondo de 38 pines y qué hacer en cada caso.">
+<meta name="theme-color" content="#111418">
+<link rel="icon" type="image/png" href="/img/icono.png">
+<link rel="apple-touch-icon" href="/img/icono.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OBD2Desk">
+<meta property="og:title" content="Conectar OBD2 a un Mercedes: ELM327, cable KKL y conector de 38 pines · OBD2Desk">
+<meta property="og:description" content="El ELM327 no conecta con tu Mercedes: qué adaptador usar según el año y los pines del conector, qué pasa con el conector redondo de 38 pines y qué hacer en cada caso.">
+<meta property="og:image" content="https://www.obd2desk.com/img/og.jpg">
+<meta property="og:url" content="https://www.obd2desk.com/guias/diagnosis-mercedes/">
+<meta property="og:locale" content="es_ES">
+<link rel="canonical" href="https://www.obd2desk.com/guias/diagnosis-mercedes/">
+<link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/diagnosis-mercedes/">
+<link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/mercedes-diagnostics/">
+<link rel="alternate" hreflang="x-default" href="https://www.obd2desk.com/guias/diagnosis-mercedes/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+[{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.obd2desk.com/"}, {"@type": "ListItem", "position": 2, "name": "Guías", "item": "https://www.obd2desk.com/guias/"}, {"@type": "ListItem", "position": 3, "name": "Conectar con un Mercedes", "item": "https://www.obd2desk.com/guias/diagnosis-mercedes/"}]}, {"@context": "https://schema.org", "@type": "TechArticle", "headline": "Cómo conectar con un Mercedes: qué adaptador usar y qué hacer si no responde", "inLanguage": "es", "description": "El ELM327 no conecta con tu Mercedes: qué adaptador usar según el año y los pines del conector, qué pasa con el conector redondo de 38 pines y qué hacer en cada caso.", "url": "https://www.obd2desk.com/guias/diagnosis-mercedes/", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "OBD2Desk", "url": "https://www.obd2desk.com/"}, "publisher": {"@type": "Organization", "name": "OBD2Desk", "url": "https://www.obd2desk.com/"}}]
+</script>
+<link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="contenedor cabecera-fila">
+    <a class="marca" href="/"><img src="/img/icono.png" alt="" width="32" height="32"> OBD2Desk</a>
+    <button class="menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <a href="/#funciones">Funciones</a>
+      <a href="/#ia">Asistente IA</a>
+      <a href="/#android">Android</a>
+      <a href="/#descargar">Descargar</a>
+      <a href="/codigos-obd2/">Códigos OBD2</a>
+      <a href="/averias-vag/">Averías VAG</a>
+      <a href="/guias/">Guías</a>
+      <a href="/#nuevo">Novedades</a>
+      <a class="idioma" href="/en/guides/mercedes-diagnostics/" hreflang="en" lang="en" data-idioma="en" title="English">EN</a>
+      <a class="boton boton-secundario boton-peque" href="https://github.com/jaso69/obd2">GitHub</a>
+    </nav>
+    <a class="boton boton-peque boton-donar" href="https://ko-fi.com/obd2desk" rel="noopener" target="_blank" aria-label="Donar en Ko-fi"><span aria-hidden="true">♥</span> Donar</a>
+  </div>
+</header>
+
+<main id="contenido">
+<div class="contenedor contenedor-codigos">
+<nav class="migas" aria-label="Ruta"><a href="/">Inicio</a> <span aria-hidden="true">›</span> <a href="/guias/">Guías</a> <span aria-hidden="true">›</span> <span aria-current="page">Conectar con un Mercedes</span></nav>
+<article>
+<h1>Cómo conectar con un Mercedes: qué adaptador usar y qué hacer si no responde</h1>
+
+<p class="intro">En un Mercedes moderno basta un ELM327. Los problemas llegan con los de los años 90 y 2000: unos tienen el conector de 16 pines pero no hablan OBD2, otros lo hablan por la <strong>línea K</strong>, que muchos ELM327 baratos manejan mal, y otros llevan además un conector redondo bajo el capó. Aquí tienes cómo saber cuál es tu caso.</p>
+
+<p class="aclaracion"><strong>Qué hemos probado</strong>: el modo de OBD2 con cable KKL nació por un Mercedes E280 de gasolina de 2004 con el que no conectaba ningún ELM327. De momento está comprobado solo con el simulador, <strong>todavía no en un Mercedes real</strong>. Si lo pruebas, cuéntanos el modelo, el año y el resultado en las <a href="/#opiniones">opiniones</a>.</p>
+
+<h2>Qué adaptador usar según el coche</h2>
+<p>Las fechas son orientativas: en una misma serie cambia según el motor y el año. Lo que decide son los <a href="/guias/pines-conector-obd2/">pines del conector</a>.</p>
+<div class="tabla-scroll" tabindex="0" role="region" aria-label="Adaptador para cada Mercedes"><table class="tabla">
+<thead><tr><th scope="col">Tu Mercedes</th><th scope="col">Qué esperar</th><th scope="col">Qué usar</th></tr></thead>
+<tbody>
+<tr><th scope="row">Gasolina anterior a 2001 o diésel anterior a 2004</th><td>Puede no tener OBD2 genérico, aunque tenga el conector de 16 pines.</td><td>Puedes probar con un ELM327 o un KKL; si no contesta, hace falta un equipo para Mercedes.</td></tr>
+<tr><th scope="row">Aproximadamente de 2001 a 2008</th><td>OBD2 por la línea K o por CAN, según el motor y el año.</td><td>ELM327 primero. Si no conecta y hay pin 7, un cable KKL con chip FTDI.</td></tr>
+<tr><th scope="row">Desde 2008, más o menos</th><td>OBD2 por CAN.</td><td>ELM327.</td></tr>
+</tbody></table></div>
+
+<h2>El conector redondo de 38 pines</h2>
+<p>Muchos Mercedes de aproximadamente 1990 a 2002 (por ejemplo, W124, W202, W210 y W140) llevan bajo el capó un conector redondo de 38 pines. Algunos tienen los dos: el redondo y el de 16 pines bajo el salpicadero.</p>
+<ul class="lista-ok">
+<li>Si tienes los dos, para el OBD2 usa el <strong>de 16 pines</strong>.</li>
+<li>Un cable adaptador de 38 a 16 pines solo cambia la forma del enchufe: <strong>no añade OBD2</strong> a un coche que no lo tiene.</li>
+<li>Al conector redondo llegan las demás centralitas (ABS, airbag, cambio…), con los protocolos de Mercedes. Para eso hace falta un equipo que los conozca; OBD2Desk no los lee.</li>
+</ul>
+
+<h2>Paso a paso</h2>
+<ol class="lista-pasos">
+<li>Pon el <strong>contacto</strong>. Desconecta otros aparatos del conector OBD (localizadores, lectores).</li>
+<li>Con un <strong>ELM327</strong>: elige <em>Conexión</em> «ELM327 · OBD2 genérico», su puerto y <em>Conectar</em>. Si la búsqueda automática falla, el programa prueba los protocolos de línea K uno a uno. Puede tardar un minuto.</li>
+<li>Si no conecta, mira si el conector del coche tiene el <strong>pin 7</strong>. Si lo tiene, prueba con un <strong>cable KKL 409.1 FTDI</strong> y la conexión «KKL · OBD2 genérico (línea K)». Tarda hasta 35 segundos.</li>
+<li>Si tampoco contesta, repite con el <strong>motor en marcha</strong>, con el coche parado y en un sitio ventilado.</li>
+<li>Abre la pestaña <em>Registro</em>: dice qué se ha probado y qué ha contestado el coche.</li>
+</ol>
+
+<h2>Qué hacer en cada caso</h2>
+<h3>La luz del adaptador no se enciende</h3>
+<p>No llega corriente al pin 16. Busca el fusible del conector de diagnóstico en el manual del coche, y comprueba que el adaptador entra hasta el fondo.</p>
+<h3>El ELM327 funciona en otros coches, pero en el Mercedes no</h3>
+<p>Es lo típico de un clon que maneja bien el CAN y mal la línea K. Si tu coche tiene el pin 7, prueba el cable KKL antes de comprar otro ELM327.</p>
+<h3>«El cable no devuelve el eco de lo que envía»</h3>
+<p>El problema está entre el cable y el conector: no tiene corriente, no hace contacto o no es un KKL. Si lleva un interruptor de 4 posiciones, ponlo en la que une la línea K al pin 7, normalmente la 1.</p>
+<h3>«El cable funciona, pero el coche no contesta por la línea K»</h3>
+<p>Si el conector tiene los pines 6 y 14 pero no el 7, el coche usa CAN y necesitas un ELM327. Si tiene el 7, prueba con el motor en marcha y con la radio, la alarma o el localizador no originales desconectados.</p>
+<h3>«La centralita contesta por la línea K, pero no a las peticiones de OBD2»</h3>
+<p>El cable y la línea K están bien, pero esa centralita seguramente solo habla el protocolo de Mercedes. Hace falta un equipo de la marca o compatible.</p>
+<h3>Conecta, pero no salen el ABS, el airbag ni el cambio</h3>
+<p>Es normal: el OBD2 genérico solo cubre el motor y las emisiones. El escaneo de centralitas de OBD2Desk es para VAG, Renault, Dacia, Peugeot y Citroën, no para Mercedes.</p>
+<h3>Salen códigos P1xxx</h3>
+<p>Son códigos propios del fabricante. El mismo número puede significar otra cosa en otra marca: búscalo siempre como código de Mercedes. Los P0xxx sí son comunes y están en la <a href="/codigos-obd2/">lista de códigos OBD2</a>.</p>
+
+<h2>Si nada conecta</h2>
+<p>Prueba el adaptador en otro coche y el programa con el puerto «Simulador (sin coche)». Si los dos van bien, el problema está en el coche: conector, cableado, alguna centralita que bloquea la línea, o que no tiene OBD2. Puedes mandarnos el texto del <em>Registro</em> en una <a href="https://github.com/jaso69/obd2/issues">incidencia</a>; antes de publicarlo, borra el VIN si aparece.</p>
+
+<p class="aclaracion">¿Buscas qué significa un código? Mira la <a href="/averias-vag/">lista de códigos de avería VAG</a>.</p>
+</article>
+<section class="tarjeta tarjeta-grande descarga-codigos" aria-labelledby="descarga-h">
+  <h2 id="descarga-h">Lee y borra estas averías con OBD2Desk</h2>
+  <p>OBD2Desk es un programa gratuito para Windows y Linux. Con un cable KKL lee las averías de los VAG antiguos (KW1281) de todas las centralitas; con un ELM327, las de cualquier coche OBD2, y describe los P1 de VAG si el VIN es de SEAT, VW, Audi o Skoda.</p>
+  <div class="botones botones-izq">
+    <a class="boton boton-principal" href="/#descargar">Descargar OBD2Desk</a>
+    <a class="boton boton-secundario" href="/#funciones">Ver qué hace</a>
+  </div>
+</section>
+<section aria-labelledby="mas-h"><h2 id="mas-h">Guías</h2><ul class="lista-familias"><li><a href="/guias/cable-kkl/">Cable KKL 409.1 para VAG: cómo elegir uno que funcione</a></li><li><a href="/guias/elm327-bluetooth-wifi/">Conectar un ELM327 Bluetooth o WiFi al portátil</a></li><li><a href="/guias/grupos-1-9-tdi/">Valores medidos del 1.9 TDI: qué grupos mirar</a></li><li><a href="/guias/testigo-motor-encendido/">Testigo del motor encendido: qué significa y qué hacer</a></li><li><a href="/guias/coche-no-conecta-elm327/">El ELM327 no conecta con el coche: causas y soluciones</a></li><li><a href="/guias/turbo-sin-presion/">Turbo sin presión o modo emergencia: causas y diagnóstico</a></li><li><a href="/guias/filtro-particulas-p2463/">Filtro de partículas atascado: por qué pasa y cómo regenerarlo</a></li><li><a href="/guias/valvula-egr-p0401/">Válvula EGR: síntomas, códigos y cómo comprobarla</a></li><li><a href="/guias/que-elm327-comprar/">Qué ELM327 comprar: USB, Bluetooth, BLE o WiFi</a></li><li><a href="/guias/averias-abs-airbag/">Leer averías del ABS y del airbag</a></li><li><a href="/guias/pines-conector-obd2/">Pines del conector OBD2: qué adaptador necesita tu coche</a></li><li><a href="/guias/obd2-cable-kkl-sin-elm327/">OBD2 con un cable KKL, sin ELM327</a></li><li><a href="/guias/pasar-itv-obd/">El OBD antes de la ITV: qué miran y qué revisar en casa</a></li><li><a href="/guias/comprobar-bateria-alternador/">¿Batería o alternador? Cómo comprobarlo con tres medidas</a></li></ul></section>
+<aside class="tarjeta donar" aria-labelledby="donar-h"><div><h2 class="tarjeta-titulo" id="donar-h">¿Te ha sido útil?</h2><p>OBD2Desk y esta web son gratis y sin publicidad. Si te han ahorrado una visita al taller, puedes ayudar a mantenerlos con lo que quieras.</p></div><a class="boton boton-principal" href="https://ko-fi.com/obd2desk" rel="noopener" target="_blank">Donar en Ko-fi</a></aside>
+</div>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <nav class="pie-columnas" aria-label="Mapa de la web"><div><p class="pie-titulo">OBD2Desk</p><ul><li><a href="/#funciones">Funciones</a></li><li><a href="/#ia">Asistente IA</a></li><li><a href="/#hardware">Qué cable necesitas</a></li><li><a href="/#compatibles">Coches compatibles</a></li><li><a href="/#guia">Primeros pasos</a></li><li><a href="/#nuevo">Novedades</a></li><li><a href="/#faq">Problemas frecuentes</a></li><li><a href="/#opiniones">Opiniones</a></li><li><a href="/#android">App para Android</a></li><li><a href="/#descargar">Descargar</a></li></ul></div><div><p class="pie-titulo">Códigos de avería</p><ul><li><a href="/codigos-obd2/">Códigos OBD2 (todas las marcas)</a></li><li><a href="/averias-vag/">Códigos de avería VAG</a></li></ul></div><div><p class="pie-titulo">Guías</p><ul><li><a href="/guias/">Todas las guías</a></li><li><a href="/guias/cable-kkl/">Cable KKL 409.1</a></li><li><a href="/guias/elm327-bluetooth-wifi/">ELM327 Bluetooth y WiFi</a></li><li><a href="/guias/grupos-1-9-tdi/">Valores medidos del 1.9 TDI</a></li><li><a href="/guias/testigo-motor-encendido/">Testigo del motor encendido</a></li><li><a href="/guias/coche-no-conecta-elm327/">El coche no conecta con el ELM327</a></li><li><a href="/guias/turbo-sin-presion/">Turbo sin presión o modo emergencia</a></li><li><a href="/guias/filtro-particulas-p2463/">Filtro de partículas atascado</a></li><li><a href="/guias/valvula-egr-p0401/">Válvula EGR</a></li><li><a href="/guias/que-elm327-comprar/">Qué ELM327 comprar</a></li><li><a href="/guias/averias-abs-airbag/">Averías del ABS y del airbag</a></li><li><a href="/guias/diagnosis-mercedes/">Conectar con un Mercedes</a></li><li><a href="/guias/pines-conector-obd2/">Pines del conector OBD2</a></li><li><a href="/guias/obd2-cable-kkl-sin-elm327/">OBD2 con cable KKL</a></li><li><a href="/guias/pasar-itv-obd/">OBD antes de la ITV</a></li><li><a href="/guias/comprobar-bateria-alternador/">Batería y alternador</a></li></ul></div><div><p class="pie-titulo">Proyecto</p><ul><li>Contacto: <a class="pie-correo" href="mailto:contact@obd2desk.com">contact@obd2desk.com</a></li><li><a href="/#donar">Apoyar el proyecto</a></li><li><a href="/privacidad/">Privacidad</a></li><li><a href="https://github.com/jaso69/obd2/releases">Todas las versiones</a></li><li><a href="https://github.com/jaso69/obd2/issues">Informar de un problema</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/LICENSE">Licencia</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/TERCEROS.txt">Componentes de terceros</a></li></ul></div></nav>
+    <p><strong>OBD2Desk</strong> © 2026 jaso69. Programa gratuito, también para uso profesional; no se permite venderlo ni redistribuirlo (<a href="https://github.com/jaso69/obd2/blob/main/LICENSE">licencia</a>). Un proyecto de <a href="https://www.jasodev.es/">jasodev.es</a>.</p>
+    <p class="legal">Proyecto independiente, sin relación con SEAT, Volkswagen Group ni Bosch. Las marcas pertenecen a sus propietarios. La información se ofrece tal cual, sin garantía; para reparar, sigue el manual de taller.</p>
+  </div>
+</footer>
+
+<script src="/averias.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test the battery and alternator with an ELM327 or multimeter: voltages · OBD2Desk</title>
+<meta name="description" content="How to tell whether the battery, the alternator or the starter is at fault: normal voltages at rest, while cranking and while charging, and how to measure them.">
+<meta name="theme-color" content="#111418">
+<link rel="icon" type="image/png" href="/img/icono.png">
+<link rel="apple-touch-icon" href="/img/icono.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OBD2Desk">
+<meta property="og:title" content="Test the battery and alternator with an ELM327 or multimeter: voltages · OBD2Desk">
+<meta property="og:description" content="How to tell whether the battery, the alternator or the starter is at fault: normal voltages at rest, while cranking and while charging, and how to measure them.">
+<meta property="og:image" content="https://www.obd2desk.com/img/en/og.jpg">
+<meta property="og:url" content="https://www.obd2desk.com/en/guides/test-battery-alternator/">
+<meta property="og:locale" content="en_US">
+<link rel="canonical" href="https://www.obd2desk.com/en/guides/test-battery-alternator/">
+<link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/comprobar-bateria-alternador/">
+<link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/test-battery-alternator/">
+<link rel="alternate" hreflang="x-default" href="https://www.obd2desk.com/guias/comprobar-bateria-alternador/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+[{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.obd2desk.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://www.obd2desk.com/en/guides/"}, {"@type": "ListItem", "position": 3, "name": "Battery and alternator", "item": "https://www.obd2desk.com/en/guides/test-battery-alternator/"}]}, {"@context": "https://schema.org", "@type": "TechArticle", "headline": "Battery or alternator? How to tell with three measurements", "inLanguage": "en", "description": "How to tell whether the battery, the alternator or the starter is at fault: normal voltages at rest, while cranking and while charging, and how to measure them.", "url": "https://www.obd2desk.com/en/guides/test-battery-alternator/", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "OBD2Desk", "url": "https://www.obd2desk.com/"}, "publisher": {"@type": "Organization", "name": "OBD2Desk", "url": "https://www.obd2desk.com/"}}]
+</script>
+<link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+
+<a class="saltar" href="#contenido">Skip to content</a>
+
+<header class="cabecera">
+  <div class="contenedor cabecera-fila">
+    <a class="marca" href="/en/"><img src="/img/icono.png" alt="" width="32" height="32"> OBD2Desk</a>
+    <button class="menu-boton" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav id="menu" class="menu" aria-label="Main">
+      <a href="/en/#funciones">Features</a>
+      <a href="/en/#ia">AI assistant</a>
+      <a href="/en/#android">Android</a>
+      <a href="/en/#descargar">Download</a>
+      <a href="/en/obd2-codes/">OBD2 codes</a>
+      <a href="/en/vag-fault-codes/">VAG fault codes</a>
+      <a href="/en/guides/">Guides</a>
+      <a href="/en/#nuevo">What&#x27;s new</a>
+      <a class="idioma" href="/guias/comprobar-bateria-alternador/" hreflang="es" lang="es" data-idioma="es" title="Español">ES</a>
+      <a class="boton boton-secundario boton-peque" href="https://github.com/jaso69/obd2">GitHub</a>
+    </nav>
+    <a class="boton boton-peque boton-donar" href="https://ko-fi.com/obd2desk" rel="noopener" target="_blank" aria-label="Donate on Ko-fi"><span aria-hidden="true">♥</span> Donate</a>
+  </div>
+</header>
+
+<main id="contenido">
+<div class="contenedor contenedor-codigos">
+<nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/guides/">Guides</a> <span aria-hidden="true">›</span> <span aria-current="page">Battery and alternator</span></nav>
+<article>
+<h1>Battery or alternator? How to tell with three measurements</h1>
+
+<p class="intro">If the car struggles to start, do not replace the battery blindly: it could be the alternator, a dirty terminal or the starter motor. Three voltage measurements narrow it down. A weak battery also causes false faults in many control units, so it is worth ruling out first.</p>
+
+<h2>The values</h2>
+<p>A guide for 12 V lead-acid batteries:</p>
+<div class="tabla-scroll" tabindex="0" role="region" aria-label="Battery voltages"><table class="tabla">
+<thead><tr><th scope="col">Measurement</th><th scope="col">Good</th><th scope="col">Doubtful</th><th scope="col">Bad</th></tr></thead>
+<tbody>
+<tr><th scope="row">At rest, engine off</th><td>12.4 V or more</td><td>12.0 to 12.4 V: charge it and repeat</td><td>Less than 12.0 V</td></tr>
+<tr><th scope="row">Lowest while cranking</th><td>10.0 V or more</td><td>9.6 to 10.0 V</td><td>Less than 9.6 V</td></tr>
+<tr><th scope="row">Engine running, at idle</th><td>13.5 to 14.8 V</td><td>13.0 to 13.5 V, or 14.8 to 15.0 V</td><td>Less than 13.0 V or more than 15.0 V</td></tr>
+</tbody></table></div>
+
+<h2>How to measure</h2>
+<ol class="lista-pasos">
+<li><strong>At rest</strong>: leave the car parked for several hours, ideally overnight. Just after switching off, the voltage reads higher than it really is.</li>
+<li><strong>Cranking</strong>: measure while you start the car, with a cold engine. The lowest value is the one that matters. An ordinary multimeter is slow and may miss it; use its MIN function if it has one.</li>
+<li><strong>Charging</strong>: with the engine running, first with everything off and then with lights, heated rear window and fan on.</li>
+</ol>
+<p>With an <strong>ELM327</strong>, OBD2Desk does it step by step in <em>Vehicle → Battery and cranking test...</em> and gives a verdict for each measurement. At the OBD connector the voltage can read 0.1-0.3 V lower than at the terminals. A KKL cable cannot measure it.</p>
+
+<h2>What is wrong in each case</h2>
+<ul class="lista-ok">
+<li><strong>Low at rest but charges well</strong>: worn battery, very short journeys or something draining it with the car off.</li>
+<li><strong>Good at rest but collapses while cranking</strong>: the battery has lost capacity. If it is new, check the terminals, cables and ground.</li>
+<li><strong>Barely drops and the engine does not turn</strong>: not the battery. Check the starter motor, its relay, the terminals or the immobilizer.</li>
+<li><strong>Less than 13 V with the engine running</strong>: the alternator is not charging. Check the belt, the connection and the alternator before buying a battery.</li>
+<li><strong>More than 15 V with the engine running</strong>: the regulator is faulty. Fix it soon: it can damage the battery and the electronics.</li>
+</ul>
+
+<h2>Smart alternators and Start-Stop</h2>
+<p>Many modern cars reduce charging when the battery is full, so about 13 V at idle can be normal: repeat with consumers switched on. If the car has Start-Stop, the battery must be the type the manufacturer asks for (EFB or AGM), and some models need the new one registered in the control unit.</p>
+
+<p><strong>Safety</strong>: batteries give off flammable gas while charging. Avoid sparks, do not bridge the terminals and, when starting, keep hands and clothing away from the belts.</p>
+
+<p class="aclaracion">Looking up what a code means? See the <a href="/en/vag-fault-codes/">list of VAG fault codes</a>.</p>
+</article>
+<section class="tarjeta tarjeta-grande descarga-codigos" aria-labelledby="descarga-h">
+  <h2 id="descarga-h">Read and clear these faults with OBD2Desk</h2>
+  <p>OBD2Desk is a free program for Windows and Linux. With a KKL cable it reads the fault codes of older VAG cars (KW1281) from every control unit; with an ELM327, those of any OBD2 car, and it describes VAG P1 codes when the VIN is from VW, Audi, SEAT or Skoda.</p>
+  <div class="botones botones-izq">
+    <a class="boton boton-principal" href="/en/#descargar">Download OBD2Desk</a>
+    <a class="boton boton-secundario" href="/en/#funciones">See what it does</a>
+  </div>
+</section>
+<section aria-labelledby="mas-h"><h2 id="mas-h">Guides</h2><ul class="lista-familias"><li><a href="/en/guides/kkl-cable/">KKL 409.1 cable for VAG: how to choose one that works</a></li><li><a href="/en/guides/elm327-bluetooth-wifi/">Connect a Bluetooth or WiFi ELM327 to your laptop</a></li><li><a href="/en/guides/1-9-tdi-measuring-blocks/">1.9 TDI measuring blocks: which groups to check</a></li><li><a href="/en/guides/check-engine-light/">Check engine light on: what it means and what to do</a></li><li><a href="/en/guides/car-will-not-connect-elm327/">ELM327 will not connect to the car: causes and fixes</a></li><li><a href="/en/guides/turbo-underboost-limp-mode/">Turbo underboost or limp mode: causes and diagnosis</a></li><li><a href="/en/guides/dpf-blocked-p2463/">Blocked particulate filter: why it happens and how to regenerate it</a></li><li><a href="/en/guides/egr-valve-p0401/">EGR valve: symptoms, codes and how to check it</a></li><li><a href="/en/guides/which-elm327-to-buy/">Which ELM327 to buy: USB, Bluetooth, BLE or WiFi</a></li><li><a href="/en/guides/abs-airbag-fault-codes/">Reading ABS and airbag fault codes</a></li><li><a href="/en/guides/mercedes-diagnostics/">How to connect to a Mercedes: which adapter to use and what to do if it does not answer</a></li><li><a href="/en/guides/obd2-connector-pins/">OBD2 connector pins: which adapter your car needs</a></li><li><a href="/en/guides/obd2-with-kkl-cable/">OBD2 with a KKL cable, no ELM327</a></li><li><a href="/en/guides/obd-check-before-inspection/">OBD before the annual inspection: what to check at home</a></li></ul></section>
+<aside class="tarjeta donar" aria-labelledby="donar-h"><div><h2 class="tarjeta-titulo" id="donar-h">Found it useful?</h2><p>OBD2Desk and this website are free and ad-free. If they have saved you a trip to the garage, you can help keep them going with whatever you like.</p></div><a class="boton boton-principal" href="https://ko-fi.com/obd2desk" rel="noopener" target="_blank">Donate on Ko-fi</a></aside>
+</div>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <nav class="pie-columnas" aria-label="Site map"><div><p class="pie-titulo">OBD2Desk</p><ul><li><a href="/en/#funciones">Features</a></li><li><a href="/en/#ia">AI assistant</a></li><li><a href="/en/#hardware">Which cable you need</a></li><li><a href="/en/#compatibles">Compatible cars</a></li><li><a href="/en/#guia">Getting started</a></li><li><a href="/en/#nuevo">What&#x27;s new</a></li><li><a href="/en/#faq">Troubleshooting</a></li><li><a href="/en/#opiniones">Reviews</a></li><li><a href="/en/#android">Android app</a></li><li><a href="/en/#descargar">Download</a></li></ul></div><div><p class="pie-titulo">Fault codes</p><ul><li><a href="/en/obd2-codes/">OBD2 codes (every make)</a></li><li><a href="/en/vag-fault-codes/">VAG fault codes</a></li></ul></div><div><p class="pie-titulo">Guides</p><ul><li><a href="/en/guides/">All guides</a></li><li><a href="/en/guides/kkl-cable/">KKL 409.1 cable</a></li><li><a href="/en/guides/elm327-bluetooth-wifi/">ELM327 Bluetooth and WiFi</a></li><li><a href="/en/guides/1-9-tdi-measuring-blocks/">1.9 TDI measuring blocks</a></li><li><a href="/en/guides/check-engine-light/">Check engine light on</a></li><li><a href="/en/guides/car-will-not-connect-elm327/">Car will not connect to the ELM327</a></li><li><a href="/en/guides/turbo-underboost-limp-mode/">Turbo underboost or limp mode</a></li><li><a href="/en/guides/dpf-blocked-p2463/">Blocked particulate filter</a></li><li><a href="/en/guides/egr-valve-p0401/">EGR valve</a></li><li><a href="/en/guides/which-elm327-to-buy/">Which ELM327 to buy</a></li><li><a href="/en/guides/abs-airbag-fault-codes/">ABS and airbag fault codes</a></li><li><a href="/en/guides/mercedes-diagnostics/">Connecting to a Mercedes</a></li><li><a href="/en/guides/obd2-connector-pins/">OBD2 connector pins</a></li><li><a href="/en/guides/obd2-with-kkl-cable/">OBD2 with a KKL cable</a></li><li><a href="/en/guides/obd-check-before-inspection/">OBD before the inspection</a></li><li><a href="/en/guides/test-battery-alternator/">Battery and alternator</a></li></ul></div><div><p class="pie-titulo">Project</p><ul><li>Contact: <a class="pie-correo" href="mailto:contact@obd2desk.com">contact@obd2desk.com</a></li><li><a href="/en/#donar">Support the project</a></li><li><a href="/en/privacy/">Privacy</a></li><li><a href="https://github.com/jaso69/obd2/releases">All versions</a></li><li><a href="https://github.com/jaso69/obd2/issues">Report a problem</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/LICENSE">Licence</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/TERCEROS.txt">Third-party components</a></li></ul></div></nav>
+    <p><strong>OBD2Desk</strong> © 2026 jaso69. Free program, also for professional use; selling or redistributing it is not allowed (<a href="https://github.com/jaso69/obd2/blob/main/LICENSE">licence</a>). A <a href="https://www.jasodev.es/">jasodev.es</a> project.</p>
+    <p class="legal">Independent project, not affiliated with Volkswagen Group, SEAT or Bosch. Trademarks belong to their owners. Information is provided as is, without warranty; to repair, follow the workshop manual.</p>
+  </div>
+</footer>
+
+<script src="/averias.js"></script>
+</body>
+</html>

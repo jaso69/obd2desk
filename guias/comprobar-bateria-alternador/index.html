@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comprobar la batería y el alternador con un ELM327 o un multímetro: voltajes · OBD2Desk</title>
+<meta name="description" content="Cómo saber si falla la batería, el alternador o el motor de arranque: voltajes normales en reposo, al arrancar y en marcha, y cómo medirlos con un ELM327 o un multímetro.">
+<meta name="theme-color" content="#111418">
+<link rel="icon" type="image/png" href="/img/icono.png">
+<link rel="apple-touch-icon" href="/img/icono.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OBD2Desk">
+<meta property="og:title" content="Comprobar la batería y el alternador con un ELM327 o un multímetro: voltajes · OBD2Desk">
+<meta property="og:description" content="Cómo saber si falla la batería, el alternador o el motor de arranque: voltajes normales en reposo, al arrancar y en marcha, y cómo medirlos con un ELM327 o un multímetro.">
+<meta property="og:image" content="https://www.obd2desk.com/img/og.jpg">
+<meta property="og:url" content="https://www.obd2desk.com/guias/comprobar-bateria-alternador/">
+<meta property="og:locale" content="es_ES">
+<link rel="canonical" href="https://www.obd2desk.com/guias/comprobar-bateria-alternador/">
+<link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/comprobar-bateria-alternador/">
+<link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/test-battery-alternator/">
+<link rel="alternate" hreflang="x-default" href="https://www.obd2desk.com/guias/comprobar-bateria-alternador/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+[{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.obd2desk.com/"}, {"@type": "ListItem", "position": 2, "name": "Guías", "item": "https://www.obd2desk.com/guias/"}, {"@type": "ListItem", "position": 3, "name": "Batería y alternador", "item": "https://www.obd2desk.com/guias/comprobar-bateria-alternador/"}]}, {"@context": "https://schema.org", "@type": "TechArticle", "headline": "¿Batería o alternador? Cómo comprobarlo con tres medidas", "inLanguage": "es", "description": "Cómo saber si falla la batería, el alternador o el motor de arranque: voltajes normales en reposo, al arrancar y en marcha, y cómo medirlos con un ELM327 o un multímetro.", "url": "https://www.obd2desk.com/guias/comprobar-bateria-alternador/", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "OBD2Desk", "url": "https://www.obd2desk.com/"}, "publisher": {"@type": "Organization", "name": "OBD2Desk", "url": "https://www.obd2desk.com/"}}]
+</script>
+<link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="contenedor cabecera-fila">
+    <a class="marca" href="/"><img src="/img/icono.png" alt="" width="32" height="32"> OBD2Desk</a>
+    <button class="menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <a href="/#funciones">Funciones</a>
+      <a href="/#ia">Asistente IA</a>
+      <a href="/#android">Android</a>
+      <a href="/#descargar">Descargar</a>
+      <a href="/codigos-obd2/">Códigos OBD2</a>
+      <a href="/averias-vag/">Averías VAG</a>
+      <a href="/guias/">Guías</a>
+      <a href="/#nuevo">Novedades</a>
+      <a class="idioma" href="/en/guides/test-battery-alternator/" hreflang="en" lang="en" data-idioma="en" title="English">EN</a>
+      <a class="boton boton-secundario boton-peque" href="https://github.com/jaso69/obd2">GitHub</a>
+    </nav>
+    <a class="boton boton-peque boton-donar" href="https://ko-fi.com/obd2desk" rel="noopener" target="_blank" aria-label="Donar en Ko-fi"><span aria-hidden="true">♥</span> Donar</a>
+  </div>
+</header>
+
+<main id="contenido">
+<div class="contenedor contenedor-codigos">
+<nav class="migas" aria-label="Ruta"><a href="/">Inicio</a> <span aria-hidden="true">›</span> <a href="/guias/">Guías</a> <span aria-hidden="true">›</span> <span aria-current="page">Batería y alternador</span></nav>
+<article>
+<h1>¿Batería o alternador? Cómo comprobarlo con tres medidas</h1>
+
+<p class="intro">Si al coche le cuesta arrancar, no cambies la batería a ciegas: puede ser el alternador, un borne sucio o el motor de arranque. Con tres medidas de tensión se puede acotar. Además, una batería baja provoca averías falsas en muchas centralitas, así que conviene descartarla primero.</p>
+
+<h2>Los valores</h2>
+<p>Orientativos, para baterías de plomo de 12 V:</p>
+<div class="tabla-scroll" tabindex="0" role="region" aria-label="Tensiones de la batería"><table class="tabla">
+<thead><tr><th scope="col">Medida</th><th scope="col">Bien</th><th scope="col">Dudoso</th><th scope="col">Mal</th></tr></thead>
+<tbody>
+<tr><th scope="row">En reposo, motor parado</th><td>12,4 V o más</td><td>De 12,0 a 12,4 V: cárgala y repite</td><td>Menos de 12,0 V</td></tr>
+<tr><th scope="row">Mínimo al arrancar</th><td>10,0 V o más</td><td>De 9,6 a 10,0 V</td><td>Menos de 9,6 V</td></tr>
+<tr><th scope="row">En marcha, al ralentí</th><td>De 13,5 a 14,8 V</td><td>De 13,0 a 13,5 V, o de 14,8 a 15,0 V</td><td>Menos de 13,0 V o más de 15,0 V</td></tr>
+</tbody></table></div>
+
+<h2>Cómo medir</h2>
+<ol class="lista-pasos">
+<li><strong>Reposo</strong>: deja el coche parado varias horas, mejor toda la noche. Recién apagado, la tensión sale más alta de la real.</li>
+<li><strong>Arranque</strong>: mide mientras arrancas, con el motor frío. Interesa el valor más bajo. Un multímetro normal es lento y puede no verlo; usa la función MIN si la tiene.</li>
+<li><strong>Carga</strong>: con el motor en marcha, primero sin nada encendido y después con luces, luneta térmica y ventilador.</li>
+</ol>
+<p>Con un <strong>ELM327</strong>, OBD2Desk lo hace paso a paso en <em>Vehículo → Prueba de batería y arranque...</em>, y da un veredicto de cada medida. En el conector OBD la tensión puede salir 0,1-0,3 V más baja que en los bornes. Con un cable KKL no se puede medir.</p>
+
+<h2>Qué falla en cada caso</h2>
+<ul class="lista-ok">
+<li><strong>Baja en reposo, pero carga bien en marcha</strong>: batería gastada, trayectos muy cortos o algo que consume con el coche apagado.</li>
+<li><strong>Bien en reposo, pero se hunde al arrancar</strong>: batería sin capacidad. Si es nueva, mira los bornes, los cables y la masa.</li>
+<li><strong>Apenas baja y el motor no gira</strong>: no es la batería. Mira el motor de arranque, su relé, los bornes o el inmovilizador.</li>
+<li><strong>Menos de 13 V en marcha</strong>: el alternador no carga. Revisa la correa, la conexión y el alternador antes de comprar una batería.</li>
+<li><strong>Más de 15 V en marcha</strong>: falla el regulador. Arréglalo pronto: puede dañar la batería y la electrónica.</li>
+</ul>
+
+<h2>Alternadores inteligentes y Start-Stop</h2>
+<p>Muchos coches modernos bajan la carga cuando la batería está llena, así que unos 13 V al ralentí pueden ser normales: repite con consumidores encendidos. Si el coche tiene Start-Stop, la batería debe ser del tipo que pide el fabricante (EFB o AGM), y en algunos modelos hay que registrar la nueva en la centralita.</p>
+
+<p><strong>Seguridad</strong>: las baterías desprenden gas inflamable al cargarse. Evita chispas, no unas los bornes y, al arrancar, mantén manos y ropa lejos de las correas.</p>
+
+<p class="aclaracion">¿Buscas qué significa un código? Mira la <a href="/averias-vag/">lista de códigos de avería VAG</a>.</p>
+</article>
+<section class="tarjeta tarjeta-grande descarga-codigos" aria-labelledby="descarga-h">
+  <h2 id="descarga-h">Lee y borra estas averías con OBD2Desk</h2>
+  <p>OBD2Desk es un programa gratuito para Windows y Linux. Con un cable KKL lee las averías de los VAG antiguos (KW1281) de todas las centralitas; con un ELM327, las de cualquier coche OBD2, y describe los P1 de VAG si el VIN es de SEAT, VW, Audi o Skoda.</p>
+  <div class="botones botones-izq">
+    <a class="boton boton-principal" href="/#descargar">Descargar OBD2Desk</a>
+    <a class="boton boton-secundario" href="/#funciones">Ver qué hace</a>
+  </div>
+</section>
+<section aria-labelledby="mas-h"><h2 id="mas-h">Guías</h2><ul class="lista-familias"><li><a href="/guias/cable-kkl/">Cable KKL 409.1 para VAG: cómo elegir uno que funcione</a></li><li><a href="/guias/elm327-bluetooth-wifi/">Conectar un ELM327 Bluetooth o WiFi al portátil</a></li><li><a href="/guias/grupos-1-9-tdi/">Valores medidos del 1.9 TDI: qué grupos mirar</a></li><li><a href="/guias/testigo-motor-encendido/">Testigo del motor encendido: qué significa y qué hacer</a></li><li><a href="/guias/coche-no-conecta-elm327/">El ELM327 no conecta con el coche: causas y soluciones</a></li><li><a href="/guias/turbo-sin-presion/">Turbo sin presión o modo emergencia: causas y diagnóstico</a></li><li><a href="/guias/filtro-particulas-p2463/">Filtro de partículas atascado: por qué pasa y cómo regenerarlo</a></li><li><a href="/guias/valvula-egr-p0401/">Válvula EGR: síntomas, códigos y cómo comprobarla</a></li><li><a href="/guias/que-elm327-comprar/">Qué ELM327 comprar: USB, Bluetooth, BLE o WiFi</a></li><li><a href="/guias/averias-abs-airbag/">Leer averías del ABS y del airbag</a></li><li><a href="/guias/diagnosis-mercedes/">Cómo conectar con un Mercedes: qué adaptador usar y qué hacer si no responde</a></li><li><a href="/guias/pines-conector-obd2/">Pines del conector OBD2: qué adaptador necesita tu coche</a></li><li><a href="/guias/obd2-cable-kkl-sin-elm327/">OBD2 con un cable KKL, sin ELM327</a></li><li><a href="/guias/pasar-itv-obd/">El OBD antes de la ITV: qué miran y qué revisar en casa</a></li></ul></section>
+<aside class="tarjeta donar" aria-labelledby="donar-h"><div><h2 class="tarjeta-titulo" id="donar-h">¿Te ha sido útil?</h2><p>OBD2Desk y esta web son gratis y sin publicidad. Si te han ahorrado una visita al taller, puedes ayudar a mantenerlos con lo que quieras.</p></div><a class="boton boton-principal" href="https://ko-fi.com/obd2desk" rel="noopener" target="_blank">Donar en Ko-fi</a></aside>
+</div>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <nav class="pie-columnas" aria-label="Mapa de la web"><div><p class="pie-titulo">OBD2Desk</p><ul><li><a href="/#funciones">Funciones</a></li><li><a href="/#ia">Asistente IA</a></li><li><a href="/#hardware">Qué cable necesitas</a></li><li><a href="/#compatibles">Coches compatibles</a></li><li><a href="/#guia">Primeros pasos</a></li><li><a href="/#nuevo">Novedades</a></li><li><a href="/#faq">Problemas frecuentes</a></li><li><a href="/#opiniones">Opiniones</a></li><li><a href="/#android">App para Android</a></li><li><a href="/#descargar">Descargar</a></li></ul></div><div><p class="pie-titulo">Códigos de avería</p><ul><li><a href="/codigos-obd2/">Códigos OBD2 (todas las marcas)</a></li><li><a href="/averias-vag/">Códigos de avería VAG</a></li></ul></div><div><p class="pie-titulo">Guías</p><ul><li><a href="/guias/">Todas las guías</a></li><li><a href="/guias/cable-kkl/">Cable KKL 409.1</a></li><li><a href="/guias/elm327-bluetooth-wifi/">ELM327 Bluetooth y WiFi</a></li><li><a href="/guias/grupos-1-9-tdi/">Valores medidos del 1.9 TDI</a></li><li><a href="/guias/testigo-motor-encendido/">Testigo del motor encendido</a></li><li><a href="/guias/coche-no-conecta-elm327/">El coche no conecta con el ELM327</a></li><li><a href="/guias/turbo-sin-presion/">Turbo sin presión o modo emergencia</a></li><li><a href="/guias/filtro-particulas-p2463/">Filtro de partículas atascado</a></li><li><a href="/guias/valvula-egr-p0401/">Válvula EGR</a></li><li><a href="/guias/que-elm327-comprar/">Qué ELM327 comprar</a></li><li><a href="/guias/averias-abs-airbag/">Averías del ABS y del airbag</a></li><li><a href="/guias/diagnosis-mercedes/">Conectar con un Mercedes</a></li><li><a href="/guias/pines-conector-obd2/">Pines del conector OBD2</a></li><li><a href="/guias/obd2-cable-kkl-sin-elm327/">OBD2 con cable KKL</a></li><li><a href="/guias/pasar-itv-obd/">OBD antes de la ITV</a></li><li><a href="/guias/comprobar-bateria-alternador/">Batería y alternador</a></li></ul></div><div><p class="pie-titulo">Proyecto</p><ul><li>Contacto: <a class="pie-correo" href="mailto:contact@obd2desk.com">contact@obd2desk.com</a></li><li><a href="/#donar">Apoyar el proyecto</a></li><li><a href="/privacidad/">Privacidad</a></li><li><a href="https://github.com/jaso69/obd2/releases">Todas las versiones</a></li><li><a href="https://github.com/jaso69/obd2/issues">Informar de un problema</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/LICENSE">Licencia</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/TERCEROS.txt">Componentes de terceros</a></li></ul></div></nav>
+    <p><strong>OBD2Desk</strong> © 2026 jaso69. Programa gratuito, también para uso profesional; no se permite venderlo ni redistribuirlo (<a href="https://github.com/jaso69/obd2/blob/main/LICENSE">licencia</a>). Un proyecto de <a href="https://www.jasodev.es/">jasodev.es</a>.</p>
+    <p class="legal">Proyecto independiente, sin relación con SEAT, Volkswagen Group ni Bosch. Las marcas pertenecen a sus propietarios. La información se ofrece tal cual, sin garantía; para reparar, sigue el manual de taller.</p>
+  </div>
+</footer>
+
+<script src="/averias.js"></script>
+</body>
+</html>

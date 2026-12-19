@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OBD2 with a KKL cable, no ELM327: 2001 to 2008 cars over the K-line · OBD2Desk</title>
+<meta name="description" content="How to read engine fault codes with a KKL 409.1 cable on cars of any make with a K-line (ISO 9141-2 and KWP2000), step by step, and what each message means if it does not connect.">
+<meta name="theme-color" content="#111418">
+<link rel="icon" type="image/png" href="/img/icono.png">
+<link rel="apple-touch-icon" href="/img/icono.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OBD2Desk">
+<meta property="og:title" content="OBD2 with a KKL cable, no ELM327: 2001 to 2008 cars over the K-line · OBD2Desk">
+<meta property="og:description" content="How to read engine fault codes with a KKL 409.1 cable on cars of any make with a K-line (ISO 9141-2 and KWP2000), step by step, and what each message means if it does not connect.">
+<meta property="og:image" content="https://www.obd2desk.com/img/en/og.jpg">
+<meta property="og:url" content="https://www.obd2desk.com/en/guides/obd2-with-kkl-cable/">
+<meta property="og:locale" content="en_US">
+<link rel="canonical" href="https://www.obd2desk.com/en/guides/obd2-with-kkl-cable/">
+<link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/obd2-cable-kkl-sin-elm327/">
+<link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/obd2-with-kkl-cable/">
+<link rel="alternate" hreflang="x-default" href="https://www.obd2desk.com/guias/obd2-cable-kkl-sin-elm327/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+[{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.obd2desk.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://www.obd2desk.com/en/guides/"}, {"@type": "ListItem", "position": 3, "name": "OBD2 with a KKL cable", "item": "https://www.obd2desk.com/en/guides/obd2-with-kkl-cable/"}]}, {"@context": "https://schema.org", "@type": "TechArticle", "headline": "OBD2 with a KKL cable, no ELM327", "inLanguage": "en", "description": "How to read engine fault codes with a KKL 409.1 cable on cars of any make with a K-line (ISO 9141-2 and KWP2000), step by step, and what each message means if it does not connect.", "url": "https://www.obd2desk.com/en/guides/obd2-with-kkl-cable/", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "OBD2Desk", "url": "https://www.obd2desk.com/"}, "publisher": {"@type": "Organization", "name": "OBD2Desk", "url": "https://www.obd2desk.com/"}}]
+</script>
+<link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+
+<a class="saltar" href="#contenido">Skip to content</a>
+
+<header class="cabecera">
+  <div class="contenedor cabecera-fila">
+    <a class="marca" href="/en/"><img src="/img/icono.png" alt="" width="32" height="32"> OBD2Desk</a>
+    <button class="menu-boton" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav id="menu" class="menu" aria-label="Main">
+      <a href="/en/#funciones">Features</a>
+      <a href="/en/#ia">AI assistant</a>
+      <a href="/en/#android">Android</a>
+      <a href="/en/#descargar">Download</a>
+      <a href="/en/obd2-codes/">OBD2 codes</a>
+      <a href="/en/vag-fault-codes/">VAG fault codes</a>
+      <a href="/en/guides/">Guides</a>
+      <a href="/en/#nuevo">What&#x27;s new</a>
+      <a class="idioma" href="/guias/obd2-cable-kkl-sin-elm327/" hreflang="es" lang="es" data-idioma="es" title="Español">ES</a>
+      <a class="boton boton-secundario boton-peque" href="https://github.com/jaso69/obd2">GitHub</a>
+    </nav>
+    <a class="boton boton-peque boton-donar" href="https://ko-fi.com/obd2desk" rel="noopener" target="_blank" aria-label="Donate on Ko-fi"><span aria-hidden="true">♥</span> Donate</a>
+  </div>
+</header>
+
+<main id="contenido">
+<div class="contenedor contenedor-codigos">
+<nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/guides/">Guides</a> <span aria-hidden="true">›</span> <span aria-current="page">OBD2 with a KKL cable</span></nav>
+<article>
+<h1>OBD2 with a KKL cable, no ELM327</h1>
+
+<p class="intro">KKL 409.1 cables are sold for older Volkswagen, Audi, SEAT and Skoda cars, but all they really do is connect the computer to the <strong>K-line</strong>. Many cars of other makes, from about 2001 to 2008, run OBD2 over that same line, so with the right program the cable works for them too.</p>
+
+<p class="aclaracion">This feature arrived in version 1.3 and has been checked with the simulator, but <strong>not yet on real cars</strong>. If you try it, tell us the make, model, year and result in the <a href="/en/#opiniones">reviews</a>.</p>
+
+<h2>When it is worth it</h2>
+<ul class="lista-ok">
+<li>Your ELM327 works on other cars but not on this one, and the connector has <a href="/en/guides/obd2-connector-pins/">pin 7</a>.</li>
+<li>You already have a KKL cable and want to read a car of another make.</li>
+</ul>
+<p>If the car uses CAN (pins 6 and 14, no 7), a KKL cable will not work: you need an ELM327.</p>
+
+<h2>What it does and does not do</h2>
+<ul class="lista-ok">
+<li>It reads and clears <strong>engine</strong> fault codes, and shows freeze frame data, monitors, VIN and live values.</li>
+</ul>
+<ul class="lista-no">
+<li>It does not read ABS, airbag or other control units in this mode.</li>
+<li>It does not measure battery voltage or run the on-board tests (mode 06).</li>
+</ul>
+
+<h2>Step by step</h2>
+<ol class="lista-pasos">
+<li>Use a cable with an <strong>FTDI chip</strong> (<a href="/en/guides/kkl-cable/">how to check</a>). On Windows, set its latency to 1 ms.</li>
+<li>If the cable has a 4-position switch, choose the one that takes the K-line to pin 7, normally 1.</li>
+<li>Plug it into the car and the computer, and switch the <strong>ignition on</strong>.</li>
+<li>In OBD2Desk, choose the “KKL · generic OBD2 (K-line)” <em>Connection</em>, the cable's port and <em>Connect</em>.</li>
+<li>Wait up to 35 seconds: the program tries several ways of waking the control unit.</li>
+<li>Go to <em>Fault codes</em> and press <em>Read fault codes</em>.</li>
+</ol>
+
+<h2>If it does not connect: what each message means</h2>
+<div class="tabla-scroll" tabindex="0" role="region" aria-label="Messages and fixes"><table class="tabla">
+<thead><tr><th scope="col">Message</th><th scope="col">What is happening</th><th scope="col">What to do</th></tr></thead>
+<tbody>
+<tr><th scope="row">The cable does not return the echo</th><td>The cable gets no power from the car or does not reach the K-line.</td><td>Push it fully in, check the fuse and the switch, and make sure it is a KKL cable.</td></tr>
+<tr><th scope="row">The cable works, but the car does not answer</th><td>Nothing responds on pin 7.</td><td>Switch the ignition on and try with the engine running. If there is no pin 7, use an ELM327.</td></tr>
+<tr><th scope="row">Something arrived, but not a valid init</th><td>There is noise on the line or a reply that is not OBD2.</td><td>Try again. Disconnect any aftermarket radio, alarm or tracker and save the <em>Log</em>.</td></tr>
+<tr><th scope="row">The control unit answers, but not to OBD2</th><td>It probably only speaks its manufacturer's protocol.</td><td>You need a program for that make. If it is a VAG car, try “KKL · VAG KW1281”.</td></tr>
+</tbody></table></div>
+
+<h2>How to help us</h2>
+<p>Whether it connects or not, copy the text of the <em>Log</em> tab and send it in an <a href="https://github.com/jaso69/obd2/issues">issue</a> with the make, model, engine and year. If the VIN appears, remove it first: issues are public.</p>
+
+<p class="aclaracion">Looking up what a code means? See the <a href="/en/vag-fault-codes/">list of VAG fault codes</a>.</p>
+</article>
+<section class="tarjeta tarjeta-grande descarga-codigos" aria-labelledby="descarga-h">
+  <h2 id="descarga-h">Read and clear these faults with OBD2Desk</h2>
+  <p>OBD2Desk is a free program for Windows and Linux. With a KKL cable it reads the fault codes of older VAG cars (KW1281) from every control unit; with an ELM327, those of any OBD2 car, and it describes VAG P1 codes when the VIN is from VW, Audi, SEAT or Skoda.</p>
+  <div class="botones botones-izq">
+    <a class="boton boton-principal" href="/en/#descargar">Download OBD2Desk</a>
+    <a class="boton boton-secundario" href="/en/#funciones">See what it does</a>
+  </div>
+</section>
+<section aria-labelledby="mas-h"><h2 id="mas-h">Guides</h2><ul class="lista-familias"><li><a href="/en/guides/kkl-cable/">KKL 409.1 cable for VAG: how to choose one that works</a></li><li><a href="/en/guides/elm327-bluetooth-wifi/">Connect a Bluetooth or WiFi ELM327 to your laptop</a></li><li><a href="/en/guides/1-9-tdi-measuring-blocks/">1.9 TDI measuring blocks: which groups to check</a></li><li><a href="/en/guides/check-engine-light/">Check engine light on: what it means and what to do</a></li><li><a href="/en/guides/car-will-not-connect-elm327/">ELM327 will not connect to the car: causes and fixes</a></li><li><a href="/en/guides/turbo-underboost-limp-mode/">Turbo underboost or limp mode: causes and diagnosis</a></li><li><a href="/en/guides/dpf-blocked-p2463/">Blocked particulate filter: why it happens and how to regenerate it</a></li><li><a href="/en/guides/egr-valve-p0401/">EGR valve: symptoms, codes and how to check it</a></li><li><a href="/en/guides/which-elm327-to-buy/">Which ELM327 to buy: USB, Bluetooth, BLE or WiFi</a></li><li><a href="/en/guides/abs-airbag-fault-codes/">Reading ABS and airbag fault codes</a></li><li><a href="/en/guides/mercedes-diagnostics/">How to connect to a Mercedes: which adapter to use and what to do if it does not answer</a></li><li><a href="/en/guides/obd2-connector-pins/">OBD2 connector pins: which adapter your car needs</a></li><li><a href="/en/guides/obd-check-before-inspection/">OBD before the annual inspection: what to check at home</a></li><li><a href="/en/guides/test-battery-alternator/">Battery or alternator? How to tell with three measurements</a></li></ul></section>
+<aside class="tarjeta donar" aria-labelledby="donar-h"><div><h2 class="tarjeta-titulo" id="donar-h">Found it useful?</h2><p>OBD2Desk and this website are free and ad-free. If they have saved you a trip to the garage, you can help keep them going with whatever you like.</p></div><a class="boton boton-principal" href="https://ko-fi.com/obd2desk" rel="noopener" target="_blank">Donate on Ko-fi</a></aside>
+</div>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <nav class="pie-columnas" aria-label="Site map"><div><p class="pie-titulo">OBD2Desk</p><ul><li><a href="/en/#funciones">Features</a></li><li><a href="/en/#ia">AI assistant</a></li><li><a href="/en/#hardware">Which cable you need</a></li><li><a href="/en/#compatibles">Compatible cars</a></li><li><a href="/en/#guia">Getting started</a></li><li><a href="/en/#nuevo">What&#x27;s new</a></li><li><a href="/en/#faq">Troubleshooting</a></li><li><a href="/en/#opiniones">Reviews</a></li><li><a href="/en/#android">Android app</a></li><li><a href="/en/#descargar">Download</a></li></ul></div><div><p class="pie-titulo">Fault codes</p><ul><li><a href="/en/obd2-codes/">OBD2 codes (every make)</a></li><li><a href="/en/vag-fault-codes/">VAG fault codes</a></li></ul></div><div><p class="pie-titulo">Guides</p><ul><li><a href="/en/guides/">All guides</a></li><li><a href="/en/guides/kkl-cable/">KKL 409.1 cable</a></li><li><a href="/en/guides/elm327-bluetooth-wifi/">ELM327 Bluetooth and WiFi</a></li><li><a href="/en/guides/1-9-tdi-measuring-blocks/">1.9 TDI measuring blocks</a></li><li><a href="/en/guides/check-engine-light/">Check engine light on</a></li><li><a href="/en/guides/car-will-not-connect-elm327/">Car will not connect to the ELM327</a></li><li><a href="/en/guides/turbo-underboost-limp-mode/">Turbo underboost or limp mode</a></li><li><a href="/en/guides/dpf-blocked-p2463/">Blocked particulate filter</a></li><li><a href="/en/guides/egr-valve-p0401/">EGR valve</a></li><li><a href="/en/guides/which-elm327-to-buy/">Which ELM327 to buy</a></li><li><a href="/en/guides/abs-airbag-fault-codes/">ABS and airbag fault codes</a></li><li><a href="/en/guides/mercedes-diagnostics/">Connecting to a Mercedes</a></li><li><a href="/en/guides/obd2-connector-pins/">OBD2 connector pins</a></li><li><a href="/en/guides/obd2-with-kkl-cable/">OBD2 with a KKL cable</a></li><li><a href="/en/guides/obd-check-before-inspection/">OBD before the inspection</a></li><li><a href="/en/guides/test-battery-alternator/">Battery and alternator</a></li></ul></div><div><p class="pie-titulo">Project</p><ul><li>Contact: <a class="pie-correo" href="mailto:contact@obd2desk.com">contact@obd2desk.com</a></li><li><a href="/en/#donar">Support the project</a></li><li><a href="/en/privacy/">Privacy</a></li><li><a href="https://github.com/jaso69/obd2/releases">All versions</a></li><li><a href="https://github.com/jaso69/obd2/issues">Report a problem</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/LICENSE">Licence</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/TERCEROS.txt">Third-party components</a></li></ul></div></nav>
+    <p><strong>OBD2Desk</strong> © 2026 jaso69. Free program, also for professional use; selling or redistributing it is not allowed (<a href="https://github.com/jaso69/obd2/blob/main/LICENSE">licence</a>). A <a href="https://www.jasodev.es/">jasodev.es</a> project.</p>
+    <p class="legal">Independent project, not affiliated with Volkswagen Group, SEAT or Bosch. Trademarks belong to their owners. Information is provided as is, without warranty; to repair, follow the workshop manual.</p>
+  </div>
+</footer>
+
+<script src="/averias.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OBD2 connector pins: tell CAN from K-line and choose the right adapter · OBD2Desk</title>
+<meta name="description" content="What each pin of the 16-pin OBD2 connector does and how to tell by looking whether your car uses CAN, K-line or J1850, and whether you need an ELM327 or a KKL cable.">
+<meta name="theme-color" content="#111418">
+<link rel="icon" type="image/png" href="/img/icono.png">
+<link rel="apple-touch-icon" href="/img/icono.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OBD2Desk">
+<meta property="og:title" content="OBD2 connector pins: tell CAN from K-line and choose the right adapter · OBD2Desk">
+<meta property="og:description" content="What each pin of the 16-pin OBD2 connector does and how to tell by looking whether your car uses CAN, K-line or J1850, and whether you need an ELM327 or a KKL cable.">
+<meta property="og:image" content="https://www.obd2desk.com/img/en/og.jpg">
+<meta property="og:url" content="https://www.obd2desk.com/en/guides/obd2-connector-pins/">
+<meta property="og:locale" content="en_US">
+<link rel="canonical" href="https://www.obd2desk.com/en/guides/obd2-connector-pins/">
+<link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/pines-conector-obd2/">
+<link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/obd2-connector-pins/">
+<link rel="alternate" hreflang="x-default" href="https://www.obd2desk.com/guias/pines-conector-obd2/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+[{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.obd2desk.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://www.obd2desk.com/en/guides/"}, {"@type": "ListItem", "position": 3, "name": "OBD2 connector pins", "item": "https://www.obd2desk.com/en/guides/obd2-connector-pins/"}]}, {"@context": "https://schema.org", "@type": "TechArticle", "headline": "OBD2 connector pins: which adapter your car needs", "inLanguage": "en", "description": "What each pin of the 16-pin OBD2 connector does and how to tell by looking whether your car uses CAN, K-line or J1850, and whether you need an ELM327 or a KKL cable.", "url": "https://www.obd2desk.com/en/guides/obd2-connector-pins/", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "OBD2Desk", "url": "https://www.obd2desk.com/"}, "publisher": {"@type": "Organization", "name": "OBD2Desk", "url": "https://www.obd2desk.com/"}}]
+</script>
+<link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+
+<a class="saltar" href="#contenido">Skip to content</a>
+
+<header class="cabecera">
+  <div class="contenedor cabecera-fila">
+    <a class="marca" href="/en/"><img src="/img/icono.png" alt="" width="32" height="32"> OBD2Desk</a>
+    <button class="menu-boton" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav id="menu" class="menu" aria-label="Main">
+      <a href="/en/#funciones">Features</a>
+      <a href="/en/#ia">AI assistant</a>
+      <a href="/en/#android">Android</a>
+      <a href="/en/#descargar">Download</a>
+      <a href="/en/obd2-codes/">OBD2 codes</a>
+      <a href="/en/vag-fault-codes/">VAG fault codes</a>
+      <a href="/en/guides/">Guides</a>
+      <a href="/en/#nuevo">What&#x27;s new</a>
+      <a class="idioma" href="/guias/pines-conector-obd2/" hreflang="es" lang="es" data-idioma="es" title="Español">ES</a>
+      <a class="boton boton-secundario boton-peque" href="https://github.com/jaso69/obd2">GitHub</a>
+    </nav>
+    <a class="boton boton-peque boton-donar" href="https://ko-fi.com/obd2desk" rel="noopener" target="_blank" aria-label="Donate on Ko-fi"><span aria-hidden="true">♥</span> Donate</a>
+  </div>
+</header>
+
+<main id="contenido">
+<div class="contenedor contenedor-codigos">
+<nav class="migas" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <a href="/en/guides/">Guides</a> <span aria-hidden="true">›</span> <span aria-current="page">OBD2 connector pins</span></nav>
+<article>
+<h1>OBD2 connector pins: which adapter your car needs</h1>
+
+<p class="intro">All OBD2 connectors have the same shape and 16 slots, but not all of them have the same metal contacts. Looking at which ones are there gives you a good idea of the protocol the car uses and which adapter to buy.</p>
+
+<h2>How to look at them</h2>
+<p>The connector is usually under the dashboard on the driver's side. Shine a torch on it and see which slots have metal inside. Do not push anything into them: pin 16 always carries 12 V.</p>
+<p>With the <strong>wide side up</strong>, looking straight at the car's connector, the top row goes from 1 to 8 and the bottom row from 9 to 16, both from left to right.</p>
+
+<h2>What each pin does</h2>
+<div class="tabla-scroll" tabindex="0" role="region" aria-label="OBD2 connector pins"><table class="tabla">
+<thead><tr><th scope="col">Pin</th><th scope="col">Use in OBD2</th></tr></thead>
+<tbody>
+<tr><th scope="row">4 and 5</th><td>Ground</td></tr>
+<tr><th scope="row">16</th><td>Battery positive (12 V)</td></tr>
+<tr><th scope="row">6 and 14</th><td><strong>CAN</strong> (ISO 15765-4)</td></tr>
+<tr><th scope="row">7</th><td><strong>K-line</strong> (ISO 9141-2 and KWP2000). Older VAG cars also use it for KW1281</td></tr>
+<tr><th scope="row">15</th><td>L-line, optional: few cars need it</td></tr>
+<tr><th scope="row">2 and 10</th><td>J1850, mostly on American cars (the VPW variant uses only pin 2)</td></tr>
+<tr><th scope="row">1, 3, 8, 9, 11, 12 and 13</th><td>Free for each manufacturer to use</td></tr>
+</tbody></table></div>
+
+<h2>Which adapter you need</h2>
+<ul class="lista-ok">
+<li><strong>Pins 6 and 14, no pin 7</strong>: CAN. An ELM327; a KKL cable will not work.</li>
+<li><strong>Pin 7, no pins 6 and 14</strong>: K-line. On an older VAG car, a <a href="/en/guides/kkl-cable/">KKL cable</a> in KW1281 mode. On other makes, an ELM327 that handles the K-line well or a <a href="/en/guides/obd2-with-kkl-cable/">KKL cable in OBD2 mode</a>.</li>
+<li><strong>Pins 6, 14 and 7</strong>: common on cars from the changeover years. The engine may use CAN and other control units the K-line. Start with an ELM327.</li>
+<li><strong>Pin 2</strong>, with no 7 and no 6 and 14: J1850. An ELM327; a KKL cable will not work.</li>
+</ul>
+
+<h2>The pins are a guide, not a guarantee</h2>
+<ul class="lista-no">
+<li>Having the 16-pin connector <strong>does not guarantee OBD2</strong>: before it became mandatory, some manufacturers used it with their own protocol and a different pin layout.</li>
+<li>Having pin 7 does not mean the engine answers on it.</li>
+<li>If someone has tampered with the connector (alarm, tracker, radio), there may be added contacts or cut wires.</li>
+</ul>
+
+<h2>Dates</h2>
+<p>In Europe, EOBD became mandatory for petrol cars in 2001 and for diesels in 2003-2004, depending on type approval. In the USA, OBD2 is mandatory from 1996. The K-line is the most common in those early European cars; CAN spread later and is the norm by about 2008.</p>
+
+<h2>Checking the power</h2>
+<p>If the adapter does not light up, use a multimeter set to DC volts between pins 16 and 4: it should read battery voltage, about 12 V. Be careful not to bridge two pins with the probes. If there is no voltage, check the fuse.</p>
+
+<p class="aclaracion">Looking up what a code means? See the <a href="/en/vag-fault-codes/">list of VAG fault codes</a>.</p>
+</article>
+<section class="tarjeta tarjeta-grande descarga-codigos" aria-labelledby="descarga-h">
+  <h2 id="descarga-h">Read and clear these faults with OBD2Desk</h2>
+  <p>OBD2Desk is a free program for Windows and Linux. With a KKL cable it reads the fault codes of older VAG cars (KW1281) from every control unit; with an ELM327, those of any OBD2 car, and it describes VAG P1 codes when the VIN is from VW, Audi, SEAT or Skoda.</p>
+  <div class="botones botones-izq">
+    <a class="boton boton-principal" href="/en/#descargar">Download OBD2Desk</a>
+    <a class="boton boton-secundario" href="/en/#funciones">See what it does</a>
+  </div>
+</section>
+<section aria-labelledby="mas-h"><h2 id="mas-h">Guides</h2><ul class="lista-familias"><li><a href="/en/guides/kkl-cable/">KKL 409.1 cable for VAG: how to choose one that works</a></li><li><a href="/en/guides/elm327-bluetooth-wifi/">Connect a Bluetooth or WiFi ELM327 to your laptop</a></li><li><a href="/en/guides/1-9-tdi-measuring-blocks/">1.9 TDI measuring blocks: which groups to check</a></li><li><a href="/en/guides/check-engine-light/">Check engine light on: what it means and what to do</a></li><li><a href="/en/guides/car-will-not-connect-elm327/">ELM327 will not connect to the car: causes and fixes</a></li><li><a href="/en/guides/turbo-underboost-limp-mode/">Turbo underboost or limp mode: causes and diagnosis</a></li><li><a href="/en/guides/dpf-blocked-p2463/">Blocked particulate filter: why it happens and how to regenerate it</a></li><li><a href="/en/guides/egr-valve-p0401/">EGR valve: symptoms, codes and how to check it</a></li><li><a href="/en/guides/which-elm327-to-buy/">Which ELM327 to buy: USB, Bluetooth, BLE or WiFi</a></li><li><a href="/en/guides/abs-airbag-fault-codes/">Reading ABS and airbag fault codes</a></li><li><a href="/en/guides/mercedes-diagnostics/">How to connect to a Mercedes: which adapter to use and what to do if it does not answer</a></li><li><a href="/en/guides/obd2-with-kkl-cable/">OBD2 with a KKL cable, no ELM327</a></li><li><a href="/en/guides/obd-check-before-inspection/">OBD before the annual inspection: what to check at home</a></li><li><a href="/en/guides/test-battery-alternator/">Battery or alternator? How to tell with three measurements</a></li></ul></section>
+<aside class="tarjeta donar" aria-labelledby="donar-h"><div><h2 class="tarjeta-titulo" id="donar-h">Found it useful?</h2><p>OBD2Desk and this website are free and ad-free. If they have saved you a trip to the garage, you can help keep them going with whatever you like.</p></div><a class="boton boton-principal" href="https://ko-fi.com/obd2desk" rel="noopener" target="_blank">Donate on Ko-fi</a></aside>
+</div>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <nav class="pie-columnas" aria-label="Site map"><div><p class="pie-titulo">OBD2Desk</p><ul><li><a href="/en/#funciones">Features</a></li><li><a href="/en/#ia">AI assistant</a></li><li><a href="/en/#hardware">Which cable you need</a></li><li><a href="/en/#compatibles">Compatible cars</a></li><li><a href="/en/#guia">Getting started</a></li><li><a href="/en/#nuevo">What&#x27;s new</a></li><li><a href="/en/#faq">Troubleshooting</a></li><li><a href="/en/#opiniones">Reviews</a></li><li><a href="/en/#android">Android app</a></li><li><a href="/en/#descargar">Download</a></li></ul></div><div><p class="pie-titulo">Fault codes</p><ul><li><a href="/en/obd2-codes/">OBD2 codes (every make)</a></li><li><a href="/en/vag-fault-codes/">VAG fault codes</a></li></ul></div><div><p class="pie-titulo">Guides</p><ul><li><a href="/en/guides/">All guides</a></li><li><a href="/en/guides/kkl-cable/">KKL 409.1 cable</a></li><li><a href="/en/guides/elm327-bluetooth-wifi/">ELM327 Bluetooth and WiFi</a></li><li><a href="/en/guides/1-9-tdi-measuring-blocks/">1.9 TDI measuring blocks</a></li><li><a href="/en/guides/check-engine-light/">Check engine light on</a></li><li><a href="/en/guides/car-will-not-connect-elm327/">Car will not connect to the ELM327</a></li><li><a href="/en/guides/turbo-underboost-limp-mode/">Turbo underboost or limp mode</a></li><li><a href="/en/guides/dpf-blocked-p2463/">Blocked particulate filter</a></li><li><a href="/en/guides/egr-valve-p0401/">EGR valve</a></li><li><a href="/en/guides/which-elm327-to-buy/">Which ELM327 to buy</a></li><li><a href="/en/guides/abs-airbag-fault-codes/">ABS and airbag fault codes</a></li><li><a href="/en/guides/mercedes-diagnostics/">Connecting to a Mercedes</a></li><li><a href="/en/guides/obd2-connector-pins/">OBD2 connector pins</a></li><li><a href="/en/guides/obd2-with-kkl-cable/">OBD2 with a KKL cable</a></li><li><a href="/en/guides/obd-check-before-inspection/">OBD before the inspection</a></li><li><a href="/en/guides/test-battery-alternator/">Battery and alternator</a></li></ul></div><div><p class="pie-titulo">Project</p><ul><li>Contact: <a class="pie-correo" href="mailto:contact@obd2desk.com">contact@obd2desk.com</a></li><li><a href="/en/#donar">Support the project</a></li><li><a href="/en/privacy/">Privacy</a></li><li><a href="https://github.com/jaso69/obd2/releases">All versions</a></li><li><a href="https://github.com/jaso69/obd2/issues">Report a problem</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/LICENSE">Licence</a></li><li><a href="https://github.com/jaso69/obd2/blob/main/TERCEROS.txt">Third-party components</a></li></ul></div></nav>
+    <p><strong>OBD2Desk</strong> © 2026 jaso69. Free program, also for professional use; selling or redistributing it is not allowed (<a href="https://github.com/jaso69/obd2/blob/main/LICENSE">licence</a>). A <a href="https://www.jasodev.es/">jasodev.es</a> project.</p>
+    <p class="legal">Independent project, not affiliated with Volkswagen Group, SEAT or Bosch. Trademarks belong to their owners. Information is provided as is, without warranty; to repair, follow the workshop manual.</p>
+  </div>
+</footer>
+
+<script src="/averias.js"></script>
+</body>
+</html>

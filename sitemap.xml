@@ -325,6 +325,66 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/abs-airbag-fault-codes/"/>
   </url>
   <url>
+    <loc>https://www.obd2desk.com/guias/diagnosis-mercedes/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/diagnosis-mercedes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/mercedes-diagnostics/"/>
+  </url>
+  <url>
+    <loc>https://www.obd2desk.com/en/guides/mercedes-diagnostics/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/diagnosis-mercedes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/mercedes-diagnostics/"/>
+  </url>
+  <url>
+    <loc>https://www.obd2desk.com/guias/pines-conector-obd2/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/pines-conector-obd2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/obd2-connector-pins/"/>
+  </url>
+  <url>
+    <loc>https://www.obd2desk.com/en/guides/obd2-connector-pins/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/pines-conector-obd2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/obd2-connector-pins/"/>
+  </url>
+  <url>
+    <loc>https://www.obd2desk.com/guias/obd2-cable-kkl-sin-elm327/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/obd2-cable-kkl-sin-elm327/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/obd2-with-kkl-cable/"/>
+  </url>
+  <url>
+    <loc>https://www.obd2desk.com/en/guides/obd2-with-kkl-cable/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/obd2-cable-kkl-sin-elm327/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/obd2-with-kkl-cable/"/>
+  </url>
+  <url>
+    <loc>https://www.obd2desk.com/guias/pasar-itv-obd/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/pasar-itv-obd/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/obd-check-before-inspection/"/>
+  </url>
+  <url>
+    <loc>https://www.obd2desk.com/en/guides/obd-check-before-inspection/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/pasar-itv-obd/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/obd-check-before-inspection/"/>
+  </url>
+  <url>
+    <loc>https://www.obd2desk.com/guias/comprobar-bateria-alternador/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/comprobar-bateria-alternador/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/test-battery-alternator/"/>
+  </url>
+  <url>
+    <loc>https://www.obd2desk.com/en/guides/test-battery-alternator/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.obd2desk.com/guias/comprobar-bateria-alternador/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.obd2desk.com/en/guides/test-battery-alternator/"/>
+  </url>
+  <url>
     <loc>https://www.obd2desk.com/codigos-obd2/</loc>
     <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.obd2desk.com/codigos-obd2/"/>
